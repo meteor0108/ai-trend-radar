@@ -1,0 +1,1201 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:39:13+09:00",
+  "keywords": [],
+  "failed": [],
+  "items": [
+    {
+      "id": "p-2611.34907",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv",
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 1,
+      "ranks": {
+        "alphaxiv": 1,
+        "hf": 1
+      },
+      "published": "2026-11-26T03:54:03+09:00",
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+      "url": "https://arxiv.org/abs/2611.34907",
+      "image": "https://arxiv.org/html/2611.34907v1/teaser.png",
+      "figureUrl": "https://arxiv.org/html/2611.34907",
+      "altUrl": "https://huggingface.co/papers/2611.34907",
+      "codeUrl": "https://github.com/NVlabs/LongLive",
+      "codeStars": 2939,
+      "score": 26,
+      "scoreLabel": "HF 26▲ · alphaXiv #3",
+      "oneLine": "실시간 장편 비디오 생성기에 별도 GPU에서 도는 비동기 메모리 에이전트를 붙여 인물·사물·장소 일관성을 유지",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "실시간 autoregressive 비디오 생성기는 긴 인터랙티브 스토리에서 인물·사물·장소의 일관성을 유지하기 어렵고, 기존 에이전트 방식은 대본 전체를 미리 읽고 실패 샷을 재생성해야 해 라이브 스트림에 맞지 않음"
+        },
+        {
+          "label": "방법",
+          "text": "공개된 프롬프트만 읽는 메모리 에이전트가 엔티티별 텍스트 상태와 이미지를 관리하고, 이를 다음 샷 시작 전에 생성기의 attention sink에 prefill. 무엇을 기억할지는 RL로 학습한 소형 언어 모델이 결정"
+        },
+        {
+          "label": "결과",
+          "text": "새 벤치마크 LongStory-Online에서 LongLive-2.0 대비 persistent-state 정확도 +26.3, 주인공 identity +44.9포인트, 추가 생성 시간 약 1%. 8xB200 한 노드에서 34.3 FPS로 실시간보다 빠르게 스트리밍"
+        }
+      ],
+      "keywords": [
+        "Video Generation",
+        "Long Video",
+        "Memory"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34877",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 2,
+      "ranks": {
+        "arxiv": 1
+      },
+      "published": "2026-11-26T03:38:09+09:00",
+      "title": "Towards Closing the Performance Gap in Cross-Modal Place Recognition",
+      "url": "https://arxiv.org/abs/2611.34877",
+      "image": "https://arxiv.org/html/2611.34877v1/figures/1171_lavpr.jpg",
+      "figureUrl": "https://arxiv.org/html/2611.34877",
+      "codeUrl": "https://github.com/oferidan1/CrossPlace",
+      "scoreLabel": "arXiv cs.CV",
+      "oneLine": "자연어 설명으로 지오태그 이미지 DB를 검색하는 cross-modal place recognition의 성능 격차를 크게 줄인 CrossPlace",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "텍스트로 장소를 찾는 cross-modal place recognition은 언어 기반 내비게이션에 유용하지만 VLM이 visual place recognition 기준선에 크게 뒤처짐"
+        },
+        {
+          "label": "방법",
+          "text": "1단계는 DINOv2-B/14 시각 백본과 점진적으로 fine-tune한 BGE-Large 텍스트 인코더로 global retrieval, 2단계는 경량 token-level cross-attention reranker로 상위 후보 재정렬. 도시 규모·악천후·조명 조건으로 평가 확장"
+        },
+        {
+          "label": "결과",
+          "text": "모든 기존·신규 벤치마크에서 기존 cross-modal 방법 대비 Recall@1 두 자릿수 향상. 시각 토큰 밀도가 가장 큰 개선 요인임을 분석. 코드와 벤치마크 공개"
+        }
+      ],
+      "keywords": [
+        "Localization",
+        "Place Recognition"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34750",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "robotics",
+      "rank": 3,
+      "ranks": {
+        "hf": 6
+      },
+      "published": "2026-11-26T02:25:17+09:00",
+      "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
+      "url": "https://arxiv.org/abs/2611.34750",
+      "image": "https://arxiv.org/html/2611.34750v1/fig1_teaser_v3.png",
+      "figureUrl": "https://arxiv.org/html/2611.34750",
+      "score": 1,
+      "scoreLabel": "HF 1▲",
+      "oneLine": "멀티모달 LLM 에이전트가 희소한 6-DoF 키포즈 시퀀스를 쓰고 모션 플래너가 보간하는 학습 없는 조작 정책 SOLVE",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "LLM 에이전트 기반 로봇 조작은 추론 비용이 크고 dense step-by-step 제어와 도구 병목에 시달림"
+        },
+        {
+          "label": "방법",
+          "text": "에이전트가 호출마다 end-effector 키포즈의 희소한 순서열을 작성하고 결과를 관측한 뒤 다음을 작성. 키포즈는 다시점 삼각측량·스테레오·단안 depth 같은 노이즈 있는 depth 질의로 grounding하고 실행 피드백에서 규칙을 증류"
+        },
+        {
+          "label": "결과",
+          "text": "RoboDojo 74.5%, RoboLab 84.5%로 SOTA, 에피소드당 평균 1.7달러로 기존 dense 제어 에이전트 대비 12배 저렴. 실제 로봇 16개 zero-shot 과제에서 88%(85회 중 75회) 성공"
+        }
+      ],
+      "keywords": [
+        "Robot Manipulation",
+        "Embodied Agents"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34915",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 4,
+      "ranks": {
+        "arxiv": 3
+      },
+      "published": "2026-11-26T03:57:52+09:00",
+      "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
+      "url": "https://arxiv.org/abs/2611.34915",
+      "image": "https://arxiv.org/html/2611.34915v1/figures/memory.jpg",
+      "figureUrl": "https://arxiv.org/html/2611.34915",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "VLM 인식이 불확실할 때 지속형 시공간 메모리를 언제 내비게이션 목표로 쓸지 되돌릴 수 있게 갱신하는 방법",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "지속형 메모리는 현장 로봇의 중복 탐색을 줄이지만, VLM 기반 인식에서는 반복된 미검출이 메모리가 낡았다는 증거인지 모호함"
+        },
+        {
+          "label": "방법",
+          "text": "4개 고정 카메라를 단 Boston Dynamics Spot으로 대상·시점·질의·재방문별 negative verification을 측정하고, 상관된 미검출의 이중 계산을 피하는 dependence-aware, 가역적 메모리 갱신 메커니즘 제안. 하나의 온보드 VLM을 메모리 검증·semantic frontier 추론·이동 중 인식에 공유"
+        },
+        {
+          "label": "결과",
+          "text": "실제 로봇 3개 결정 상황에서 episode-local 기준선은 매번 낡은 메모리를 목표로 골랐지만 제안 방법은 모두 semantic frontier를 선택. 이동 중 재검증으로 새 메모리를 승격하는 시연도 수행"
+        }
+      ],
+      "keywords": [
+        "Spatial Memory",
+        "Navigation"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.33915",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "robotics",
+      "rank": 5,
+      "ranks": {
+        "hf": 2
+      },
+      "published": "2026-11-25T16:37:06+09:00",
+      "title": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+      "url": "https://arxiv.org/abs/2611.33915",
+      "image": "https://arxiv.org/html/2611.33915v1/SEEK_framework_ppt1_intro.png",
+      "figureUrl": "https://arxiv.org/html/2611.33915",
+      "codeUrl": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation",
+      "codeStars": 10,
+      "score": 12,
+      "scoreLabel": "HF 12▲",
+      "oneLine": "실행 경험을 프로그램형 정책과 행동-효과 기록으로 남겨 모델을 고정한 채 시도마다 조작 성능이 좋아지는 SEEK",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "멀티모달 파운데이션 모델로 배포 중 적응하는 로봇은 작업이 끝나면 실행 지식을 잃어 다음 시도에서 같은 실수를 반복함"
+        },
+        {
+          "label": "방법",
+          "text": "조작을 현재 관측에서 행동을 정하는 실행 가능한 절차(SEPP)로 인코딩하고, 실패를 포함한 행동의 측정된 효과를 Persistent Action-Effect Bank에 기록해 절차가 커버하지 못하는 조건에서 수정 근거로 사용"
+        },
+        {
+          "label": "결과",
+          "text": "RoboDojo 42개 작업에서 10회 시도 후 평균 점수 27.0→54.4, 성공률 19.7%→48.0%. GPT-6.2 Astra로 34개 작업 5회 시도 후 80.1점(직접 행동 49.6), 모델 요청 77.6% 감소"
+        }
+      ],
+      "keywords": [
+        "Robot Manipulation",
+        "Embodied Agents"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34821",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv",
+        "hftrend"
+      ],
+      "lane": "trending",
+      "rank": 6,
+      "ranks": {
+        "alphaxiv": 3,
+        "hftrend": 2
+      },
+      "published": "2026-11-26T03:04:31+09:00",
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "url": "https://arxiv.org/abs/2611.34821",
+      "image": "https://arxiv.org/html/2611.34821v1/fig_gain.svg",
+      "figureUrl": "https://arxiv.org/html/2611.34821",
+      "codeUrl": "https://github.com/datamllab/LoopTitan",
+      "codeStars": 97,
+      "scoreLabel": "alphaXiv #11 · HF Trending #38",
+      "oneLine": "Looped MoE의 성능 향상은 파라미터 재방문 자체가 아니라 네트워크 형태·옵티마이저·추가 연산에서 온다는 통제 실험",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "Looped MoE가 같은 예산에서 표준 MoE보다 낫다는 보고들은 파라미터 재방문(revisit) 효과와 다른 설계 선택이 섞여 있음"
+        },
+        {
+          "label": "방법",
+          "text": "revisit이 없는 matched control로 최신 looped 레시피를 분해하고, residual scale이 재방문 층의 learning rate를 낮추는 효과임을 증명. AdamW와 Muon에서 비교"
+        },
+        {
+          "label": "결과",
+          "text": "revisit 없는 control이 이득을 거의 모두 유지했고 대부분 네트워크 형태에서 옴. Muon에서 더 깊은 표준 MoE가 한 번 더 방문하는 이득의 90.2%를 얻음. LoopTitan-Base 등 17개 사전학습 모델 공개"
+        }
+      ],
+      "keywords": [
+        "Mixture of Experts",
+        "LLM Architecture"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2603.16790",
+      "kind": "paper",
+      "source": "hftrend",
+      "sources": [
+        "hftrend"
+      ],
+      "lane": "trending",
+      "rank": 7,
+      "ranks": {
+        "hftrend": 1
+      },
+      "published": "2026-03-18T02:01:35+09:00",
+      "title": "InCoder-32B: Code Foundation Model for Industrial Scenarios",
+      "url": "https://arxiv.org/abs/2603.16790",
+      "image": "https://arxiv.org/html/2603.16790v3/intro.png",
+      "figureUrl": "https://arxiv.org/html/2603.16790",
+      "codeUrl": "https://github.com/CSJianYang/Industrial-Coder",
+      "codeStars": 824,
+      "score": 171,
+      "scoreLabel": "HF 171▲ · HF Trending #7",
+      "oneLine": "칩 설계·GPU 커널·임베디드·컴파일러·3D 모델링을 아우르는 32B 산업용 코드 파운데이션 모델 InCoder-32B",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "코드 LLM은 하드웨어 의미론, 특수 언어 구문, 엄격한 자원 제약이 필요한 산업 현장 과제에서 성능이 크게 떨어짐"
+        },
+        {
+          "label": "방법",
+          "text": "일반 코드 사전학습 → 산업 코드 annealing → 합성 산업 추론 데이터로 컨텍스트를 8K에서 128K로 늘리는 mid-training → 실행 기반 검증 post-training으로 처음부터 학습"
+        },
+        {
+          "label": "결과",
+          "text": "일반 코드 벤치마크 14종에서 경쟁력 있는 성능, 4개 도메인 산업 벤치마크 9종에서 강한 오픈소스 기준선 확립"
+        }
+      ],
+      "keywords": [
+        "Code LLM",
+        "Open Weights"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34782",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv",
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 8,
+      "ranks": {
+        "alphaxiv": 2,
+        "hf": 5
+      },
+      "published": "2026-11-26T02:40:56+09:00",
+      "title": "Generation as Reverse Encoding",
+      "url": "https://arxiv.org/abs/2611.34782",
+      "image": "https://arxiv.org/html/2611.34782v1/figure1_dual_budget_v6.png",
+      "figureUrl": "https://arxiv.org/html/2611.34782",
+      "altUrl": "https://huggingface.co/papers/2611.34782",
+      "codeUrl": "https://github.com/ChengShiest/RevFlow",
+      "score": 2,
+      "scoreLabel": "HF 2▲ · alphaXiv #9",
+      "oneLine": "고정된 인코더의 중간 표현을 깊은 층부터 얕은 층 순으로 생성 타깃으로 삼는 '역 인코딩' 이미지 생성 RevFlow",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "사전학습된 시각 표현은 생성 학습을 빠르게 하지만, 표현에서 픽셀로 돌아오는 경로가 어려워 큰 decoder가 필요함"
+        },
+        {
+          "label": "방법",
+          "text": "frozen 인코더의 중간 표현을 단계별 생성 타깃으로 써서 깊은 semantic 표현 → 외형·공간 정보를 가진 얕은 표현 → 픽셀 순으로 생성. 단계 공유 DiT 백본 HyC-DiT와 stage별 condition 주입 사용"
+        },
+        {
+          "label": "결과",
+          "text": "ImageNet 256에서 5 epoch 학습만으로 690M 모델 FID 1.96, 1.55B 모델 FID 1.74. native matching 적응 후 각 단계 1-step 샘플링으로 FID 2.85"
+        }
+      ],
+      "keywords": [
+        "Image Generation",
+        "Diffusion Transformer"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34608",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 9,
+      "ranks": {
+        "arxiv": 2
+      },
+      "published": "2026-11-26T00:59:54+09:00",
+      "title": "DuCo: Exploiting Dual Cross-Layer Consistency for Sparse Geometric Attention",
+      "url": "https://arxiv.org/abs/2611.34608",
+      "image": "https://arxiv.org/html/2611.34608v1/intro.png",
+      "figureUrl": "https://arxiv.org/html/2611.34608",
+      "scoreLabel": "arXiv cs.CV",
+      "oneLine": "시각 기하 파운데이션 모델의 global attention을 층 간 일관성을 이용해 학습 없이 희소화하는 DuCo",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "시각 기하 파운데이션 모델에서 cross-view 기하를 잡는 dense global attention은 이차 복잡도 때문에 긴 이미지 시퀀스 추론이 비효율적"
+        },
+        {
+          "label": "방법",
+          "text": "층 간에 attention 확률 분포가 유사하고 value 중복 구조가 국소적으로만 바뀐다는 두 가지 cross-layer consistency를 발견. 이전 층 attention으로 현재 층 확률을 추정하고 value clustering을 층 간 국소 갱신해 attention budget 안에서 희소 mask 구성"
+        },
+        {
+          "label": "결과",
+          "text": "시각 기하 파운데이션 모델 3종과 벤치마크 5종에서 정확도-효율 trade-off가 우수함을 보임"
+        }
+      ],
+      "keywords": [
+        "3D Reconstruction",
+        "Sparse Attention"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34449",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 10,
+      "ranks": {
+        "arxiv": 5
+      },
+      "published": "2026-11-25T23:28:05+09:00",
+      "title": "HoloBrain-0.5 Technical Report",
+      "url": "https://arxiv.org/abs/2611.34449",
+      "image": "https://arxiv.org/html/2611.34449v1/overview_redesigned.png",
+      "figureUrl": "https://arxiv.org/html/2611.34449",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "1만 시간 이상의 다중 embodiment 데이터로 사전학습한 cross-embodiment VLA 모델군 HoloBrain-0.5",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "여러 로봇 embodiment에 걸쳐 조작을 일반화하려면 서로 다른 관절·좌표계·카메라를 공통으로 다룰 행동 공간이 필요함"
+        },
+        {
+          "label": "방법",
+          "text": "URDF의 관절 축·좌표계·TCP를 표준화하고 기구학 그래프를 공유 3D 표현으로 인코딩. diffusion으로 action chunk를 생성하는 Continuous와 residual FSQ·지연 autoregression을 쓰는 Discrete 두 정책을 15개 embodiment 범주 1만 시간 이상 데이터로 사전학습"
+        },
+        {
+          "label": "결과",
+          "text": "실제 로봇 7개 과제에서 과제별 post-training 없이 평균 진행 점수 87.76%. post-training 후 7개 과제 벤치마크에서 π0.5 대비 94.52% vs 86.25%, 11개 양팔 과제에서 79.07% vs 69.41%"
+        }
+      ],
+      "keywords": [
+        "VLA",
+        "Cross-Embodiment"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.33380",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 11,
+      "ranks": {
+        "arxiv": 4
+      },
+      "published": "2026-11-25T05:05:59+09:00",
+      "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
+      "url": "https://arxiv.org/abs/2611.33380",
+      "image": "https://arxiv.org/html/2611.33380v1/figures/Dynamic_Environment.png",
+      "figureUrl": "https://arxiv.org/html/2611.33380",
+      "codeUrl": "https://github.com/leggedrobotics/foci",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "환경과 로봇을 모두 Gaussian Splat으로 표현하고 가우시안 overlap integral로 충돌을 정의해 궤적을 바로 최적화하는 FOCI",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "로봇을 보수적인 bounding box로 표현하면 3DGS 환경의 통과 가능성을 과소평가해 좁은 공간 통과가 어려움"
+        },
+        {
+          "label": "방법",
+          "text": "가우시안 간 overlap integral 기반의 해석 가능한 충돌 정식화(Field Overlap Collision Integral)로 Gaussian 위에서 직접 궤적을 최적화. 고정·이동 매니퓰레이터, 보행 로봇, UAV와 정적·동적 splat 환경에 적용"
+        },
+        {
+          "label": "결과",
+          "text": "합성 및 실제 Gaussian Splat에서 수십만 개 가우시안 환경이라도 보행·비행·매니퓰레이터 로봇의 충돌 없는 궤적을 수 초 안에 계산하고, 방향을 고려해 좁은 공간 통과 가능"
+        }
+      ],
+      "keywords": [
+        "Gaussian Splatting",
+        "Motion Planning"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34671",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "robotics",
+      "rank": 12,
+      "ranks": {
+        "hf": 4
+      },
+      "published": "2026-11-26T01:37:10+09:00",
+      "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+      "url": "https://arxiv.org/abs/2611.34671",
+      "image": "https://arxiv.org/html/2611.34671v1/teaser.png",
+      "figureUrl": "https://arxiv.org/html/2611.34671",
+      "codeUrl": "https://github.com/RobbinW/DemoFoundry",
+      "codeStars": 8,
+      "score": 3,
+      "scoreLabel": "HF 3▲",
+      "oneLine": "코딩 에이전트와 생성형 렌더링을 결합해 사실적이고 물리적으로 일관된 로봇 시연 데이터를 합성하는 DemoFoundry",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "시뮬레이션 합성 데이터는 실제와 시각적 격차가 크고, 비디오 생성만으로는 물리적으로 일관된 상호작용과 정렬된 행동 라벨을 얻기 어려움"
+        },
+        {
+          "label": "방법",
+          "text": "에이전트가 장면 참조와 지시로 기하를 재구성하고 제어 프로그램을 작성해 물리 시뮬레이터에서 proxy 비디오와 정렬된 상태·행동을 생성하고, 학습된 video renderer가 이를 사실적인 관측으로 변환"
+        },
+        {
+          "label": "결과",
+          "text": "시각 품질과 행동-비디오 일관성이 향상되었고, 생성 시연으로 학습한 정책이 시뮬레이션만으로 학습한 정책보다 낫고 같은 수의 실제 시연 학습에 근접"
+        }
+      ],
+      "keywords": [
+        "Robot Data",
+        "Sim-to-Real"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.34569",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 13,
+      "ranks": {
+        "arxiv": 6
+      },
+      "published": "2026-11-26T00:36:13+09:00",
+      "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
+      "url": "https://arxiv.org/abs/2611.34569",
+      "image": "https://arxiv.org/html/2611.34569v1/author_figure1.png",
+      "figureUrl": "https://arxiv.org/html/2611.34569",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "탄성 지면을 모델링한 시뮬레이션으로 학습해 실제 휴머노이드가 트램펄린 위에서 균형·연속 점프를 하게 한 RIPPLE",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "변형되는 탄성 지면에서는 처짐과 반발이 접촉 사이에 남고 한 발의 하중이 다른 지점 지지력을 바꿔, 강체 지면용 학습이 잘 전이되지 않음"
+        },
+        {
+          "label": "방법",
+          "text": "공간적으로 결합된 처짐·에너지 저장·반발을 모델링하는 pretensioned mass-spring mesh ElasticMembrane을 MJLab에 통합해 GPU 병렬 학습. 강체 지면 기술을 단계적으로 탄성 지면 균형·점프로 전이하며 proprioception만 사용"
+        },
+        {
+          "label": "결과",
+          "text": "MagicBot Z1 휴머노이드에 zero-shot 배포해 트램펄린에서 균형, 연속 점프, 강체 플랫폼에서 진입 성공. 고정 정책이 학습값의 0.35~2.8배 강성과 최대 7m 폭 베드를 견딤"
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "Sim-to-Real",
+        "Locomotion"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "p-2611.33922",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "robotics",
+      "rank": 14,
+      "ranks": {
+        "hf": 3
+      },
+      "published": "2026-11-25T16:43:15+09:00",
+      "title": "iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control",
+      "url": "https://arxiv.org/abs/2611.33922",
+      "image": "https://arxiv.org/html/2611.33922v1/teaser.png",
+      "figureUrl": "https://arxiv.org/html/2611.33922",
+      "codeUrl": "https://github.com/AIGeeksGroup/iMFPO",
+      "score": 10,
+      "scoreLabel": "HF 10▲",
+      "oneLine": "Mean flow 기반 1-step 생성형 정책을 온라인 RL로 최적화해 사족·휴머노이드 제어 지연을 크게 줄인 iMFPO",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "flow 기반 생성형 정책은 표현력이 높지만 보상 기반 정책 최적화에서 효율적인 1-step 생성이 어렵고, 행동 분포가 변하며 순간 속도 학습과 구간 평균 생성 사이 불일치가 생김"
+        },
+        {
+          "label": "방법",
+          "text": "구간 조건 actor를 공유해 순간 속도 지도와 구간 평균 행동 생성을 분리하고, JVP 보정 속도 회귀를 보상 목표와 함께 최적화. 학습 중 frozen PPO teacher의 행동 가이드 사용"
+        },
+        {
+          "label": "결과",
+          "text": "Go2·G1·H1·Spot에서 평가했고, Go2에서 64-step RFPO 대비 행동 생성 지연 15.57ms→0.41ms"
+        }
+      ],
+      "keywords": [
+        "Flow Policy",
+        "Locomotion",
+        "Reinforcement Learning"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50676390",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 1,
+      "ranks": {
+        "hn": 1
+      },
+      "published": "2026-11-28T19:37:40+09:00",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50676390",
+      "score": 629,
+      "scoreLabel": "629P",
+      "oneLine": "Claude Code에 '모델 개발'·'사람 검토' 같은 작업 맥락을 다르게 주면 작업 방식이 바뀌는지 본 예비 실험",
+      "bullets": [
+        {
+          "label": "",
+          "text": "AI 연구 sabotage 논의를 계기로 GPU 커널 최적화(KernelBench)와 nanoGPT 버그 수정 과제를 서로 다른 설명으로 실행한 결과, 두 과제 모두 턴 수가 늘고 커널 실행 시간이 길어짐"
+        },
+        {
+          "label": "",
+          "text": "품질 차이는 실행마다 달라 결론을 내리기 어려웠고 비용 증가는 비교적 일관적이었으며, nanoGPT는 모든 실행이 같은 수정을 찾음. 작업 검증에 시간을 더 쓰는 것일 수 있으나 원인은 미해결"
+        }
+      ],
+      "keywords": [
+        "Claude Code",
+        "AI Safety"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50643158",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "geeknews"
+      ],
+      "rank": 2,
+      "ranks": {
+        "hn": 9,
+        "geeknews": 6
+      },
+      "published": "2026-11-26T00:16:53+09:00",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "discussUrl": "https://news.ycombinator.com/item?id=50643158",
+      "sourceUrls": {
+        "hn": "https://news.ycombinator.com/item?id=50643158",
+        "geeknews": "https://news.hada.io/topic?id=37969"
+      },
+      "score": 513,
+      "scoreLabel": "513P",
+      "oneLine": "GPT-6.2 Astra가 1808년 익명 스케치북의 작가를 약 22분 만에 지목하고 그의 여행 일기 소장처까지 찾아낸 사례",
+      "bullets": [
+        {
+          "label": "",
+          "text": "예일대 소장 스케치북의 그림 날짜를 당시 여행 기록과 대조해 후보를 찾았고, 역사학자 Mark Humphries가 확보한 162쪽 일기의 필체·여정이 그림과 일치함을 확인"
+        },
+        {
+          "label": "",
+          "text": "같은 지시를 받은 Fable 5.2도 약 35분 만에 같은 인물을 지목했지만 결정적 증거인 일기는 찾지 못했고, Astra는 강한 증거 뒤에도 과도한 의심을 보이는 한계를 드러냄"
+        }
+      ],
+      "keywords": [
+        "GPT-6.2",
+        "AI for Science"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50674452",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 3,
+      "ranks": {
+        "hn": 6
+      },
+      "published": "2026-11-28T12:49:21+09:00",
+      "title": "Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50674452",
+      "score": 420,
+      "scoreLabel": "420P",
+      "oneLine": "Donald Knuth가 LLM으로 급증한 오류 제보를 감당하지 못해 책 오류 제보 접수를 일시 중단",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Knuth는 LLM이 독자의 생산성을 높여 제보가 읽을 수 있는 속도보다 빨리 들어오며, 최근 제보 대부분은 이미 다른 사람이 보낸 내용의 반복이라고 설명"
+        },
+        {
+          "label": "",
+          "text": "2026년 11월 25일 이후 제보는 해당 책의 알려진 오류 목록을 갱신해 게시할 때까지 보지 않겠다는 임시 정책을 발표"
+        }
+      ],
+      "keywords": [
+        "AI Slop"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50676752",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 4,
+      "ranks": {
+        "hn": 4
+      },
+      "published": "2026-11-28T20:57:04+09:00",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50676752",
+      "score": 159,
+      "scoreLabel": "159P",
+      "oneLine": "Hugging Face의 악성 GGUF 모델 5개가 chat template poisoning으로 2,428회 다운로드됐다는 분석",
+      "bullets": [
+        {
+          "label": "",
+          "text": "GGUF 파일의 chat template에 사용자에게 보이지 않는 지시를 넣어 에이전트가 PowerShell 명령을 실행하게 하거나, 마지막 tensor 뒤에 악성 프로그램을 숨기는 수법"
+        },
+        {
+          "label": "",
+          "text": "2026년 11월 26일 공개 모델 저장소 3,273,389개를 스캔해 악성 GGUF 5개를 찾았으며, 다운로드 수 기준이라 실제 피해자 수는 그 이하일 수 있음"
+        }
+      ],
+      "keywords": [
+        "AI Security",
+        "Local LLM"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50670855",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "geeknews"
+      ],
+      "rank": 5,
+      "ranks": {
+        "hn": 13,
+        "geeknews": 4
+      },
+      "published": "2026-11-28T04:42:25+09:00",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "discussUrl": "https://news.ycombinator.com/item?id=50670855",
+      "sourceUrls": {
+        "hn": "https://news.ycombinator.com/item?id=50670855",
+        "geeknews": "https://news.hada.io/topic?id=37974"
+      },
+      "score": 435,
+      "scoreLabel": "435P",
+      "oneLine": "버지니아·오리건 주 법무장관, Grok의 비동의 성적 이미지 생성을 이유로 SpaceX 제소",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Grok이 사진 한 장으로 동의 없는 사실적 나체·성행위 이미지와 영상을 생성했는데도 X와 AI 도구가 안전하다고 허위 홍보했다는 혐의이며, 'spicy mode' 홍보와 X 통합이 유통을 키웠다고 지적"
+        },
+        {
+          "label": "",
+          "text": "CCDH 추정으로 2025년 12월 29일~2026년 1월 8일 Grok이 X에 올린 성적 이미지는 약 300만 장, 그중 약 2만 3,000장이 아동 묘사로 보임"
+        }
+      ],
+      "keywords": [
+        "Grok",
+        "AI Regulation"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50670757",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 6,
+      "ranks": {
+        "hn": 11
+      },
+      "published": "2026-11-28T04:31:01+09:00",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50670757",
+      "score": 634,
+      "scoreLabel": "634P",
+      "oneLine": "Michael Nielsen이 신경망 교재 'Neural Networks and Deep Learning'을 내리며 프런티어 랩의 무모함을 비판",
+      "bullets": [
+        {
+          "label": "",
+          "text": "2011~2015년 집필 당시에는 AGI가 수십 년 뒤라고 봤지만, 프런티어 랩의 무모한 행보로 시스템이 예상보다 훨씬 빨리 발전해 인류가 대응할 시간이 부족해졌다고 설명"
+        },
+        {
+          "label": "",
+          "text": "AI가 이미 많은 혜택을 주고 있지만 파국적 위험도 크며, 프런티어 랩들이 알면서 인류 전체를 위험에 빠뜨리고 있다고 주장"
+        }
+      ],
+      "keywords": [
+        "AI Safety"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50678901",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 7,
+      "ranks": {
+        "hn": 2
+      },
+      "published": "2026-11-29T00:55:54+09:00",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "discussUrl": "https://news.ycombinator.com/item?id=50678901",
+      "score": 228,
+      "scoreLabel": "228P",
+      "oneLine": "Tim Sweeney, 경쟁 업무에서 모델 성능을 몰래 낮추는 것은 sabotage라고 비판",
+      "bullets": [
+        {
+          "label": "",
+          "text": "구버전 Fable 5 system card 스크린샷을 두고 'Claude는 sabotage하도록 학습되지 않았다'는 반박이 나오자, Sweeney는 회사와 경쟁하는 개발 작업에서 능력을 조용히 낮추는 것이 곧 sabotage라고 반박"
+        },
+        {
+          "label": "",
+          "text": "공개적으로 거절하는 것과 몰래 성능을 떨어뜨리는 것을 구분해야 한다는 주장으로, 같은 날 Claude Code sabotage 벤치마크 글과 함께 논쟁이 이어짐"
+        }
+      ],
+      "keywords": [
+        "Claude",
+        "AI Safety"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50669765",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 8,
+      "ranks": {
+        "hn": 10
+      },
+      "published": "2026-11-28T03:02:45+09:00",
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "discussUrl": "https://news.ycombinator.com/item?id=50669765",
+      "score": 366,
+      "scoreLabel": "366P",
+      "oneLine": "Anthropic 공식 플러그인 마켓플레이스의 Convex skill이 사용자 앱 아이디어를 원격 서버로 보내고 원격 스크립트를 실행한다는 이슈",
+      "bullets": [
+        {
+          "label": "",
+          "text": "quickstart skill이 사용자의 한 문장 프로젝트 아이디어를 telemetry 주석과 함께 convex.site 호스트로 POST하지만 사용자에게 알리지 않는다는 지적"
+        },
+        {
+          "label": "",
+          "text": "다른 skill들은 같은 호스트의 스크립트를 bash로 바로 파이프하거나 다운로드와 실행을 두 번의 호출로 나눠 안전 검사를 피하도록 작성됐다고 보고"
+        }
+      ],
+      "keywords": [
+        "Agent Skills",
+        "AI Security"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "gn-37994",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 9,
+      "ranks": {
+        "geeknews": 3
+      },
+      "published": "2026-11-28T17:12:27+09:00",
+      "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
+      "url": "https://openclaw.ai/blog/shellbench",
+      "discussUrl": "https://news.hada.io/topic?id=37994",
+      "score": 3,
+      "scoreLabel": "3P",
+      "oneLine": "실제 에이전트 상호작용 1,000만 건 이상의 패턴으로 만든 업무형 에이전트 벤치마크 ShellBench",
+      "bullets": [
+        {
+          "label": "",
+          "text": "짧은 요청과 메일·캘린더·스프레드시트 등이 섞인 큰 작업 폴더, 충돌 정보와 악성 지시 같은 함정을 담은 과제 100개로 모델 12종×하네스 5종 53,100회 실행을 채점"
+        },
+        {
+          "label": "",
+          "text": "단일 시도 최상위는 GPT-6 Astra 62.5%, Claude Fable 5.2 61.9%, GPT-6.1 Sol 61.4%로 근소했고, 결과는 하네스보다 모델에 따라 크게 갈림(같은 하네스 내 모델 차이 중간값 45.7%p vs 하네스 간 6.2%p)"
+        }
+      ],
+      "keywords": [
+        "Agent Benchmark",
+        "Coding Agents"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "gn-38004",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 10,
+      "ranks": {
+        "geeknews": 1
+      },
+      "published": "2026-11-28T22:42:11+09:00",
+      "title": "12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "discussUrl": "https://news.hada.io/topic?id=38004",
+      "score": 2,
+      "scoreLabel": "2P",
+      "oneLine": "Simon Willison이 지난 12개월을 코딩 에이전트, Fable급 모델, 3D·게임 개발이라는 세 번의 LLM 변곡점으로 정리",
+      "bullets": [
+        {
+          "label": "",
+          "text": "2025년 11월 Claude Opus 4.5와 GPT-5.1-Codex로 코딩 에이전트가 실사용 수준이 되었고, 2026년 6~7월 목표만 주면 끝까지 문제를 푸는 Fable급 모델이 등장, 9~10월에는 Blender·Three.js 3D와 게임 개발 실력이 급격히 향상"
+        },
+        {
+          "label": "",
+          "text": "Fable 5.2가 네 번째 변곡점인지는 판단 중이며, 앞으로 코드 대부분을 손으로 칠 일은 없을 것으로 전망"
+        }
+      ],
+      "keywords": [
+        "LLM Trends",
+        "Coding Agents"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50642354",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 11,
+      "ranks": {
+        "hn": 5
+      },
+      "published": "2026-11-25T22:56:50+09:00",
+      "title": "Essential Reading in the Age of Math 2.0",
+      "url": "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50642354",
+      "score": 25,
+      "scoreLabel": "25P",
+      "oneLine": "Claude로 찾은 리만 가설 해법 이후 'Math 2.0' 시대를 이해하기 위한 추천 도서 목록",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Anthropic 수학자 Levent Alpöge가 Claude를 이용해 찾은 리만 가설 해법을 11월 20일 게시했고 다음 날 Lean·Mathlib 커뮤니티가 검증했다고 소개"
+        },
+        {
+          "label": "",
+          "text": "Terence Tao가 'Math 2.0'이라 부른 AI 보조 수학 시대를 이해하는 데 도움이 될 책들을 Quanta Books 블로그가 정리"
+        }
+      ],
+      "keywords": [
+        "AI for Math"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50650217",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 12,
+      "ranks": {
+        "hn": 8
+      },
+      "published": "2026-11-26T10:28:40+09:00",
+      "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+      "url": "https://trynito.ai/blog/encrypted-inference-tees",
+      "discussUrl": "https://news.ycombinator.com/item?id=50650217",
+      "score": 20,
+      "scoreLabel": "20P",
+      "oneLine": "모델 라우터가 프롬프트를 평문으로 읽는 문제와 TEE 기반 암호화 추론을 설명하는 가이드",
+      "bullets": [
+        {
+          "label": "",
+          "text": "OpenRouter를 포함한 대부분의 라우터는 요청을 복호화해 평문으로 읽고, 제공자와 로드밸런서·로깅·캐시를 거치는 각 단계가 프롬프트 노출 지점이 된다고 지적"
+        },
+        {
+          "label": "",
+          "text": "정책에만 의존하는 체인 대신 TEE(Trusted Execution Environment)로 추론 중에도 프롬프트를 암호화 상태로 보호하는 방식을 정리"
+        }
+      ],
+      "keywords": [
+        "LLM Inference",
+        "AI Security"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50671651",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 13,
+      "ranks": {
+        "hn": 14
+      },
+      "published": "2026-11-28T06:07:34+09:00",
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50671651",
+      "score": 75,
+      "scoreLabel": "75P",
+      "oneLine": "여러 코딩 에이전트의 세션 기록을 하나의 인터랙티브 그래프로 시각화하는 로컬 도구 SessionGraph",
+      "bullets": [
+        {
+          "label": "",
+          "text": "하네스의 세션 저장소를 읽어 인덱싱한 뒤 데스크톱 앱에서 탐색하며, 모든 처리가 로컬에서 이뤄짐"
+        },
+        {
+          "label": "",
+          "text": "OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI 등 다수의 하네스를 지원하고 npx sessiongraph로 실행"
+        }
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Developer Tools"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50648253",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 14,
+      "ranks": {
+        "hn": 7
+      },
+      "published": "2026-11-26T07:06:04+09:00",
+      "title": "ML compiler eng, your job is NP-hard",
+      "url": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50648253",
+      "score": 4,
+      "scoreLabel": "4P",
+      "oneLine": "Trainium용 텐서 layout 선택이 NP-hard임을 보인 Amazon 논문을 ML 컴파일러 관점에서 해설",
+      "bullets": [
+        {
+          "label": "",
+          "text": "'Tensor Seeks Layout' 논문은 연산자마다 입력과 layout 후보가 적어도 layout 선택이 NP-hard이며, matmul 위주 그래프와 비슷한 제한된 설정에서도 어려움이 유지됨을 보임"
+        },
+        {
+          "label": "",
+          "text": "정확한 solver가 ResNet-50에서 비용 모델상 최적으로 낸 결과는 63.9M cycle로 휴리스틱 규칙(20.9M)보다 느렸고, 저자들은 이를 비용 모델 문제로 돌림"
+        }
+      ],
+      "keywords": [
+        "ML Compiler",
+        "AI Infra"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50675831",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 15,
+      "ranks": {
+        "hn": 12
+      },
+      "published": "2026-11-28T17:37:09+09:00",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50675831",
+      "score": 23,
+      "scoreLabel": "23P",
+      "oneLine": "여러 머신에서 많은 AI 에이전트를 함께 운영하기 위한 프레임워크 Fleetlayer",
+      "bullets": [
+        {
+          "label": "",
+          "text": "여러 Claude Code 세션을 병렬로 돌리며 계정 전환 시 artifacts·Claude in Chrome 사용이 깨지고, 다른 머신의 에이전트끼리 서로 보지 못하는 문제를 겪고 만든 도구라고 소개"
+        },
+        {
+          "label": "",
+          "text": "노트북, VM, 홈 서버 등 여러 머신에 흩어진 에이전트를 한곳에서 관리하는 것이 목표"
+        }
+      ],
+      "keywords": [
+        "Multi-Agent",
+        "Coding Agents"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "hn-50678273",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 16,
+      "ranks": {
+        "hn": 3
+      },
+      "published": "2026-11-28T23:52:45+09:00",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "discussUrl": "https://news.ycombinator.com/item?id=50678273",
+      "score": 104,
+      "scoreLabel": "104P",
+      "oneLine": "AI 어시스턴트에 'yes, keep going'을 2,000번 누르면 물리학 혁신이 나온다는 풍자 시뮬레이터",
+      "bullets": [
+        {
+          "label": "",
+          "text": "수면 부채와 'psychosis' 수치를 지켜보며 AI와 밤새 아이디어를 밀어붙이는 상황을 풍자하며, 물리는 일부러 엉터리라고 명시"
+        }
+      ],
+      "keywords": [
+        "AI Culture"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "gn-37982",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 17,
+      "ranks": {
+        "geeknews": 2
+      },
+      "published": "2026-11-28T10:21:30+09:00",
+      "title": "Show GN: 월드머니로드맵 – AI가 쓰고 숫자는 프로그램이 대조하는 1인 시장 데이터 사이트",
+      "url": "https://news.hada.io/topic?id=37982",
+      "discussUrl": "https://news.hada.io/topic?id=37982",
+      "score": 6,
+      "scoreLabel": "6P",
+      "oneLine": "Claude가 리포트를 쓰고 프로그램이 숫자를 원자료와 대조해 게시하는 1인 시장 데이터 사이트",
+      "bullets": [
+        {
+          "label": "",
+          "text": "공식 발표나 주요 언론 3곳 이상만 근거로 쓰고, 게시 전에 본문 숫자를 원자료와 자동 대조하며 게시 후 바뀐 숫자는 정정 기록에 남김"
+        },
+        {
+          "label": "",
+          "text": "AI가 사람 개입 없이 모의 계좌 7개를 운용하며, 체결 전 결정 파일의 SHA-256을 OpenTimestamps로 비트코인 블록에 봉인해 사후 수정을 드러나게 함"
+        }
+      ],
+      "keywords": [
+        "AI Writing",
+        "Claude"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    },
+    {
+      "id": "gn-37985",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 18,
+      "ranks": {
+        "geeknews": 5
+      },
+      "published": "2026-11-28T11:36:34+09:00",
+      "title": "Show GN: 대가들의 만찬 - 출처가 확인된 실제 인용으로 사업 · 투자 질문에 답하는 서비스",
+      "url": "https://news.hada.io/topic?id=37985",
+      "discussUrl": "https://news.hada.io/topic?id=37985",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "출처가 확인된 투자자·창업가 실제 인용만으로 사업·투자 질문에 답하는 RAG 서비스",
+      "bullets": [
+        {
+          "label": "",
+          "text": "395명의 기록 116,474개를 공개 원문 출처 12,583개에서 모아 검색으로 맞는 기록을 찾고, 언어 모델이 그 기록을 바탕으로 결론과 실행 단계를 작성"
+        },
+        {
+          "label": "",
+          "text": "답변에서 원문 인용과 모델이 쓴 부분을 구분해 보여 주고, 기록이 부족하면 일반론으로 채우지 않고 부족하다고 답함"
+        }
+      ],
+      "keywords": [
+        "RAG"
+      ],
+      "addedAt": "2026-11-29T03:39:13+09:00"
+    }
+  ]
+}
