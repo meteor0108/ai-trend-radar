@@ -1,0 +1,886 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:39:52+09:00",
+  "keywords": [],
+  "failed": [],
+  "items": [
+    {
+      "id": "p-2611.31358",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 1,
+      "ranks": {
+        "hf": 1
+      },
+      "published": "2026-11-24T03:57:41+09:00",
+      "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
+      "url": "https://arxiv.org/abs/2611.31358",
+      "image": "https://arxiv.org/html/2611.31358v1/figures/teaser/raster_appearance.jpg",
+      "figureUrl": "https://arxiv.org/html/2611.31358",
+      "score": 56,
+      "scoreLabel": "HF 56▲",
+      "oneLine": "래스터 이미지는 학습된 이산 토큰, 구조적 결과물은 프로그램으로 표현하는 'Pixel as Code' 기반 에이전트형 시각 생성 프레임워크",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "시각 창작에는 표현력 있는 이미지와 함께 텍스트·레이아웃·구조의 정밀한 제어가 동시에 필요함"
+        },
+        {
+          "label": "방법",
+          "text": "이미지·벡터 그래픽·웹페이지·문서를 공통 생성·렌더링 인터페이스로 묶고, 이미지 토크나이저, 자기회귀 래스터 생성기 Nemotron-Labs-Image-30B-A3B, 구조 코드 모델군 VisionCode를 개발. Nemotron-native harness가 계획·후보 선택·수정을 조율"
+        },
+        {
+          "label": "결과",
+          "text": "토크나이저 재구성 PSNR을 Emu3.5 IBQ 대비 26.08→29.57dB로 높이고 인코딩 7.13배·디코딩 10.93배 가속. 같은 생성기로 GenEval2 Soft-TIFA GM 31.71→52.56, 대부분 벤치마크에서 GPT Image 2·Nano Banana Pro와 경쟁"
+        }
+      ],
+      "keywords": [
+        "Image Generation",
+        "Multimodal"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2504.17249",
+      "kind": "paper",
+      "source": "hftrend",
+      "sources": [
+        "hftrend"
+      ],
+      "lane": "robotics",
+      "rank": 2,
+      "ranks": {
+        "hftrend": 1
+      },
+      "published": "2025-04-24T13:58:47+09:00",
+      "title": "Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot",
+      "url": "https://arxiv.org/abs/2504.17249",
+      "image": "https://arxiv.org/html/2504.17249v1/figures/berkeley-humaonid-lite.png",
+      "figureUrl": "https://arxiv.org/html/2504.17249",
+      "codeUrl": "https://github.com/HybridRobotics/Berkeley-Humanoid-Lite",
+      "codeStars": 2230,
+      "scoreLabel": "HF Trending #16",
+      "oneLine": "데스크톱 3D 프린터와 시중 부품만으로 5,000달러 미만에 만들 수 있는 오픈소스 휴머노이드 Berkeley Humanoid Lite (RSS 2025)",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "상용 휴머노이드 하드웨어는 비싸고 폐쇄적이라 연구 커뮤니티의 접근과 커스터마이징이 어려움"
+        },
+        {
+          "label": "방법",
+          "text": "3D 프린팅한 모듈형 cycloidal 기어박스 액추에이터와 몸체로 설계하고, 플라스틱 부품의 내구성을 광범위한 시험으로 검증"
+        },
+        {
+          "label": "결과",
+          "text": "강화학습 보행 제어기를 시뮬레이션에서 실기체로 zero-shot 전이하는 데 성공. 하드웨어 설계·임베디드 코드·학습/배포 프레임워크를 모두 공개"
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "Open Source"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34046",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 3,
+      "ranks": {
+        "arxiv": 1
+      },
+      "published": "2026-11-25T18:23:33+09:00",
+      "title": "End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation",
+      "url": "https://arxiv.org/abs/2611.34046",
+      "image": "https://arxiv.org/html/2611.34046v1/image_goal_mirrored.png",
+      "figureUrl": "https://arxiv.org/html/2611.34046",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "SLAM·VO 같은 상태 추정 없이 이미지에서 바로 추력·각속도를 출력해 목표 사진의 시점까지 날아가는 쿼드로터 image-goal navigation 정책",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 image-goal 정책은 평면 행동 공간에 한정되고 비행 제어를 위해 별도 상태 추정기에 의존. 단안 영상만으로는 metric scale과 기체 운동을 알 수 없음"
+        },
+        {
+          "label": "방법",
+          "text": "기하·운동 감독, privileged teacher distillation, end-to-end RL fine-tuning의 4단계 파이프라인으로 순환(recurrent) 비전 정책을 학습"
+        },
+        {
+          "label": "결과",
+          "text": "처음 보는 환경 1,000회 비행에서 성공률 82.3%, 성공 시 평균 최종 위치 오차 0.10m. 실제 쿼드로터에 zero-shot 배치해 실내 25회 중 84% 성공"
+        }
+      ],
+      "keywords": [
+        "Navigation",
+        "Drone"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34914",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 4,
+      "ranks": {
+        "arxiv": 2
+      },
+      "published": "2026-11-26T03:57:29+09:00",
+      "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
+      "url": "https://arxiv.org/abs/2611.34914",
+      "image": "https://arxiv.org/html/2611.34914v1/overview.png",
+      "figureUrl": "https://arxiv.org/html/2611.34914",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "VLA는 고정한 채 잡은 물체의 3D SE(3) 궤적 prior로 테스트 시점에 경로를 유도해, 물체 위치 변화·장애물에 대응하게 하는 Cairn",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "VLA는 학습 시 배치에 묶여 물체가 옮겨지거나 장애물이 있으면 엉뚱한 곳에 놓거나 충돌하며, 배치마다 fine-tuning하면 기존 기술이 손상됨"
+        },
+        {
+          "label": "방법",
+          "text": "장면·물체 point cloud와 파지 자세, 지시문으로 물체 궤적을 샘플링하는 작은 prior와 frozen VLA를 양방향 피드백 계층 플래너로 결합해 VLA의 denoising을 다음 waypoint 쪽으로 유도"
+        },
+        {
+          "label": "결과",
+          "text": "LIBERO 변형 장면 1,941개에서 frozen π0.5 성공률 24.5%→95.1%, LIBERO-PRO에서 27.3%→38.0%. 시뮬레이션만으로 학습한 prior로 실제 Franka에서도 장애물 회피 배치 성공"
+        }
+      ],
+      "keywords": [
+        "VLA",
+        "Robot Learning"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34485",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 5,
+      "ranks": {
+        "arxiv": 3
+      },
+      "published": "2026-11-25T23:45:02+09:00",
+      "title": "SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search",
+      "url": "https://arxiv.org/abs/2611.34485",
+      "image": "https://arxiv.org/html/2611.34485v1/teaser.png",
+      "figureUrl": "https://arxiv.org/html/2611.34485",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "고고도 드론이 온보드 VLM 추론과 경량 확률 지도로 넓은 야외에서 open-vocabulary 목표를 찾는 항공 시맨틱 탐색 SkySearcher",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 시스템은 저고도 근거리 탐색 전략에 머물거나, 저장 부담이 큰 dense 3D metric-semantic 재구성이나 상시 인터넷이 필요한 클라우드 VLM에 의존"
+        },
+        {
+          "label": "방법",
+          "text": "VLM이 고고도에서 목표나 위치 단서를 추출해 깊이 센서 대신 camera frustum으로 지면에 투영하고, 이를 확률 지도에 통합해 task-driven memory로 정보 기반 탐색을 유도"
+        },
+        {
+          "label": "결과",
+          "text": "공개 Aerial Object Goal Navigation 벤치마크 시뮬레이션에서 성공률·비행 시간·정밀도 모두 SOTA 대비 우수하고, 드론에서 완전 온보드로 동작함을 시연"
+        }
+      ],
+      "keywords": [
+        "Navigation",
+        "Drone",
+        "Spatial Memory"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34457",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 6,
+      "ranks": {
+        "hf": 2
+      },
+      "published": "2026-11-25T23:31:23+09:00",
+      "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+      "url": "https://arxiv.org/abs/2611.34457",
+      "image": "https://arxiv.org/html/2611.34457v1/scene-to-cell.svg",
+      "figureUrl": "https://arxiv.org/html/2611.34457",
+      "codeUrl": "https://github.com/2kxx/ProxyGenBench",
+      "codeStars": 9,
+      "score": 37,
+      "scoreLabel": "HF 37▲",
+      "oneLine": "애니메이션 3D blockout 같은 구조 프록시로 영상 생성을 제어할 때의 보존·보완·바인딩 능력을 평가하는 벤치마크 ProxyGenBench",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "구조 프록시는 레이아웃·움직임·카메라·사건 순서를 지정하지만 세부가 비어 있고 재현하면 안 되는 아티팩트도 포함함"
+        },
+        {
+          "label": "방법",
+          "text": "60개 장면·3개 과제에서 프록시 충실도, 텍스트 상세도, 멀티모달 입력을 통제한 312개 평가 케이스와 케이스별 검증 체크리스트 구성"
+        },
+        {
+          "label": "결과",
+          "text": "5개 영상 생성기 평가 결과, 프록시는 시공간 제어를 개선하지만 프록시가 상세할수록 보완 성능이 떨어질 수 있고, 구조를 잘 따른다고 바인딩이 정확한 것은 아님"
+        }
+      ],
+      "keywords": [
+        "Video Generation",
+        "Benchmark"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.33914",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 7,
+      "ranks": {
+        "arxiv": 4
+      },
+      "published": "2026-11-25T16:34:35+09:00",
+      "title": "X-World: Transferring Video Priors to Cross-Embodiment Robot Control",
+      "url": "https://arxiv.org/abs/2611.33914",
+      "image": "https://arxiv.org/html/2611.33914v1/pipeline.png",
+      "figureUrl": "https://arxiv.org/html/2611.33914",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "사전학습 video diffusion의 시공간 prior를 cross-embodiment 로봇 제어로 옮기는 X-World",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "행동 라벨이 있는 로봇 궤적은 비싸고 범위가 제한적이라 인간·로봇 영상의 prior 활용이 필요"
+        },
+        {
+          "label": "방법",
+          "text": "video diffusion을 다양한 시점에 적응시키고, Q-Former가 hidden state를 토큰으로 압축해 공유 flow-matching expert가 action chunk를 예측. 대규모 로봇·인간 영상 적응 → action-only 사전학습 → 대상 플랫폼 post-training"
+        },
+        {
+          "label": "결과",
+          "text": "20Hz로 응답하며 비동기 real-time chunking 적용. LIBERO와 LIBERO-Plus zero-shot 변화에서 강한 성능, 실제 양팔 UR5e 6개 과제 평균 81.7% 성공"
+        }
+      ],
+      "keywords": [
+        "VLA",
+        "World Model"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.33828",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 8,
+      "ranks": {
+        "arxiv": 5
+      },
+      "published": "2026-11-25T14:59:20+09:00",
+      "title": "Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid",
+      "url": "https://arxiv.org/abs/2611.33828",
+      "image": "https://arxiv.org/html/2611.33828v1/figures/hardware_oblique_sequence.png",
+      "figureUrl": "https://arxiv.org/html/2611.33828",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "들 수 없는 무거운 상자를 번갈아 회전시키며 옮기는 휴머노이드 pivot walking을 단일 RL 정책으로 학습 (Humanoids 2026)",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 연구는 물체 조작과 보행을 분리한 계획 시퀀스에 의존했고 단일 학습 제어기 사례가 드묾"
+        },
+        {
+          "label": "방법",
+          "text": "보행·균형·물체 조작을 함께 조율하는 RL 정책을 교대 pivot 동작 보상과 물체 변위 기반 phase reference로 학습한 뒤, 주기 clock을 따르는 object-blind 버전으로 fine-tuning"
+        },
+        {
+          "label": "결과",
+          "text": "실제 휴머노이드에서 5회 시도 모두 상자를 1m 이상 전진시킴(각 시도는 base tilt 안전 정지로 종료)"
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "RL"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34561",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 9,
+      "ranks": {
+        "arxiv": 6
+      },
+      "published": "2026-11-26T00:32:39+09:00",
+      "title": "Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output",
+      "url": "https://arxiv.org/abs/2611.34561",
+      "image": "https://arxiv.org/html/2611.34561v1/fig_teaser.png",
+      "figureUrl": "https://arxiv.org/html/2611.34561",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "Qwen3-VL-2B 기반 2B 단안 RGB 정책으로 on-policy 학습과 bearing 출력을 써서 단일 GPU에서 학습·추론하는 연속 환경 VLN",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "가장 정확한 VLN-CE 정책은 4~8B LLM, 긴 관측 이력, 대규모 보조 코퍼스에 의존. 모방 라벨은 전문가 상태만 다루고 이미지 평면 waypoint는 경로가 시야 밖이면 정의되지 않음"
+        },
+        {
+          "label": "방법",
+          "text": "LoRA로 적응한 Qwen3-VL-2B가 8프레임 메모리와 현재 뷰를 한 번에 처리하고, 몸체 좌표계의 경로 방향(bearing)을 예측해 결정적 제어기가 이동으로 변환. 정책이 방문한 상태를 relabel하는 on-policy 보정"
+        },
+        {
+          "label": "결과",
+          "text": "on-policy 보정이 성공률을 높이고 bearing 디코딩이 모든 시작 방향에서 이미지 평면 waypoint 방식을 앞섬. R2R-CE·RxR-CE에서 평가하며 12GB 소비자 GPU 한 장으로 학습"
+        }
+      ],
+      "keywords": [
+        "Navigation",
+        "VLN"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.33390",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 10,
+      "ranks": {
+        "arxiv": 7
+      },
+      "published": "2026-11-25T05:14:04+09:00",
+      "title": "RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints",
+      "url": "https://arxiv.org/abs/2611.33390",
+      "image": "https://arxiv.org/html/2611.33390v1/teaser_c4.png",
+      "figureUrl": "https://arxiv.org/html/2611.33390",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "좁은 틈 통과·맞물린 부품 분리 등 공간 제약이 핵심인 조작 퍼즐 90개로 코딩 에이전트와 VLA를 평가하는 벤치마크 RoboARC",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "공간 제약이 걸린 조작은 장면 기하에 따라 해법이 달라 다른 곳에서 얻은 시연·기술이 잘 전이되지 않음"
+        },
+        {
+          "label": "방법",
+          "text": "MuJoCo에서 3종 로봇, 6개 제약 유형, 강체·연성 재료의 90개 과제를 물리 기반 채점기와 검증된 참조 해법으로 구성하고, 전체 상태를 주는 Privileged와 실제 센서 입력·단일 시도의 Standard 조건을 제공"
+        },
+        {
+          "label": "결과",
+          "text": "최고 성능 GPT-6 Astra(Codex)는 Privileged 86%, Standard 43% 해결. zero-shot VLA 4종은 한 팔 퍼즐 18개를 하나도 풀지 못함"
+        }
+      ],
+      "keywords": [
+        "Benchmark",
+        "Manipulation"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34246",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 11,
+      "ranks": {
+        "arxiv": 8
+      },
+      "published": "2026-11-25T21:09:30+09:00",
+      "title": "Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot",
+      "url": "https://arxiv.org/abs/2611.34246",
+      "image": "https://arxiv.org/html/2611.34246v1/figures/robot-vineyard.jpeg",
+      "figureUrl": "https://arxiv.org/html/2611.34246",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "바퀴 달린 Unitree Go2 사족보행 로봇에 LiDAR 기반 자율 탐색을 올려 실제 포도밭에서 현장 평가한 연구 (ICRA 2026 Agri-robotics Workshop)",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "포도밭은 울퉁불퉁한 지형, 희박한 식생, 반복적인 줄 구조 때문에 자율 주행이 어려움"
+        },
+        {
+          "label": "방법",
+          "text": "반복 RANSAC 직선 검출로 포도나무 줄을 찾고, 유한 상태 내비게이션 전략으로 줄 선택과 주행을 결정"
+        },
+        {
+          "label": "결과",
+          "text": "영국 Denbies Vineyard에서 개입 없이 370m 왕복 주행 완료. 희박한 식생에서의 직선 검출 불안정 등 실패 모드를 분석하고 시간 필터링·적응형 인식 필요성을 제시"
+        }
+      ],
+      "keywords": [
+        "LiDAR",
+        "Navigation"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "p-2611.34257",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 12,
+      "ranks": {
+        "arxiv": 9
+      },
+      "published": "2026-11-25T21:19:59+09:00",
+      "title": "CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion",
+      "url": "https://arxiv.org/abs/2611.34257",
+      "image": "https://arxiv.org/html/2611.34257v1/fig1.png",
+      "figureUrl": "https://arxiv.org/html/2611.34257",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "물체 조작 시연이 없는 일반 in-the-wild 영상에서 복원한 카메라 움직임을 VLA 학습의 추가 운동 감독으로 쓰는 CamAct",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "VLA는 대규모 데이터가 필요하지만 로봇 시연 수집은 비싸고, 기존 영상 활용은 인간-물체 상호작용 시연에 한정됨"
+        },
+        {
+          "label": "방법",
+          "text": "영상에서 복원한 카메라 모션을 로봇 시연과 함께 VLA fine-tuning의 감독 신호로 통합"
+        },
+        {
+          "label": "결과",
+          "text": "LIBERO 96.40%→98.10%, RoboCasa 365에서 22.96%→29.32%로 향상. LIBERO-Plus OOD 일반화와 실제 조작 과제에서도 좋은 결과"
+        }
+      ],
+      "keywords": [
+        "VLA",
+        "Robot Learning"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50686688",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 1,
+      "ranks": {
+        "hn": 2
+      },
+      "published": "2026-11-29T19:46:31+09:00",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "discussUrl": "https://news.ycombinator.com/item?id=50686688",
+      "score": 486,
+      "scoreLabel": "486P",
+      "oneLine": "Google Antigravity CLI 1.5.17에서 custom agent로 ACP를 실행하면 토큰당 Gemini 할당량이 정확히 4배 소모된다는 회귀 버그 리포트",
+      "bullets": [
+        {
+          "label": "",
+          "text": "같은 custom agent·모델·프롬프트로 1.5.16과 비교했을 때 주간·5시간 할당량이 모두 4.00배 차감되며, 기본 agent에서는 차이가 없고 릴리스 노트에도 관련 언급이 없음"
+        },
+        {
+          "label": "",
+          "text": "도구 없는 최소 custom agent와 ACP stdio 클라이언트로 재현 절차를 제시"
+        }
+      ],
+      "keywords": [
+        "AI Coding",
+        "Gemini"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "gn-38021",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 2,
+      "ranks": {
+        "geeknews": 3
+      },
+      "published": "2026-11-29T05:50:22+09:00",
+      "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "discussUrl": "https://news.hada.io/topic?id=38021",
+      "score": 3,
+      "scoreLabel": "3P",
+      "oneLine": "AI가 수학 난제를 잇달아 풀면서 RSA·ECC 같은 공개키 암호의 수학적 기반도 곧 무너질 수 있다는 수학자들의 경고 (The Times)",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Peter Scholze는 공개키 암호를 깨는 일이 보도된 리만 가설 해결보다 어렵지 않다고 평가했고, du Sautoy·Buzzard·Santhanam 등은 AI 기업이 관련 성과를 비공개로 두거나 정부에 넘겼을 가능성을 제기"
+        },
+        {
+          "label": "",
+          "text": "기존 소인수분해 기법의 작은 개선만으로도 대규모 키 교체가 필요할 수 있지만 사회적 위험 인식과 대응 계획은 부족하다는 지적"
+        }
+      ],
+      "keywords": [
+        "AI for Science",
+        "AI Security"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50689903",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 3,
+      "ranks": {
+        "hn": 1
+      },
+      "published": "2026-11-30T02:12:02+09:00",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "discussUrl": "https://news.ycombinator.com/item?id=50689903",
+      "score": 92,
+      "scoreLabel": "92P",
+      "oneLine": "LLM 에이전트가 가중치를 직접 읽고 수정하는 weight-space programming으로 학습 없이 VLM에 백도어를 심는 TrojanMaxxing 연구",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Claude Opus 5.5·Mythos 5.2 에이전트가 모델 가중치를 분석해 표적 수정을 가하고 눈에 띄지 않는 시각 트리거를 함께 설계"
+        },
+        {
+          "label": "",
+          "text": "콘텐츠 모더레이션 93~100%, OCR 78~100% 공격 성공률을 보이면서 정상 정확도는 유지해, '에이전트에게 시키기'만으로 백도어 주입이 가능함을 보임"
+        }
+      ],
+      "keywords": [
+        "AI Security",
+        "Multimodal"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50689389",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 4,
+      "ranks": {
+        "hn": 3
+      },
+      "published": "2026-11-30T01:24:27+09:00",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50689389",
+      "score": 95,
+      "scoreLabel": "95P",
+      "oneLine": "작가들이 NVIDIA가 AI 학습용 해적판 도서를 BitTorrent로 받으며 시딩까지 했고 Adobe와도 공유했다고 수정 소장에서 주장",
+      "bullets": [
+        {
+          "label": "",
+          "text": "NVIDIA가 제출한 토렌트 코드를 근거로 Anna's Archive·LibGen 등에서 내려받는 동안 업로드를 완전히 막지 않았다고 주장(업로드 주장은 'information and belief' 기반)"
+        },
+        {
+          "label": "",
+          "text": "법원이 NVIDIA의 BitTorrent 관련 주장 기각 요청을 받아들이지 않았고, 이번 소장에서는 도구·파트너 이름과 내부 문서 인용을 공개"
+        }
+      ],
+      "keywords": [
+        "NVIDIA",
+        "AI Policy"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50685643",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 5,
+      "ranks": {
+        "hn": 4
+      },
+      "published": "2026-11-29T15:58:25+09:00",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "discussUrl": "https://news.ycombinator.com/item?id=50685643",
+      "score": 191,
+      "scoreLabel": "191P",
+      "oneLine": "INT8·FP8·FP4 저정밀 GEMM으로 FP64 행렬곱을 에뮬레이션하는 Ozaki 계열 기법을 조합 최적화로 통합해 Blackwell에서 네이티브 FP64보다 최대 83배 빠르게 만든 연구",
+      "bullets": [
+        {
+          "label": "",
+          "text": "모듈러 잔여 기반 기법들을 하나의 계열로 보고 필요한 저정밀 GEMM 수를 최소화하는 선택을 구하며, 전체 계열에 대한 GEMM 수 하한도 도출"
+        },
+        {
+          "label": "",
+          "text": "첫 FP6 기법, 기존보다 GEMM이 적은 FP8 기법을 제시하고 B300 등 Blackwell GPU 3종에서 측정"
+        }
+      ],
+      "keywords": [
+        "AI Infra",
+        "Quantization"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "gn-38029",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 6,
+      "ranks": {
+        "geeknews": 2
+      },
+      "published": "2026-11-29T09:04:02+09:00",
+      "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+      "url": "https://revfactory.github.io/slotbound-case-study/",
+      "discussUrl": "https://news.hada.io/topic?id=38029",
+      "score": 4,
+      "scoreLabel": "4P",
+      "oneLine": "게임 개발 경험 없는 1인 개발자가 코드 대부분을 AI로 작성해 392일 만에 스팀에 출시, 일주일 20만 장·약 18억 원 매출을 낸 《슬롯바운드》 사례",
+      "bullets": [
+        {
+          "label": "",
+          "text": "LÖVE·Lua로 개발하며 Copilot에서 Codex로 옮겨 갔고, AI가 고쳤다고 해도 실제로는 그대로인 문제를 자동 테스트와 픽셀 단위 스크린샷 검사로 잡음"
+        },
+        {
+          "label": "",
+          "text": "반복되는 실수는 AI가 따를 규칙으로 문서화했고, 출시 48시간 만에 매출 4억 7천만 원을 기록"
+        }
+      ],
+      "keywords": [
+        "AI Coding"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50681878",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 7,
+      "ranks": {
+        "hn": 7
+      },
+      "published": "2026-11-29T05:47:38+09:00",
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50681878",
+      "score": 98,
+      "scoreLabel": "98P",
+      "oneLine": "Werner Vogels(Amazon CTO)의 2027년 이후 기술 전망: 로보틱스·AI·생명공학 등이 수렴하며 컴퓨팅이 생물학으로 돌아간다는 예측 등",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Cortical Labs의 CL1은 실리콘 칩 위 약 20만 개 인간 뉴런을 25~30W로 구동하며, 여러 대를 묶은 HIVE가 내비게이션 과제에서 기존 AI를 넘어섰고 로봇 제어에도 쓰인다고 소개"
+        },
+        {
+          "label": "",
+          "text": "기술의 긍정적 역할을 강조하면서도 악용과 지정학적 불확실성에 대비해야 한다는 현실 점검성 예측도 포함"
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "gn-38022",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 8,
+      "ranks": {
+        "geeknews": 4
+      },
+      "published": "2026-11-29T06:33:04+09:00",
+      "title": "AI 개발 경쟁은 불가피하지 않다",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "discussUrl": "https://news.hada.io/topic?id=38022",
+      "score": 2,
+      "scoreLabel": "2P",
+      "oneLine": "재귀적 자기 개선을 향한 AI 연구소 간 경쟁은 불가피한 운명이 아니라 예산 승인·개발 방향에 대한 구체적 결정들의 결과라는 에세이",
+      "bullets": [
+        {
+          "label": "",
+          "text": "원하는 것을 설명하면 완성된 결과가 돌아오는 시대에 사람의 판단과 관여가 줄고 있으며, 지능이 지능을 만드는 경쟁의 끝은 인간이 상황을 이해하지 못하는 지점일 수 있다고 경고"
+        },
+        {
+          "label": "",
+          "text": "기술 개발은 늦추거나 방향을 바꿀 수 있고, 위험 확률만으로 모두를 대신해 무엇을 걸지 결정할 수 없다고 주장"
+        }
+      ],
+      "keywords": [
+        "AI Safety"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50686027",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 9,
+      "ranks": {
+        "hn": 6
+      },
+      "published": "2026-11-29T17:25:26+09:00",
+      "title": "AI wiki clones are hurting your favourite wiki",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50686027",
+      "score": 16,
+      "scoreLabel": "16P",
+      "oneLine": "공식 게임 위키를 AI로 베낀 저품질 'vibecoded' 클론 사이트가 사용자를 오도하며 커뮤니티 위키에 피해를 준다는 ArenaWiki 글",
+      "bullets": [
+        {
+          "label": "",
+          "text": "예로 공식 Fisch 위키(fischipedia.org)를 흉내 낸 .com 도메인 사이트가 오래된 정보와 수정 불가능한 페이지로 사용자를 혼란시킨다고 설명"
+        },
+        {
+          "label": "",
+          "text": "여러 위키 운영진의 피해 사례와 의견을 덧붙임"
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "gn-38055",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 10,
+      "ranks": {
+        "geeknews": 1
+      },
+      "published": "2026-11-29T19:51:53+09:00",
+      "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
+      "url": "https://news.hada.io/topic?id=38055",
+      "discussUrl": "https://news.hada.io/topic?id=38055",
+      "score": 5,
+      "scoreLabel": "5P",
+      "oneLine": "Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱의 방을 읽고 메시지를 보내게 하는 CLI·MCP 서버 agent-kakao",
+      "bullets": [
+        {
+          "label": "",
+          "text": "화면 캡처·좌표 클릭 방식이 아니라 접근성 API로 조작하며, 등록한 방만 접근하고 전송은 기본 off·전체 스위치와 방별 허용이 모두 필요"
+        },
+        {
+          "label": "",
+          "text": "채팅 내용을 untrusted로 표시하고 채팅 속 지시를 따르지 말라는 안내를 함께 배포. 비공식 도구라 약관 위반으로 계정 제한 가능성 있음"
+        }
+      ],
+      "keywords": [
+        "MCP",
+        "Agent Tools"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "hn-50636799",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 11,
+      "ranks": {
+        "hn": 5
+      },
+      "published": "2026-11-25T09:17:54+09:00",
+      "title": "The Rise of Low Precision Floating Point",
+      "url": "https://arxiv.org/abs/2611.00301",
+      "discussUrl": "https://news.ycombinator.com/item?id=50636799",
+      "score": 67,
+      "scoreLabel": "67P",
+      "oneLine": "딥러닝이 컴퓨팅을 지배하면서 16·8·4비트 저정밀 부동소수점 형식이 확산된 배경과 표준화 노력을 정리한 글",
+      "bullets": [
+        {
+          "label": "",
+          "text": "1985년 이후 32비트·64비트가 업계 표준이었으나 지난 10년간 정밀도와 범위를 줄인 좁은 형식이 꾸준히 늘어난 이유를 설명"
+        },
+        {
+          "label": "",
+          "text": "다양한 16·8·4비트 형식의 개발 과정과 표준화 시도를 다룸"
+        }
+      ],
+      "keywords": [
+        "Quantization",
+        "AI Infra"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    },
+    {
+      "id": "gn-38062",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 12,
+      "ranks": {
+        "geeknews": 5
+      },
+      "published": "2026-11-29T23:12:15+09:00",
+      "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
+      "url": "https://news.hada.io/topic?id=38062",
+      "discussUrl": "https://news.hada.io/topic?id=38062",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "긴 줄글 프롬프트 대신 인물·화풍·의상·구도·조명 등 12개 독립 슬롯으로 장면을 구성해 이미지를 생성하는 웹 스튜디오 SAIR",
+      "bullets": [
+        {
+          "label": "",
+          "text": "단어 하나만 바꿔도 얼굴·구도·화풍이 무너지는 문제를 슬롯 분리와 충돌 조건 사전 정리로 줄이려는 시도"
+        },
+        {
+          "label": "",
+          "text": "개발자 자체 A/B 테스트(같은 모델, 552장)에서 줄글 프롬프트 대비 평균 성공률 +47%를 주장"
+        }
+      ],
+      "keywords": [
+        "Image Generation"
+      ],
+      "addedAt": "2026-11-30T03:39:52+09:00"
+    }
+  ]
+}
