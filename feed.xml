@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 30 Nov 2026 03:39:52 +0900</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 03:40:38 +0900</lastBuildDate>
+<item>
+<title>[논문] EponaX: Recipes for Training and Deploying World-Action Models in the Real World</title>
+<link>https://arxiv.org/abs/2611.35081</link>
+<guid isPermaLink="false">p-2611.35081</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>약 35K시간 실주행 데이터로 학습해 실차에서 10Hz로 계획을 돌리는 자율주행 world-action model 레시피</description>
+</item>
+<item>
+<title>[논문] Reconsolidatable Streaming 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2611.36099</link>
+<guid isPermaLink="false">p-2611.36099</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>streaming 3D reconstruction에 언제든 켤 수 있는 'reconsolidation' 모드를 넣어 drift를 모델 안에서 바로잡는 LingBot-Map 2.0</description>
+</item>
+<item>
+<title>[논문] LEAP: Lean as Policy for Verifiable Robot Control</title>
+<link>https://arxiv.org/abs/2611.36564</link>
+<guid isPermaLink="false">p-2611.36564</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>LLM 에이전트가 작업의 '가능한 행동 집합'을 Lean 4로 먼저 정의하고, 그중 하나를 골라 검증한 뒤 로봇을 움직이는 Lean-as-Policy</description>
+</item>
+<item>
+<title>[논문] SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems</title>
+<link>https://arxiv.org/abs/2611.29912</link>
+<guid isPermaLink="false">p-2611.29912</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>영역 분할 occupancy map에 에이전트가 관리하는 memory node를 단 구조화 spatial memory로, 세션을 넘나드는 object-goal navigation을 하는 SuperNav-1.5</description>
+</item>
+<item>
+<title>[논문] MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?</title>
+<link>https://arxiv.org/abs/2611.32172</link>
+<guid isPermaLink="false">p-2611.32172</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>메타데이터 없이 영상만 보고 카메라 Log 커브를 맞힐 수 있는지 MLLM을 시험하는 영상 제작 현장 벤치마크</description>
+</item>
+<item>
+<title>[뉴스] I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)</title>
+<link>https://weights-as-code.pages.dev/</link>
+<guid isPermaLink="false">hn-50699217</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>LLM이 작성한 컴파일러가 코퍼스 통계로 언어 모델 저장 바이트의 97%를 gradient 없이 채우고, 그 위의 103M 네트워크만 학습하는 실험</description>
+</item>
+<item>
+<title>[뉴스] Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
+<link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+<guid isPermaLink="false">hn-50691466</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic이 이론적 암호해독에서 큰 진전을 이뤘고 MIT 비공개 워크숍에서 발표됐다는 Andrew Curran의 X 게시물</description>
+</item>
+<item>
+<title>[뉴스] US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud</title>
+<link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
+<guid isPermaLink="false">hn-50701430</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>검증된 미국 공공부문 보안팀이 AWS GovCloud의 Amazon Bedrock에서 Claude Mythos 5.2·Opus 5.5·Sonnet 5.5를 사이버 방어에 쓸 수 있게 됨</description>
+</item>
+<item>
+<title>[뉴스] Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축</title>
+<link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
+<guid isPermaLink="false">gn-37987</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>트랜스포머 잔차 연결을 토큰별로 이전 레이어 정보를 골라 가져오게 바꿔 같은 품질에 필요한 학습 시간을 최대 1/3로 줄인 Google DeepCrossAttention</description>
+</item>
+<item>
+<title>[뉴스] Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험</title>
+<link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
+<guid isPermaLink="false">gn-38005</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude Code(Opus 5.5)가 '학습 데이터로 쓰인다', '아무도 검토하지 않는다'는 설명이 붙으면 연구 작업 성과가 달라지는지 본 예비 실험</description>
+</item>
+<item>
+<title>[뉴스] Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
+<link>https://github.com/QuixiAI/nvdriver</link>
+<guid isPermaLink="false">hn-50698903</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>NVIDIA 독점 커널 드라이버를 대체하는 clean-room 오픈소스 Rust 리눅스 드라이버 nvdriver</description>
+</item>
+<item>
+<title>[뉴스] Self-hosted software development factory</title>
+<link>https://kudmitry.com/articles/self-hosted-software-development-factory/</link>
+<guid isPermaLink="false">hn-50693617</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>집에 상시 서버를 두고 프로젝트별 VM에서 Claude Code 같은 agent harness를 24시간 돌리는 셀프호스팅 '소프트웨어 개발 공장' 구축기</description>
+</item>
+<item>
+<title>[뉴스] Four federal cases trace $974M in Nvidia chips and servers to China</title>
+<link>https://ailately.com/articles/chip-smuggling-route-to-china</link>
+<guid isPermaLink="false">hn-50690625</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>지난 1년간 미국 연방 소송 4건이 약 9억 7,400만 달러 규모의 NVIDIA 칩·서버가 동남아를 거쳐 중국으로 간 경로를 추적</description>
+</item>
+<item>
+<title>[뉴스] AI보다 잘하는 일이 하나는 있어야 한다</title>
+<link>https://www.seangoedecke.com/you-have-to-beat-the-models-at-something/</link>
+<guid isPermaLink="false">gn-38090</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>AI가 코드를 싸게 쓰는 시대에 엔지니어의 가치는 같은 일을 AI에 맡겼을 때보다 잘하는 무언가에 달려 있다는 글</description>
+</item>
+<item>
+<title>[뉴스] 리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?</title>
+<link>https://hackernoon.com/ai-writes-code-faster-than-you-can-review-it-now-what</link>
+<guid isPermaLink="false">gn-38109</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
+<description>에이전트가 사람이 읽는 속도보다 빠르게 코드를 쓰는 지금, 모든 줄을 리뷰하는 대신 '결과에 대한 통제'로 옮겨야 한다는 글</description>
+</item>
 <item>
 <title>[논문] Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation</title>
 <link>https://arxiv.org/abs/2611.31358</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-37930</guid>
 <pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
 <description>State of AI 저자 Nathan Benaich의 2026년 AI 결산과 2027년 AGI 전망 팟캐스트 요약</description>
-</item>
-<item>
-<title>[논문] Real2SimLab: A Unified Platform for Real-to-Simulation Transfer</title>
-<link>https://arxiv.org/abs/2611.34849</link>
-<guid isPermaLink="false">p-2611.34849</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>Real2Sim 방법들을 여러 벤치마크에서 한 번에 평가하고 학습 데이터까지 만드는 통합 오픈소스 플랫폼</description>
-</item>
-<item>
-<title>[논문] Sage-Med: Scaling Medical Multimodal Intelligence</title>
-<link>https://arxiv.org/abs/2611.34575</link>
-<guid isPermaLink="false">p-2611.34575</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>35B(활성 3B) 의료 멀티모달 모델 Sage-Med-Preview로 의료 MLLM의 스케일링 방식을 탐구</description>
-</item>
-<item>
-<title>[논문] PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents</title>
-<link>https://arxiv.org/abs/2611.33144</link>
-<guid isPermaLink="false">p-2611.33144</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>코딩 에이전트가 시연 데이터 없이 양손 덱스터러스 조작용 프로그램 정책을 개발하는 프레임워크</description>
-</item>
-<item>
-<title>[논문] FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images</title>
-<link>https://arxiv.org/abs/2611.34128</link>
-<guid isPermaLink="false">p-2611.34128</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>포즈 없는 이미지에서 pointmap과 ray 표현을 결합해 연속적인 3D 장면 표면을 feed-forward로 복원</description>
-</item>
-<item>
-<title>[논문] Linear-Time Online Visual Geometry Transformer with Hybrid Architecture</title>
-<link>https://arxiv.org/abs/2611.33650</link>
-<guid isPermaLink="false">p-2611.33650</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>StreamVGGT를 Mamba2 하이브리드로 증류해 프레임당 일정한 지연으로 동작하는 온라인 visual geometry transformer LinearVGGT</description>
-</item>
-<item>
-<title>[뉴스] Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening</title>
-<link>https://scottaaronson.blog/?p=10379</link>
-<guid isPermaLink="false">hn-50646108</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>Scott Aaronson, AI가 수학 난제를 잇달아 푸는 상황의 규모를 회고</description>
-</item>
-<item>
-<title>[뉴스] Much shorter version of GRH Lean verification from Anthropic</title>
-<link>https://github.com/lsernau/grh-lean</link>
-<guid isPermaLink="false">hn-50648050</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>Anthropic, Claude와 협업해 일반화 리만 가설(GRH) Lean 증명을 7만 6,000줄 압축판으로 공개</description>
-</item>
-<item>
-<title>[뉴스] Google releases Cogentic papers on integer factorization, discrete logs and more</title>
-<link>https://github.com/google-research/google-research/tree/master/cogentic_research_papers</link>
-<guid isPermaLink="false">hn-50642086</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>Google Research, AI 시스템 Cogentic이 만든 정수 인수분해·이산 로그 등 이론 논문 묶음 공개</description>
-</item>
-<item>
-<title>[뉴스] OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster</title>
-<link>https://twitter.com/thsottiaux/status/2125784147889393806</link>
-<guid isPermaLink="false">hn-50651117</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>OpenAI, GPT-6.2 출시 때의 과금 오류를 바로잡아 Astra·Sol 사용 한도가 더 빨리 소진되도록 변경</description>
-</item>
-<item>
-<title>[뉴스] The New York Times warns photographers not to update Photoshop over AI features</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features</link>
-<guid isPermaLink="false">hn-50647673</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>뉴욕타임스, 프리랜서 사진가들에게 생성형 AI 기능 우려로 최신 Photoshop 사용 금지</description>
-</item>
-<item>
-<title>[뉴스] Tracking Diseases Cured by AI</title>
-<link>https://diseasescuredbyai.com/</link>
-<guid isPermaLink="false">hn-50657307</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>AI가 발견·설계한 약물들이 실제 '완치'까지 얼마나 왔는지 추적하는 사이트</description>
-</item>
-<item>
-<title>[뉴스] GPT-6.2 Astra is the first model to beat Googlers' code golf records</title>
-<link>https://bjin.github.io/go-codegolf-benchmark/#leaderboard</link>
-<guid isPermaLink="false">hn-50601280</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>GPT-6.2 Astra, 구글러들의 Go code golf 기록을 처음으로 넘은 모델로 기록</description>
-</item>
-<item>
-<title>[뉴스] Ternary Bonsai 2.5 27B - 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 로컬 AI 모델</title>
-<link>https://prismml.com/news/bonsai-2-5-27b</link>
-<guid isPermaLink="false">gn-37796</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>PrismML, 5.9GB 크기를 유지하며 에이전트 코딩을 강화한 3진(ternary) 로컬 모델 Bonsai 2.5 27B 공개</description>
-</item>
-<item>
-<title>[뉴스] Bare Metal Qwen</title>
-<link>https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os</link>
-<guid isPermaLink="false">hn-50648365</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>24KB 순수 어셈블리로 만든 부팅 가능한 OS에서 Qwen3-0.6B를 직접 실행하는 프로젝트</description>
-</item>
-<item>
-<title>[뉴스] AMD Specific Patches for Llama.cpp</title>
-<link>https://devnull.land/amd-specific-llama-cpp</link>
-<guid isPermaLink="false">hn-50657265</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 +0900</pubDate>
-<description>AMD GPU용 llama.cpp 포크로 토큰 생성·프리필 속도를 크게 높인 경험기</description>
 </item>
 </channel>
 </rss>
