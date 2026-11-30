@@ -10,6 +10,9 @@
       renumber overall and per-platform ranks, then rebuild data/index.json and feed.xml.
       Prints a JSON summary (counts, dropped ids, headlines) for the run's final report.
 
+  python3 scripts/publish_day.py study [--today YYYY-MM-DD]
+      Print the next unit of data/study/curriculum.json (the first one no other day has used), as JSON.
+
   python3 scripts/publish_day.py github data/github/trending.json
       Validate and normalize the GitHub Trending dashboard (a snapshot replaced every day):
       one entry per repository, ranked 1..15 within the daily, weekly and monthly lists.
@@ -28,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 DAYS = DATA / "days"
 FEED = ROOT / "feed.xml"
+CURRICULUM = DATA / "study" / "curriculum.json"
 SITE_URL = "https://meteor0108.github.io/ai-trend-radar/"
 KST = timezone(timedelta(hours=9))
 
@@ -183,6 +187,79 @@ def clean_item(raw, warnings):
     return item
 
 
+def curriculum():
+    try:
+        return [u for u in read_json(CURRICULUM).get("units") or [] if isinstance(u, dict) and u.get("id")]
+    except (OSError, ValueError) as e:
+        print(f"warning: cannot read {CURRICULUM.name}: {e}", file=sys.stderr)
+        return []
+
+
+def used_units(skip_date=None):
+    """Curriculum unit id -> the day that published it."""
+    used = {}
+    for p in day_files():
+        if p.stem == skip_date:
+            continue
+        try:
+            unit = (read_json(p).get("study") or {}).get("unit")
+        except (OSError, ValueError, AttributeError):
+            continue
+        if isinstance(unit, str):
+            used.setdefault(unit, p.stem)
+    return used
+
+
+def cmd_study(args):
+    units, used = curriculum(), used_units(args.today)
+    nxt = next((u for u in units if u["id"] not in used), None)
+    print(json.dumps({"next": nxt, "done": len([u for u in units if u["id"] in used]), "total": len(units)}, ensure_ascii=False, indent=1))
+
+
+def clean_study(raw, date, paper_ids, warnings):
+    """Validate the day's study unit; titles, links and references come from the curriculum, not the day file."""
+    if not isinstance(raw, dict):
+        return None
+    units = {u["id"]: u for u in curriculum()}
+    uid = raw.get("unit")
+    if uid not in units:
+        warnings.append(f"study: unknown unit {uid!r} (dropped the study section)")
+        return None
+    other = used_units(date).get(uid)
+    if other:
+        warnings.append(f"study: unit {uid} was already published on {other} (dropped the study section)")
+        return None
+    unit = units[uid]
+
+    def part(src, keys, n_bullets):
+        src = src if isinstance(src, dict) else {}
+        one = text(src.get("oneLine"), 300)
+        if not one:
+            return None
+        out = {**{k: unit[keys][k] for k in unit[keys]}, "oneLine": one, "bullets": []}
+        for b in src.get("bullets") or []:
+            if isinstance(b, dict) and text(b.get("text"), 900):
+                out["bullets"].append({"label": text(b.get("label"), 10) or "", "text": text(b["text"], 900)})
+        out["bullets"] = out["bullets"][:n_bullets]
+        return out
+
+    concept = part(raw.get("concept"), "concept", 4)
+    classic = part(raw.get("classic"), "classic", 4)
+    if not (concept and classic):
+        warnings.append(f"study: concept and classic both need a oneLine (dropped the study section)")
+        return None
+    formulas = []
+    for f in (raw.get("concept") or {}).get("formulas") or []:
+        if isinstance(f, dict) and text(f.get("expr"), 240):
+            formulas.append({"expr": text(f["expr"], 240), "note": text(f.get("note"), 300) or ""})
+    if formulas:
+        concept["formulas"] = formulas[:3]
+    related = [i for i in (raw.get("concept") or {}).get("related") or [] if i in paper_ids]
+    if related:
+        concept["related"] = list(dict.fromkeys(related))[:3]
+    return {"unit": uid, "track": unit.get("track"), "concept": concept, "classic": classic}
+
+
 def cmd_seen(args):
     files = [p for p in day_files() if p.stem != args.today]
     ids, terms = [], Counter()
@@ -244,6 +321,8 @@ def cmd_publish(args):
             print("warning:", w, file=sys.stderr)
         sys.exit("error: no valid items left to publish")
 
+    study = clean_study(raw.get("study"), date, {i["id"] for i in papers}, warnings)
+
     keywords = []
     for k in raw.get("keywords") or []:
         if isinstance(k, dict) and text(k.get("term"), 40):
@@ -255,6 +334,8 @@ def cmd_publish(args):
         "failed": [s for s in raw.get("failed") or [] if s in ALL_SOURCES],
         "items": papers + news,
     }
+    if study:
+        day["study"] = study
     write_json(path, day)
     rebuild_index()
     rebuild_feed()
@@ -271,6 +352,7 @@ def cmd_publish(args):
         "invalid": invalid,
         "warnings": len(warnings),
         "failed": day["failed"],
+        "study": study["unit"] if study else None,
         "headlines": [{"title": i["title"], "oneLine": i["oneLine"]} for i in top],
         "url": f"{SITE_URL}#{date}",
     }, ensure_ascii=False, indent=1))
@@ -319,12 +401,18 @@ def rebuild_index():
             print(f"warning: skipping {p.name} in index: {e}", file=sys.stderr)
             continue
         items = [i for i in d.get("items") or [] if isinstance(i, dict)]
-        days.append({
+        entry = {
             "date": p.stem,
             "counts": {"paper": sum(i.get("kind") == "paper" for i in items), "news": sum(i.get("kind") == "news" for i in items)},
             "keywords": d.get("keywords") or [],
             "failed": d.get("failed") or [],
-        })
+        }
+        st = d.get("study") if isinstance(d.get("study"), dict) else None
+        if st and isinstance(st.get("unit"), str):
+            # lets the site list every published unit without loading each day file
+            entry["study"] = {"unit": st["unit"], "track": st.get("track"),
+                              "concept": str((st.get("concept") or {}).get("title", "")), "classic": str((st.get("classic") or {}).get("title", ""))}
+        days.append(entry)
     write_json(DATA / "index.json", {"updated": datetime.now(KST).isoformat(timespec="seconds"), "days": days})
 
 
@@ -448,6 +536,9 @@ def main():
     p = sub.add_parser("publish")
     p.add_argument("file")
     p.set_defaults(fn=cmd_publish)
+    st = sub.add_parser("study")
+    st.add_argument("--today", default=None)
+    st.set_defaults(fn=cmd_study)
     g = sub.add_parser("github")
     g.add_argument("file")
     g.set_defaults(fn=cmd_github)

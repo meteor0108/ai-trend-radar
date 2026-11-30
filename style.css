@@ -185,6 +185,35 @@ a.src:hover { background: var(--hl); color: var(--fg); }
 .more { font: 700 21px var(--font-hand); color: var(--muted); border: 1.5px dashed var(--faint); border-radius: var(--wobble-2); background: none; padding: 4px 8px; margin-top: 8px; cursor: pointer; text-align: center; }
 .more:hover { color: var(--fg); border-color: var(--fg); }
 
+/* Study: two notes pinned side by side, the concept and the classic paper built on it */
+.study-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; padding-top: 4px; }
+.study-card { background: var(--paper); border: 1.5px solid var(--fg); border-radius: var(--wobble); box-shadow: 3px 4px 0 var(--line); padding: 12px 16px 14px; display: grid; gap: 7px; min-width: 0; }
+.study-card.classic { border-radius: var(--wobble-2); }
+.study-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.study-kicker { font: 700 19px/1.2 var(--font-hand); color: var(--accent); letter-spacing: -0.045em; }
+.study-card .title { font-size: 23px; }
+.study-by { margin: 0; font-size: 13px; color: var(--muted); }
+.study-card .details li { grid-template-columns: 58px minmax(0, 1fr); }
+.study-card .posted .k { min-width: 58px; }
+.formulas { display: grid; gap: 8px; }
+.formula { margin: 0; background: var(--sunken); border-left: 3px solid var(--pen); padding: 7px 10px; display: grid; gap: 3px; }
+.formula code { font: 15px/1.5 "Cambria Math", "STIX Two Math", "Latin Modern Math", Georgia, serif; overflow-wrap: anywhere; }
+.formula figcaption { font-size: 13px; color: var(--muted); }
+.rel-list, .ref-list { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1 1 0; }
+.rel { border: 0; background: none; padding: 0; text-align: left; cursor: pointer; color: var(--pen); font-size: 14px; }
+.rel:hover, .ref-list a:hover { background: var(--hl); color: var(--fg); }
+.ref-list a { white-space: normal; }
+.row { scroll-margin-top: 64px; }
+.syllabus .syl { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 4px 10px; padding: 10px 0; align-items: baseline; border-bottom: 1.5px dashed var(--line); }
+.syl-body { display: grid; gap: 2px; min-width: 0; }
+.syl-concept { font: 700 21px/1.25 var(--font-hand); letter-spacing: -0.045em; }
+.syl-classic { font-size: 13px; color: var(--muted); }
+.syl-track { font-weight: 700; margin-right: 6px; color: var(--fg); }
+.syl-next { font: 400 17px var(--font-hand); color: var(--faint); }
+.syl:not(.done) .syl-concept, .syl:not(.done) .rank { color: var(--faint); }
+.syl.cur .syl-concept { background: var(--hl); border-radius: var(--mark); justify-self: start; padding: 0 4px; }
+.study-mode #today, .study-mode .trend, .study-mode .search { display: none !important; }
+
 /* Conference tab */
 .conf-mode #today, .conf-mode .trend, .conf-mode .datebar { display: none !important; }
 .confbar { display: grid; gap: 2px; padding-bottom: 4px; }
@@ -226,6 +255,9 @@ a.src:hover { background: var(--hl); color: var(--fg); }
   .side { grid-column: 2; justify-items: start; grid-auto-flow: column; align-items: center; gap: 14px; padding-top: 4px; }
   .thumb { width: 100px; }
   .detail { margin-left: 0; }
+  .study-cards { grid-template-columns: minmax(0, 1fr); }
+  .syllabus .syl { grid-template-columns: 26px minmax(0, 1fr); }
+  .syllabus .syl > :last-child { grid-column: 2; justify-self: start; }
   .title { font-size: 23px; }
   .heat .hrow { grid-template-columns: 100px repeat(var(--cols), minmax(14px, 1fr)); }
 }

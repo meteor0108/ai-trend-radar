@@ -18,5 +18,6 @@ alphaXiv / HF Daily Papers / GeekNews / Hacker News / Meta AI / NVIDIA / Google 
 | `scripts/publish_day.py` | 하루치 파일 검증, 이전 날짜와 중복 제거, 목록·RSS 재생성 |
 | `scripts/collect.py` | GitHub Actions에서 도는 수집기: 플랫폼별 목록, 논문 초록·그림·코드, 기사 본문, 저장소 README를 `raw` 브랜치용 JSON으로 저장 |
 | `data/conferences/*.json` | 학회 탭: ICRA·IROS·RSS·CoRL 2022–2026 수상작·후보 논문과 한국어 요약 (한 번 수작업으로 모은 데이터, 매일 작업은 건드리지 않음) |
+| `data/study/curriculum.json` | 공부 탭: 필수 개념과 고전 논문을 짝지은 커리큘럼 (링크는 수작업으로 확인; 매일 작업은 다음 단위를 하나씩 꺼내 day 파일의 `study`에 해설을 씀) |
 | `data/github/trending.json` | GitHub 탭: 지금 트렌딩 중인 AI/ML 저장소와 한국어 요약 (매일 통째로 교체되는 스냅샷) |
 

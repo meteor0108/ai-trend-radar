@@ -8,6 +8,7 @@ The routine's sandbox can reach GitHub but not the paper and news sites. So a Gi
 
 - `TODAY=$(TZ=Asia/Seoul date +%F)`
 - `python3 scripts/publish_day.py seen --today $TODAY` → `ids` already published (skip these) and `recentKeywords` (reuse these exact spellings when a theme recurs).
+- `python3 scripts/publish_day.py study --today $TODAY` → today's study unit (section 3b).
 - Get the raw files: `git fetch origin raw && rm -rf /tmp/raw && mkdir -p /tmp/raw && git archive origin/raw | tar -x -C /tmp/raw`
 - Check `/tmp/raw/manifest.json`: `date` must be `$TODAY`. GitHub often starts the scheduled collection late, so if it is older, start the collection yourself and wait for it:
   1. `git push -f origin "$(git commit-tree 'HEAD^{tree}' -p HEAD -m "collect request $TODAY"):refs/heads/claude/collect-request"` (an empty commit on that branch starts the workflow; it changes nothing in your checkout).
@@ -40,7 +41,7 @@ News is AI/ML only: LLMs, agents, vision, multimodal, robotics, RL, AI infra/too
 - A company-blog post that is also on GeekNews or HN is one item too: `sources` lists the blog and the site(s), `url` is the blog post, `discussUrl` the discussion page.
 - `ranks`: the item's position on each platform it came from, e.g. `{"hf": 2, "alphaxiv": 7}` (HF by upvotes, alphaXiv/HF Trending by trending order, GeekNews/HN by page order, blogs newest first). The publish script renumbers them 1..n per platform, so only the order matters.
 - `rank`: overall importance within papers and within news (1 = most important). The top 5 papers and top 10 news are the "전체" headline view:
-  - Papers: prefer papers on more than one list, then HF upvotes / alphaXiv rank / HF Trending order, for all lanes alike; spatial-AI picks from the arXiv lists have no popularity signal, so order them among themselves by your preference and interleave them with the rest. The top 5 hold at least 2 spatial-AI papers and at least 2 robotics papers when the day has that many (the publish script moves the best-ranked ones up if you leave fewer there).
+  - Papers: prefer papers on more than one list, then HF upvotes / alphaXiv rank / HF Trending order, for all lanes alike; spatial-AI and robotics picks from the arXiv lists have no popularity signal, so order them among themselves by your preference and interleave them with the rest. The top 5 hold at least 2 spatial-AI papers and at least 2 robotics papers when the day has that many (the publish script moves the best-ranked ones up if you leave fewer there).
   - News: in the top 10, at most 4 company-blog posts (OpenAI, Anthropic, DeepMind, Google Research, Meta, NVIDIA; prefer model/research announcements); fill the rest from GeekNews and HN by relevance and points. Rank everything else after the top 10.
 - Award-winning robotics conference papers live in the separate, hand-curated `data/conferences/` files; the daily job never touches them.
 
@@ -48,7 +49,7 @@ News is AI/ML only: LLMs, agents, vision, multimodal, robotics, RL, AI infra/too
 
 - **Spatial AI lane: up to 4**, chosen first and independent of the other lanes. See "Spatial AI lane" below.
 
-- **Robotics lane: up to 6** (robotics other than spatial AI). Take every robotics paper on alphaXiv, HF and HF Trending that has an entry in `papers` (best-ranked first, up to 6). If that gives fewer than 6, fill from `lists.arxiv` as described in "Robotics lane" below.
+- **Robotics lane: up to 6** (robotics other than spatial AI), of which **2 slots are reserved for arXiv-only picks** so papers without a popularity signal are not crowded out. Take robotics papers on alphaXiv, HF and HF Trending that have an entry in `papers` (best-ranked first, up to 4), then pick up to 2 from `lists.arxiv` / `lists.arxivCross` as described in "Robotics lane" below. Slots left unused go to the other source: more popular-list papers when fewer than 2 arXiv papers qualify, more arXiv papers when the popular lists have fewer than 4.
 - **Other papers (`"trending"` lane): up to 4**, and only papers that are on two or more of alphaXiv / HF / HF Trending, or have at least 30 HF upvotes. Among those, take the best-ranked by the "Papers" order above.
 - **Skip LLM-agent papers entirely** in the other-papers lane: agent frameworks and harnesses, multi-agent systems, coding / web / computer-use / tool-use agents, agent memory or skills, agent benchmarks, and RL or self-improvement methods aimed at LLM agents. Judge from the abstract. Embodied agents acting in the physical world are robotics, not this.
 - Do not pad. On a day with fewer qualifying papers, publish fewer.
@@ -70,7 +71,7 @@ News is AI/ML only: LLMs, agents, vision, multimodal, robotics, RL, AI infra/too
 **Robotics lane** (the site shows these under a "로보틱스" chip, whichever list they came from)
 
 - Every paper gets `"lane"`: `"spatial"` as defined above; else `"robotics"` when its subject is robotics — arXiv primary category cs.RO, or robot learning, manipulation, locomotion, humanoids, VLA / embodied agents acting in the physical world, autonomous driving — otherwise `"trending"`. Decide from the abstract, not from the title alone.
-- Aim for **up to 6 robotics papers a day**. Count the robotics papers already collected from alphaXiv, HF and HF Trending. If there are fewer than 6, fill the gap from `lists.arxiv` and `lists.arxivCross` (skip ids in `seen` and the day's spatial-AI picks), but only with papers that clearly meet the bar below. Fewer is fine.
+- Aim for **up to 6 robotics papers a day: up to 4 from alphaXiv, HF and HF Trending, and up to 2 from `lists.arxiv` and `lists.arxivCross`** (skip ids in `seen`, the day's spatial-AI picks and papers already taken from the popular lists). Always read the arXiv candidates, even on a day when the popular lists alone have 6 or more robotics papers: the 2 arXiv slots exist so a strong paper that only appeared on arXiv still gets in. Take arXiv papers only when they clearly meet the bar below; if fewer than 2 do, give the free slots to the next popular-list robotics papers. If the popular lists have fewer than 4, fill the rest from arXiv as well (up to 6 in total). Fewer is fine.
 - These lists have no popularity signal, so pick by reading the abstracts: prefer real-robot experiments over simulation-only results, new datasets/benchmarks or open-sourced systems, and clear, general contributions over narrow incremental ones. Do not pick on author or lab names you cannot verify from the abstract.
 - A fill paper has `"source": "arxiv"`, `"sources": ["arxiv"]`, `"ranks": {"arxiv": n}` (your order of preference among all the day's arXiv picks, spatial ones included), `"scoreLabel": "arXiv cs.RO"` and no `score`.
 
@@ -92,6 +93,27 @@ Every collected item gets a summary, not only the top ones.
 | news | `published` in the item (HN post time, GeekNews topic time, RSS `pubDate`, or the date printed on the post, e.g. Anthropic's `YYYY-MM-DD`) |
 
 For a story on both GeekNews and HN, use the time of the platform in `source`.
+
+## 3b. Study unit: one concept and one classic paper
+
+Besides the news, the site teaches one fundamental a day from a fixed curriculum, `data/study/curriculum.json` (verified titles, authors and links; the routine never edits it). Each unit pairs an **essential concept** with a **classic paper** built on it.
+
+- `python3 scripts/publish_day.py study --today $TODAY` → `next` is today's unit (`null` when the curriculum is finished: then leave `study` out of the day file). Always take exactly this unit; do not skip or reorder.
+- `/tmp/raw/study.json` → `unit` is the same unit with `classic.abstract` added when the paper is on arXiv. Use it only if `unit.id` matches `next.id`.
+- Write in Korean, for a graduate student who works on SLAM and reads robotics; keep standard terms in English. Explain from well-established textbook knowledge. No benchmark numbers, dates or claims you cannot back: for the classic paper, figures come only from `classic.abstract`; without an abstract, describe the problem, the idea and its influence, and no numbers.
+- **Concept**:
+  - `oneLine`: what the concept is, in one sentence.
+  - `bullets` (3–4, labels `직관`, `핵심`, `주의`, and `연결` when useful):
+    - `직관`: the picture to keep in mind.
+    - `핵심`: how it works, step by step in prose.
+    - `주의`: a common pitfall or misconception.
+    - `연결`: where it shows up in today's papers, or in the classic paper.
+  - `formulas` (1–3): `{"expr": "…", "note": "…"}`, written in plain Unicode math the browser can show without a renderer, e.g. `x̂ₖ = x̂ₖ⁻ + Kₖ(zₖ − Hₖx̂ₖ⁻)`, `p ≃ K [R | t] P`. `note` defines the symbols.
+  - `related`: ids of today's papers (`p-…`) that actually rely on the concept, judged from their abstracts. Empty when none does; do not stretch.
+- **Classic**:
+  - `oneLine`: why the paper matters.
+  - `bullets` (3–4, labels `문제`, `방법`, `의의`, and `읽는 팁` when useful). `읽는 팁` says which section or figure to read first.
+- Titles, authors, links and references are copied from the curriculum by the publish script; do not write them.
 
 ## 4. Write `data/days/$TODAY.json`
 
@@ -142,7 +164,20 @@ Replace the file if it already exists. Shape:
       "bullets": [{"label": "", "text": "왜 중요한지 1~2줄"}],
       "keywords": ["Open Weights"]
     }
-  ]
+  ],
+  "study": {
+    "unit": "s01",
+    "concept": {
+      "oneLine": "한 줄 정의",
+      "bullets": [{"label": "직관", "text": "…"}, {"label": "핵심", "text": "…"}, {"label": "주의", "text": "…"}, {"label": "연결", "text": "…"}],
+      "formulas": [{"expr": "p ≃ K [R | t] P", "note": "K: 내부 파라미터, [R | t]: 외부 파라미터, P: 3D 점"}],
+      "related": ["p-2609.38172"]
+    },
+    "classic": {
+      "oneLine": "왜 중요한 논문인지 한 줄",
+      "bullets": [{"label": "문제", "text": "…"}, {"label": "방법", "text": "…"}, {"label": "의의", "text": "…"}, {"label": "읽는 팁", "text": "…"}]
+    }
+  }
 }
 ```
 
@@ -184,11 +219,11 @@ If `manifest.json` → `status.github` is not `"ok"`, leave the existing file un
 
 ## 5. Publish
 
-1. `python3 scripts/publish_day.py publish data/days/$TODAY.json` — it validates, drops already-published ids, keeps at most 14 papers / 80 news, makes sure up to 2 spatial-AI and 2 robotics papers are in the top 5, renumbers `rank` and per-platform `ranks`, and rebuilds `data/index.json` and `feed.xml`. Fix anything it reports as an error and run it again; fix `missing published` warnings when the time can be read. Keep its JSON output for the final response.
+1. `python3 scripts/publish_day.py publish data/days/$TODAY.json` — it validates, drops already-published ids, checks the study unit and fills in its titles and links from the curriculum, keeps at most 14 papers / 80 news, makes sure up to 2 spatial-AI and 2 robotics papers are in the top 5, renumbers `rank` and per-platform `ranks`, and rebuilds `data/index.json` and `feed.xml`. Fix anything it reports as an error and run it again; fix `missing published` warnings when the time can be read. Keep its JSON output for the final response.
 2. `git add data feed.xml && git commit -m "digest: $TODAY"` and push to `main`. If the push is rejected, pull with rebase and push again once.
 
 ## 6. Finish
 
 Do not send any notification (Slack or otherwise), even if the routine prompt mentions one.
 
-Final response: one line with paper/news counts, per-platform counts (`perSource`), GitHub dashboard counts (`perPeriod`), dropped duplicates, failed sources, and whether the push succeeded.
+Final response: one line with paper/news counts, the study unit id (`study`), per-platform counts (`perSource`), GitHub dashboard counts (`perPeriod`), dropped duplicates, failed sources, and whether the push succeeded.

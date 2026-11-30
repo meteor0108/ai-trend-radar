@@ -1,0 +1,981 @@
+{
+ "about": "매일 하나씩 공개하는 기초 공부 단위. 각 단위는 필수 개념 하나와, 그 개념 위에 선 고전 논문 한 편의 짝이다. 링크와 서지 정보는 2026-11-28에 확인했다.",
+ "units": [
+  {
+   "id": "s01",
+   "track": "spatial",
+   "concept": {
+    "title": "핀홀 카메라 모델과 내부·외부 파라미터 (Pinhole camera model, intrinsics/extrinsics, distortion)",
+    "refs": [
+     {
+      "title": "Szeliski, Computer Vision: Algorithms and Applications (2nd ed.)",
+      "url": "https://szeliski.org/Book/"
+     },
+     {
+      "title": "OpenCV · Camera calibration and 3D reconstruction",
+      "url": "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html"
+     }
+    ]
+   },
+   "classic": {
+    "title": "A Flexible New Technique for Camera Calibration",
+    "authors": "Zhengyou Zhang",
+    "venue": "IEEE TPAMI",
+    "year": 2000,
+    "url": "https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/"
+   }
+  },
+  {
+   "id": "r01",
+   "track": "robotics",
+   "concept": {
+    "title": "MDP와 벨만 방정식, Q-learning (Markov decision process, Bellman equation)",
+    "refs": [
+     {
+      "title": "Lilian Weng, A (Long) Peek into Reinforcement Learning",
+      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/"
+     },
+     {
+      "title": "OpenAI Spinning Up · Key Concepts in RL",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Playing Atari with Deep Reinforcement Learning",
+    "authors": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver, et al.",
+    "venue": "NeurIPS Deep Learning Workshop",
+    "year": 2013,
+    "arxiv": "1312.5602",
+    "url": "https://arxiv.org/abs/1312.5602"
+   }
+  },
+  {
+   "id": "s02",
+   "track": "spatial",
+   "concept": {
+    "title": "에피폴라 기하와 삼각측량 (Epipolar geometry, essential/fundamental matrix, triangulation)",
+    "refs": [
+     {
+      "title": "Szeliski, Computer Vision: Algorithms and Applications (2nd ed.)",
+      "url": "https://szeliski.org/Book/"
+     },
+     {
+      "title": "Hartley & Zisserman, Multiple View Geometry in Computer Vision",
+      "url": "https://www.robots.ox.ac.uk/~vgg/hzbook/"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Parallel Tracking and Mapping for Small AR Workspaces",
+    "authors": "Georg Klein, David Murray",
+    "venue": "ISMAR",
+    "year": 2007,
+    "url": "https://www.robots.ox.ac.uk/~gk/PTAM/"
+   }
+  },
+  {
+   "id": "r02",
+   "track": "robotics",
+   "concept": {
+    "title": "정책 경사와 Advantage (Policy gradient, REINFORCE, baselines)",
+    "refs": [
+     {
+      "title": "OpenAI Spinning Up · Intro to Policy Optimization",
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html"
+     },
+     {
+      "title": "Lilian Weng, Policy Gradient Algorithms",
+      "url": "https://lilianweng.github.io/posts/2018-04-08-policy-gradient/"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Trust Region Policy Optimization",
+    "authors": "John Schulman, Sergey Levine, Philipp Moritz, Michael I. Jordan, Pieter Abbeel",
+    "venue": "ICML",
+    "year": 2015,
+    "arxiv": "1502.05477",
+    "url": "https://arxiv.org/abs/1502.05477"
+   }
+  },
+  {
+   "id": "s03",
+   "track": "spatial",
+   "concept": {
+    "title": "3D 회전 표현: 회전행렬·축-각·쿼터니언 (Rotation matrices, axis-angle, quaternions)",
+    "refs": [
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     },
+     {
+      "title": "Solà, Quaternion kinematics for the error-state Kalman filter",
+      "url": "https://arxiv.org/abs/1711.02508"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Quaternion kinematics for the error-state Kalman filter",
+    "authors": "Joan Solà",
+    "venue": "arXiv (tutorial)",
+    "year": 2017,
+    "arxiv": "1711.02508",
+    "url": "https://arxiv.org/abs/1711.02508"
+   }
+  },
+  {
+   "id": "r03",
+   "track": "robotics",
+   "concept": {
+    "title": "PPO의 clipped objective와 GAE (Generalized advantage estimation)",
+    "refs": [
+     {
+      "title": "OpenAI Spinning Up · PPO",
+      "url": "https://spinningup.openai.com/en/latest/algorithms/ppo.html"
+     },
+     {
+      "title": "Schulman et al., High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+      "url": "https://arxiv.org/abs/1506.02438"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Proximal Policy Optimization Algorithms",
+    "authors": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov",
+    "venue": "arXiv",
+    "year": 2017,
+    "arxiv": "1707.06347",
+    "url": "https://arxiv.org/abs/1707.06347"
+   }
+  },
+  {
+   "id": "s04",
+   "track": "spatial",
+   "concept": {
+    "title": "Lie 군 SO(3)·SE(3)와 접공간, exp/log 사상 (Lie groups, tangent space, exp/log maps)",
+    "refs": [
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     },
+     {
+      "title": "Solà et al., A micro Lie theory for state estimation in robotics",
+      "url": "https://arxiv.org/abs/1812.01537"
+     }
+    ]
+   },
+   "classic": {
+    "title": "A micro Lie theory for state estimation in robotics",
+    "authors": "Joan Solà, Jeremie Deray, Dinesh Atchuthan",
+    "venue": "arXiv (tutorial)",
+    "year": 2018,
+    "arxiv": "1812.01537",
+    "url": "https://arxiv.org/abs/1812.01537"
+   }
+  },
+  {
+   "id": "r04",
+   "track": "robotics",
+   "concept": {
+    "title": "최대 엔트로피 RL과 off-policy actor-critic (Maximum-entropy RL)",
+    "refs": [
+     {
+      "title": "OpenAI Spinning Up · SAC",
+      "url": "https://spinningup.openai.com/en/latest/algorithms/sac.html"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+    "authors": "Tuomas Haarnoja, Aurick Zhou, Pieter Abbeel, Sergey Levine",
+    "venue": "ICML",
+    "year": 2018,
+    "arxiv": "1801.01290",
+    "url": "https://arxiv.org/abs/1801.01290"
+   }
+  },
+  {
+   "id": "s05",
+   "track": "spatial",
+   "concept": {
+    "title": "비선형 최소자승: Gauss-Newton과 Levenberg-Marquardt (Nonlinear least squares)",
+    "refs": [
+     {
+      "title": "Madsen, Nielsen & Tingleff, Methods for Non-Linear Least Squares Problems",
+      "url": "https://www2.imm.dtu.dk/pubdb/edoc/imm3215.pdf"
+     },
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Bundle Adjustment — A Modern Synthesis",
+    "authors": "Bill Triggs, Philip McLauchlan, Richard Hartley, Andrew Fitzgibbon",
+    "venue": "Vision Algorithms: Theory and Practice (ICCV Workshop)",
+    "year": 1999,
+    "url": "https://inria.hal.science/inria-00548290"
+   }
+  },
+  {
+   "id": "r05",
+   "track": "robotics",
+   "concept": {
+    "title": "Sim-to-real 격차와 도메인 랜덤화 (Reality gap, domain randomization)",
+    "refs": [
+     {
+      "title": "Zhao et al., Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: a Survey",
+      "url": "https://arxiv.org/abs/2009.13303"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+    "authors": "Josh Tobin, Rachel Fong, Alex Ray, Jonas Schneider, Wojciech Zaremba, Pieter Abbeel",
+    "venue": "IROS",
+    "year": 2017,
+    "arxiv": "1703.06907",
+    "url": "https://arxiv.org/abs/1703.06907"
+   }
+  },
+  {
+   "id": "s06",
+   "track": "spatial",
+   "concept": {
+    "title": "특징점 검출·기술자와 Bag of Words (FAST, BRIEF/ORB descriptors, visual vocabulary)",
+    "refs": [
+     {
+      "title": "Szeliski, Computer Vision: Algorithms and Applications (2nd ed.)",
+      "url": "https://szeliski.org/Book/"
+     }
+    ]
+   },
+   "classic": {
+    "title": "ORB-SLAM: a Versatile and Accurate Monocular SLAM System",
+    "authors": "Raúl Mur-Artal, J. M. M. Montiel, Juan D. Tardós",
+    "venue": "IEEE T-RO",
+    "year": 2015,
+    "arxiv": "1502.00956",
+    "url": "https://arxiv.org/abs/1502.00956"
+   }
+  },
+  {
+   "id": "r06",
+   "track": "robotics",
+   "concept": {
+    "title": "GPU 대규모 병렬 시뮬레이션과 커리큘럼 (Massively parallel RL, terrain curriculum)",
+    "refs": [
+     {
+      "title": "Makoviychuk et al., Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning",
+      "url": "https://arxiv.org/abs/2108.10470"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning",
+    "authors": "Nikita Rudin, David Hoeller, Philipp Reist, Marco Hutter",
+    "venue": "CoRL",
+    "year": 2021,
+    "arxiv": "2109.11978",
+    "url": "https://arxiv.org/abs/2109.11978"
+   }
+  },
+  {
+   "id": "s07",
+   "track": "spatial",
+   "concept": {
+    "title": "직접법과 광도 오차 (Direct methods, photometric error, Lucas-Kanade)",
+    "refs": [
+     {
+      "title": "Szeliski, Computer Vision: Algorithms and Applications (2nd ed.)",
+      "url": "https://szeliski.org/Book/"
+     },
+     {
+      "title": "Baker & Matthews, Lucas-Kanade 20 Years On: A Unifying Framework",
+      "url": "https://www.ri.cmu.edu/pub_files/pub3/baker_simon_2002_3/baker_simon_2002_3.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Direct Sparse Odometry",
+    "authors": "Jakob Engel, Vladlen Koltun, Daniel Cremers",
+    "venue": "IEEE TPAMI",
+    "year": 2017,
+    "arxiv": "1607.02565",
+    "url": "https://arxiv.org/abs/1607.02565"
+   }
+  },
+  {
+   "id": "r07",
+   "track": "robotics",
+   "concept": {
+    "title": "Teacher-student와 특권 정보 학습 (Privileged information, policy distillation)",
+    "refs": [
+     {
+      "title": "Chen et al., Learning by Cheating",
+      "url": "https://arxiv.org/abs/1912.12294"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Learning Quadrupedal Locomotion over Challenging Terrain",
+    "authors": "Joonho Lee, Jemin Hwangbo, Lorenz Wellhausen, Vladlen Koltun, Marco Hutter",
+    "venue": "Science Robotics",
+    "year": 2020,
+    "arxiv": "2010.11251",
+    "url": "https://arxiv.org/abs/2010.11251"
+   }
+  },
+  {
+   "id": "s08",
+   "track": "spatial",
+   "concept": {
+    "title": "칼만 필터와 EKF (Kalman filter, extended Kalman filter)",
+    "refs": [
+     {
+      "title": "Labbe, Kalman and Bayesian Filters in Python",
+      "url": "https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python"
+     },
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "A Multi-State Constraint Kalman Filter for Vision-aided Inertial Navigation",
+    "authors": "Anastasios I. Mourikis, Stergios I. Roumeliotis",
+    "venue": "ICRA",
+    "year": 2007,
+    "url": "https://www-users.cse.umn.edu/~stergios/papers/ICRA07-MSCKF.pdf"
+   }
+  },
+  {
+   "id": "r08",
+   "track": "robotics",
+   "concept": {
+    "title": "Behavior cloning과 covariate shift (Imitation learning basics)",
+    "refs": [
+     {
+      "title": "Osa et al., An Algorithmic Perspective on Imitation Learning",
+      "url": "https://arxiv.org/abs/1811.06711"
+     }
+    ]
+   },
+   "classic": {
+    "title": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (DAgger)",
+    "authors": "Stéphane Ross, Geoffrey J. Gordon, J. Andrew Bagnell",
+    "venue": "AISTATS",
+    "year": 2011,
+    "arxiv": "1011.0686",
+    "url": "https://arxiv.org/abs/1011.0686"
+   }
+  },
+  {
+   "id": "s09",
+   "track": "spatial",
+   "concept": {
+    "title": "IMU 측정 모델과 Preintegration (IMU bias/noise model, preintegration)",
+    "refs": [
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     },
+     {
+      "title": "Solà, Quaternion kinematics for the error-state Kalman filter",
+      "url": "https://arxiv.org/abs/1711.02508"
+     }
+    ]
+   },
+   "classic": {
+    "title": "On-Manifold Preintegration for Real-Time Visual-Inertial Odometry",
+    "authors": "Christian Forster, Luca Carlone, Frank Dellaert, Davide Scaramuzza",
+    "venue": "IEEE T-RO",
+    "year": 2017,
+    "arxiv": "1512.02363",
+    "url": "https://arxiv.org/abs/1512.02363"
+   }
+  },
+  {
+   "id": "r09",
+   "track": "robotics",
+   "concept": {
+    "title": "모션 모방 보상과 참조 동작 추적 (Motion imitation, tracking rewards)",
+    "refs": [
+     {
+      "title": "Peng et al., AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control",
+      "url": "https://arxiv.org/abs/2104.02180"
+     }
+    ]
+   },
+   "classic": {
+    "title": "DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills",
+    "authors": "Xue Bin Peng, Pieter Abbeel, Sergey Levine, Michiel van de Panne",
+    "venue": "SIGGRAPH (ACM TOG)",
+    "year": 2018,
+    "arxiv": "1804.02717",
+    "url": "https://arxiv.org/abs/1804.02717"
+   }
+  },
+  {
+   "id": "s10",
+   "track": "spatial",
+   "concept": {
+    "title": "슬라이딩 윈도우와 Marginalization (Schur complement, sliding-window optimization)",
+    "refs": [
+     {
+      "title": "Dellaert & Kaess, Factor Graphs for Robot Perception",
+      "url": "https://www.cs.cmu.edu/~kaess/pub/Dellaert17fnt.pdf"
+     },
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "VINS-Mono: A Robust and Versatile Monocular Visual-Inertial State Estimator",
+    "authors": "Tong Qin, Peiliang Li, Shaojie Shen",
+    "venue": "IEEE T-RO",
+    "year": 2018,
+    "arxiv": "1708.03852",
+    "url": "https://arxiv.org/abs/1708.03852"
+   }
+  },
+  {
+   "id": "r10",
+   "track": "robotics",
+   "concept": {
+    "title": "역기구학과 모션 리타게팅 (Inverse kinematics, human-to-humanoid retargeting)",
+    "refs": [
+     {
+      "title": "Lynch & Park, Modern Robotics",
+      "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
+    "authors": "Tairan He, Zhengyi Luo, Wenli Xiao, Chong Zhang, Kris Kitani, Changliu Liu, Guanya Shi",
+    "venue": "IROS",
+    "year": 2024,
+    "arxiv": "2403.04436",
+    "url": "https://arxiv.org/abs/2403.04436"
+   }
+  },
+  {
+   "id": "s11",
+   "track": "spatial",
+   "concept": {
+    "title": "Factor graph와 MAP 추정, 희소 행렬 분해 (Factor graphs, MAP inference, sparse QR/Cholesky)",
+    "refs": [
+     {
+      "title": "Dellaert & Kaess, Factor Graphs for Robot Perception",
+      "url": "https://www.cs.cmu.edu/~kaess/pub/Dellaert17fnt.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "iSAM2: Incremental Smoothing and Mapping Using the Bayes Tree",
+    "authors": "Michael Kaess, Hordur Johannsson, Richard Roberts, Viorela Ila, John Leonard, Frank Dellaert",
+    "venue": "IJRR",
+    "year": 2012,
+    "url": "https://www.cs.cmu.edu/~kaess/pub/Kaess12ijrr.pdf"
+   }
+  },
+  {
+   "id": "r11",
+   "track": "robotics",
+   "concept": {
+    "title": "Action chunking과 CVAE (Action chunks, temporal ensembling, conditional VAE)",
+    "refs": [
+     {
+      "title": "Kingma & Welling, Auto-Encoding Variational Bayes",
+      "url": "https://arxiv.org/abs/1312.6114"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ACT / ALOHA)",
+    "authors": "Tony Z. Zhao, Vikash Kumar, Sergey Levine, Chelsea Finn",
+    "venue": "RSS",
+    "year": 2023,
+    "arxiv": "2304.13705",
+    "url": "https://arxiv.org/abs/2304.13705"
+   }
+  },
+  {
+   "id": "s12",
+   "track": "spatial",
+   "concept": {
+    "title": "ICP와 점군 정합 (Point-to-point / point-to-plane ICP)",
+    "refs": [
+     {
+      "title": "Szeliski, Computer Vision: Algorithms and Applications (2nd ed.)",
+      "url": "https://szeliski.org/Book/"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Generalized-ICP",
+    "authors": "Aleksandr Segal, Dirk Haehnel, Sebastian Thrun",
+    "venue": "RSS",
+    "year": 2009,
+    "url": "https://www.roboticsproceedings.org/rss05/p21.pdf"
+   }
+  },
+  {
+   "id": "r12",
+   "track": "robotics",
+   "concept": {
+    "title": "확산 모델: forward/reverse process와 score (Denoising diffusion)",
+    "refs": [
+     {
+      "title": "Lilian Weng, What are Diffusion Models?",
+      "url": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models/"
+     },
+     {
+      "title": "Luo, Understanding Diffusion Models: A Unified Perspective",
+      "url": "https://arxiv.org/abs/2208.11970"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Denoising Diffusion Probabilistic Models",
+    "authors": "Jonathan Ho, Ajay Jain, Pieter Abbeel",
+    "venue": "NeurIPS",
+    "year": 2020,
+    "arxiv": "2006.11239",
+    "url": "https://arxiv.org/abs/2006.11239"
+   }
+  },
+  {
+   "id": "s13",
+   "track": "spatial",
+   "concept": {
+    "title": "LiDAR 특징 추출과 스캔 정합 (Edge/planar features, scan-to-map registration)",
+    "refs": [
+     {
+      "title": "Cadena et al., Past, Present, and Future of SLAM",
+      "url": "https://arxiv.org/abs/1606.05830"
+     }
+    ]
+   },
+   "classic": {
+    "title": "LOAM: Lidar Odometry and Mapping in Real-time",
+    "authors": "Ji Zhang, Sanjiv Singh",
+    "venue": "RSS",
+    "year": 2014,
+    "url": "https://www.roboticsproceedings.org/rss10/p07.pdf"
+   }
+  },
+  {
+   "id": "r13",
+   "track": "robotics",
+   "concept": {
+    "title": "조건부 생성으로서의 정책 (Policies as conditional generative models, multimodal actions)",
+    "refs": [
+     {
+      "title": "Luo, Understanding Diffusion Models: A Unified Perspective",
+      "url": "https://arxiv.org/abs/2208.11970"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+    "authors": "Cheng Chi, Siyuan Feng, Yilun Du, Zhenjia Xu, Eric Cousineau, Benjamin Burchfiel, Shuran Song",
+    "venue": "RSS",
+    "year": 2023,
+    "arxiv": "2303.04137",
+    "url": "https://arxiv.org/abs/2303.04137"
+   }
+  },
+  {
+   "id": "s14",
+   "track": "spatial",
+   "concept": {
+    "title": "Iterated EKF와 tightly-coupled LiDAR-inertial 융합 (IEKF, error-state)",
+    "refs": [
+     {
+      "title": "Solà, Quaternion kinematics for the error-state Kalman filter",
+      "url": "https://arxiv.org/abs/1711.02508"
+     },
+     {
+      "title": "Barfoot, State Estimation for Robotics",
+      "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "FAST-LIO2: Fast Direct LiDAR-inertial Odometry",
+    "authors": "Wei Xu, Yixi Cai, Dongjiao He, Jiarong Lin, Fu Zhang",
+    "venue": "IEEE T-RO",
+    "year": 2022,
+    "arxiv": "2107.06829",
+    "url": "https://arxiv.org/abs/2107.06829"
+   }
+  },
+  {
+   "id": "r14",
+   "track": "robotics",
+   "concept": {
+    "title": "Transformer와 행동 토큰화 (Self-attention, action discretization)",
+    "refs": [
+     {
+      "title": "Vaswani et al., Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762"
+     },
+     {
+      "title": "Jay Alammar, The Illustrated Transformer",
+      "url": "https://jalammar.github.io/illustrated-transformer/"
+     }
+    ]
+   },
+   "classic": {
+    "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+    "authors": "Anthony Brohan, Noah Brown, Justice Carbajal, et al.",
+    "venue": "RSS",
+    "year": 2023,
+    "arxiv": "2212.06817",
+    "url": "https://arxiv.org/abs/2212.06817"
+   }
+  },
+  {
+   "id": "s15",
+   "track": "spatial",
+   "concept": {
+    "title": "루프 클로저와 장소 인식 (Loop closure, visual place recognition, VLAD)",
+    "refs": [
+     {
+      "title": "Cadena et al., Past, Present, and Future of SLAM",
+      "url": "https://arxiv.org/abs/1606.05830"
+     }
+    ]
+   },
+   "classic": {
+    "title": "NetVLAD: CNN architecture for weakly supervised place recognition",
+    "authors": "Relja Arandjelović, Petr Gronat, Akihiko Torii, Tomas Pajdla, Josef Sivic",
+    "venue": "CVPR",
+    "year": 2016,
+    "arxiv": "1511.07247",
+    "url": "https://arxiv.org/abs/1511.07247"
+   }
+  },
+  {
+   "id": "r15",
+   "track": "robotics",
+   "concept": {
+    "title": "대조 학습과 비전-언어 임베딩 (Contrastive learning, InfoNCE)",
+    "refs": [
+     {
+      "title": "van den Oord et al., Representation Learning with Contrastive Predictive Coding",
+      "url": "https://arxiv.org/abs/1807.03748"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+    "authors": "Alec Radford, Jong Wook Kim, Chris Hallacy, et al.",
+    "venue": "ICML",
+    "year": 2021,
+    "arxiv": "2103.00020",
+    "url": "https://arxiv.org/abs/2103.00020"
+   }
+  },
+  {
+   "id": "s16",
+   "track": "spatial",
+   "concept": {
+    "title": "TSDF와 볼류메트릭 융합 (Truncated signed distance function, volumetric fusion)",
+    "refs": [
+     {
+      "title": "Curless & Levoy, A Volumetric Method for Building Complex Models from Range Images",
+      "url": "https://graphics.stanford.edu/papers/volrange/volrange.pdf"
+     }
+    ]
+   },
+   "classic": {
+    "title": "KinectFusion: Real-Time Dense Surface Mapping and Tracking",
+    "authors": "Richard A. Newcombe, Shahram Izadi, Otmar Hilliges, et al.",
+    "venue": "ISMAR",
+    "year": 2011,
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ismar2011.pdf"
+   }
+  },
+  {
+   "id": "r16",
+   "track": "robotics",
+   "concept": {
+    "title": "VLM에서 VLA로: 행동을 텍스트 토큰으로 (Vision-language-action models, co-fine-tuning)",
+    "refs": [
+     {
+      "title": "Brohan et al., RT-1: Robotics Transformer",
+      "url": "https://arxiv.org/abs/2212.06817"
+     }
+    ]
+   },
+   "classic": {
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "authors": "Anthony Brohan, Noah Brown, Justice Carbajal, et al.",
+    "venue": "CoRL",
+    "year": 2023,
+    "arxiv": "2307.15818",
+    "url": "https://arxiv.org/abs/2307.15818"
+   }
+  },
+  {
+   "id": "s17",
+   "track": "spatial",
+   "concept": {
+    "title": "Correlation volume과 학습된 반복 최적화 (Optical flow, RAFT-style recurrent updates, differentiable BA)",
+    "refs": [
+     {
+      "title": "Teed & Deng, RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+      "url": "https://arxiv.org/abs/2003.12039"
+     }
+    ]
+   },
+   "classic": {
+    "title": "DROID-SLAM: Deep Visual SLAM for Monocular, Stereo, and RGB-D Cameras",
+    "authors": "Zachary Teed, Jia Deng",
+    "venue": "NeurIPS",
+    "year": 2021,
+    "arxiv": "2108.10869",
+    "url": "https://arxiv.org/abs/2108.10869"
+   }
+  },
+  {
+   "id": "r17",
+   "track": "robotics",
+   "concept": {
+    "title": "LLM 계획과 affordance grounding (Language planning grounded in robot skills)",
+    "refs": [
+     {
+      "title": "Huang et al., Inner Monologue: Embodied Reasoning through Planning with Language Models",
+      "url": "https://arxiv.org/abs/2207.05608"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan)",
+    "authors": "Michael Ahn, Anthony Brohan, Noah Brown, et al.",
+    "venue": "CoRL",
+    "year": 2022,
+    "arxiv": "2204.01691",
+    "url": "https://arxiv.org/abs/2204.01691"
+   }
+  },
+  {
+   "id": "s18",
+   "track": "spatial",
+   "concept": {
+    "title": "볼륨 렌더링과 위치 인코딩 (Volume rendering, positional encoding)",
+    "refs": [
+     {
+      "title": "Tagliasacchi & Mildenhall, Volume Rendering Digest (for NeRF)",
+      "url": "https://arxiv.org/abs/2209.02417"
+     }
+    ]
+   },
+   "classic": {
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "authors": "Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, Ren Ng",
+    "venue": "ECCV",
+    "year": 2020,
+    "arxiv": "2003.08934",
+    "url": "https://arxiv.org/abs/2003.08934"
+   }
+  },
+  {
+   "id": "r18",
+   "track": "robotics",
+   "concept": {
+    "title": "Cross-embodiment 데이터와 일반화 (Multi-robot datasets, action space alignment)",
+    "refs": [
+     {
+      "title": "Octo Model Team, Octo: An Open-Source Generalist Robot Policy",
+      "url": "https://arxiv.org/abs/2405.12213"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+    "authors": "Open X-Embodiment Collaboration",
+    "venue": "ICRA",
+    "year": 2024,
+    "arxiv": "2310.08864",
+    "url": "https://arxiv.org/abs/2310.08864"
+   }
+  },
+  {
+   "id": "s19",
+   "track": "spatial",
+   "concept": {
+    "title": "3D Gaussian과 스플래팅 래스터화 (Anisotropic Gaussians, EWA splatting, alpha blending)",
+    "refs": [
+     {
+      "title": "Chen & Wang, A Survey on 3D Gaussian Splatting",
+      "url": "https://arxiv.org/abs/2401.03890"
+     }
+    ]
+   },
+   "classic": {
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "authors": "Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler, George Drettakis",
+    "venue": "SIGGRAPH (ACM TOG)",
+    "year": 2023,
+    "arxiv": "2308.04079",
+    "url": "https://arxiv.org/abs/2308.04079"
+   }
+  },
+  {
+   "id": "r19",
+   "track": "robotics",
+   "concept": {
+    "title": "파라미터 효율 미세조정 LoRA (Low-rank adaptation)",
+    "refs": [
+     {
+      "title": "Hu et al., LoRA: Low-Rank Adaptation of Large Language Models",
+      "url": "https://arxiv.org/abs/2106.09685"
+     }
+    ]
+   },
+   "classic": {
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, et al.",
+    "venue": "CoRL",
+    "year": 2024,
+    "arxiv": "2406.09246",
+    "url": "https://arxiv.org/abs/2406.09246"
+   }
+  },
+  {
+   "id": "s20",
+   "track": "spatial",
+   "concept": {
+    "title": "Pointmap 회귀와 feed-forward 3D 복원 (Pointmaps, cross-view pretraining)",
+    "refs": [
+     {
+      "title": "Weinzaepfel et al., CroCo: Self-Supervised Pre-training for 3D Vision Tasks by Cross-View Completion",
+      "url": "https://arxiv.org/abs/2210.10716"
+     }
+    ]
+   },
+   "classic": {
+    "title": "DUSt3R: Geometric 3D Vision Made Easy",
+    "authors": "Shuzhe Wang, Vincent Leroy, Yohann Cabon, Boris Chidlovskii, Jerome Revaud",
+    "venue": "CVPR",
+    "year": 2024,
+    "arxiv": "2312.14132",
+    "url": "https://arxiv.org/abs/2312.14132"
+   }
+  },
+  {
+   "id": "r20",
+   "track": "robotics",
+   "concept": {
+    "title": "Flow matching과 연속 정규화 흐름 (Flow matching, rectified flow)",
+    "refs": [
+     {
+      "title": "Lipman et al., Flow Matching Guide and Code",
+      "url": "https://arxiv.org/abs/2412.06264"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Flow Matching for Generative Modeling",
+    "authors": "Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le",
+    "venue": "ICLR",
+    "year": 2023,
+    "arxiv": "2210.02747",
+    "url": "https://arxiv.org/abs/2210.02747"
+   }
+  },
+  {
+   "id": "s21",
+   "track": "spatial",
+   "concept": {
+    "title": "3D Scene Graph와 계층적 공간 표현 (3D scene graphs, places/rooms hierarchy)",
+    "refs": [
+     {
+      "title": "Rosinol et al., 3D Dynamic Scene Graphs",
+      "url": "https://arxiv.org/abs/2002.06289"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Hydra: A Real-time Spatial Perception System for 3D Scene Graph Construction and Optimization",
+    "authors": "Nathan Hughes, Yun Chang, Luca Carlone",
+    "venue": "RSS",
+    "year": 2022,
+    "arxiv": "2201.13360",
+    "url": "https://arxiv.org/abs/2201.13360"
+   }
+  },
+  {
+   "id": "r21",
+   "track": "robotics",
+   "concept": {
+    "title": "Action expert와 flow-matching 행동 생성 (VLM backbone + action expert)",
+    "refs": [
+     {
+      "title": "Lipman et al., Flow Matching for Generative Modeling",
+      "url": "https://arxiv.org/abs/2210.02747"
+     }
+    ]
+   },
+   "classic": {
+    "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+    "authors": "Kevin Black, Noah Brown, Danny Driess, et al.",
+    "venue": "RSS",
+    "year": 2025,
+    "arxiv": "2410.24164",
+    "url": "https://arxiv.org/abs/2410.24164"
+   }
+  },
+  {
+   "id": "s22",
+   "track": "spatial",
+   "concept": {
+    "title": "Vision Transformer와 multi-view attention (ViT, alternating frame/global attention)",
+    "refs": [
+     {
+      "title": "Dosovitskiy et al., An Image is Worth 16x16 Words (ViT)",
+      "url": "https://arxiv.org/abs/2010.11929"
+     }
+    ]
+   },
+   "classic": {
+    "title": "VGGT: Visual Geometry Grounded Transformer",
+    "authors": "Jianyuan Wang, Minghao Chen, Nikita Karaev, Andrea Vedaldi, Christian Rupprecht, David Novotny",
+    "venue": "CVPR",
+    "year": 2025,
+    "arxiv": "2503.11651",
+    "url": "https://arxiv.org/abs/2503.11651"
+   }
+  },
+  {
+   "id": "r22",
+   "track": "robotics",
+   "concept": {
+    "title": "World model과 잠재 공간 상상 (World models, latent dynamics, imagination)",
+    "refs": [
+     {
+      "title": "Ha & Schmidhuber, World Models",
+      "url": "https://arxiv.org/abs/1803.10122"
+     }
+    ]
+   },
+   "classic": {
+    "title": "Mastering Diverse Domains through World Models (DreamerV3)",
+    "authors": "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap",
+    "venue": "Nature",
+    "year": 2025,
+    "arxiv": "2301.04104",
+    "url": "https://arxiv.org/abs/2301.04104"
+   }
+  }
+ ]
+}

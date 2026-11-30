@@ -12,6 +12,7 @@ Writes into DIR:
   papers.json     ranked id lists per platform, plus details (abstract, v1 time, figure, code) per unseen paper
   news.json       ranked items per platform with the article (or GeekNews topic) text
   github.json     the daily/weekly/monthly trending lists, plus created time and README per repository
+  study.json      the next unit of data/study/curriculum.json, with its classic paper's arXiv abstract when it has one
 
 Items already published on an earlier day are listed with "seen": true and are not fetched in detail.
 Only the standard library is used.
@@ -652,6 +653,21 @@ def github_trending():
 
 # ---------- main
 
+@source("study")
+def study(today):
+    """Next study unit; its classic paper's abstract comes from arXiv when the paper is there."""
+    out = subprocess.run([sys.executable, str(ROOT / "scripts" / "publish_day.py"), "study", "--today", today],
+                         capture_output=True, text=True, encoding="utf-8", check=True,
+                         env={**os.environ, "PYTHONIOENCODING": "utf-8"}).stdout
+    unit = json.loads(out)["next"]
+    if unit and unit["classic"].get("arxiv"):
+        meta = arxiv_meta([unit["classic"]["arxiv"]]).get(unit["classic"]["arxiv"])
+        if not meta:
+            raise RuntimeError(f"arXiv has no entry for {unit['classic']['arxiv']}")
+        unit["classic"]["abstract"] = meta["abstract"]
+    return {"unit": unit}
+
+
 def write(path, obj):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
@@ -673,6 +689,7 @@ def main():
     write(out / "papers.json", collect_papers(seen))
     write(out / "news.json", collect_news(seen))
     write(out / "github.json", github_trending() or {})
+    write(out / "study.json", study(today) or {})
     write(out / "manifest.json", {"date": today, "startedAt": started.isoformat(timespec="seconds"),
                                   "finishedAt": datetime.now(KST).isoformat(timespec="seconds"), "status": status})
     failed = [k for k, v in status.items() if v != "ok"]

@@ -19,11 +19,12 @@
     open: new Set(), broken: new Set(), marks: { read: {} },
     conf: { loaded: false, loading: false, confs: [], notes: {}, papers: [], pick: "all", year: null, winners: false },
     gh: { loaded: false, loading: false, repos: [], updated: null, period: "daily" },
+    study: { loaded: false, loading: false, units: [] },
   };
   const $ = (id) => document.getElementById(id);
   const CONF_ORDER = ["icra", "iros", "rss", "corl"];
 
-  try { const k = localStorage.getItem("tr.kind"); if (["all", "paper", "news", "conf", "gh"].includes(k)) S.kind = k; } catch (e) {}
+  try { const k = localStorage.getItem("tr.kind"); if (["all", "paper", "news", "study", "conf", "gh"].includes(k)) S.kind = k; } catch (e) {}
   try { const m = JSON.parse(localStorage.getItem("tr.marks") || "null"); if (m && typeof m === "object") S.marks = { read: m.read || {} }; } catch (e) {}
   function saveMarks() { try { localStorage.setItem("tr.marks", JSON.stringify(S.marks)); } catch (e) {} }
 
@@ -116,7 +117,8 @@
     let day;
     try {
       const d = await getJSON("days/" + date + ".json");
-      day = { date, keywords: arr(d.keywords), failed: arr(d.failed), items: arr(d.items).filter((i) => i && typeof i.id === "string").map((i) => ({ ...i, date })) };
+      day = { date, keywords: arr(d.keywords), failed: arr(d.failed), items: arr(d.items).filter((i) => i && typeof i.id === "string").map((i) => ({ ...i, date })),
+        study: d.study && typeof d.study === "object" && d.study.concept && d.study.classic ? d.study : null };
     } catch (e) {
       day = { date, keywords: [], failed: [], items: [], error: true };
     }
@@ -479,6 +481,98 @@
         : el("div", { class: "empty" }, el("span", { text: "조건에 맞는 저장소가 없어요." }))));
   }
 
+  // Study: one essential concept and one classic paper a day, taken in order from data/study/curriculum.json
+  const TRACK_LABEL = { spatial: "SLAM·Spatial", robotics: "로보틱스" };
+  const studyDayNo = (date) => S.index.filter((d) => d.study && d.date <= date).length;
+  // Concept titles read "한국어 제목 (English terms)": the English part is shown as a subtitle
+  const splitTitle = (t) => { const m = str(t).match(/^(.+?) \((.+)\)$/); return m ? [m[1], m[2]] : [str(t), ""]; };
+
+  // Open one of the day's papers from the concept card: switch to the full list, expand the row and scroll to it
+  function focusItem(id) {
+    S.kind = "all"; S.kw = null; S.plat.paper = "all"; S.more.paper = true; S.open.add(id);
+    try { localStorage.setItem("tr.kind", S.kind); } catch (e) {}
+    render();
+    const r = [...document.querySelectorAll(".row[data-id]")].find((n) => n.dataset.id === id);
+    if (r) r.scrollIntoView({ block: "start" });
+  }
+
+  function studyCard(day, part, full) {
+    const st = day.study, p = st[part] || {}, isConcept = part === "concept";
+    const id = `study:${st.unit}:${part}`, open = full || S.open.has(id);
+    const url = safeUrl(p.url);
+    const aid = typeof p.arxiv === "string" && /^\d{4}\.\d{4,5}$/.test(p.arxiv) ? p.arxiv : null;
+    const link = (cls, href, text) => el("a", { class: "src " + cls, href, target: "_blank", rel: "noopener", text });
+    const kids = [
+      el("div", { class: "study-top" }, el("span", { class: "study-kicker", text: isConcept ? "필수 개념" : "고전 논문" }),
+        full ? null : el("button", { class: "mini", "aria-expanded": String(open), onclick: () => toggleOpen(id), text: open ? "접기 ▴" : "자세히 ▾" })),
+      el("h3", { class: "title" }, url ? el("a", { href: url, target: "_blank", rel: "noopener", text: str(p.title) }) : isConcept ? splitTitle(p.title)[0] : str(p.title)),
+      el("p", { class: "study-by", text: isConcept ? splitTitle(p.title)[1] : [str(p.authors), [str(p.venue), p.year].filter(Boolean).join(" ")].filter(Boolean).join(" · ") }),
+      p.oneLine ? el("p", { class: "oneline", text: str(p.oneLine) }) : null,
+    ];
+    if (open) {
+      const bullets = arr(p.bullets).filter((b) => b && typeof b.text === "string");
+      if (bullets.length) kids.push(el("ul", { class: "details" }, bullets.map((b) => el("li", null, el("span", { class: "k", text: str(b.label) || "·" }), el("span", { text: b.text })))));
+      const fs = arr(p.formulas).filter((f) => f && typeof f.expr === "string");
+      if (fs.length) kids.push(el("div", { class: "formulas" }, fs.map((f) => el("figure", { class: "formula" }, el("code", { text: f.expr }), f.note ? el("figcaption", { text: str(f.note) }) : null))));
+      const related = arr(p.related).map((rid) => day.items.find((i) => i.id === rid)).filter(Boolean);
+      if (related.length) kids.push(el("div", { class: "posted related" }, el("span", { class: "k", text: "오늘 논문" }),
+        el("span", { class: "rel-list" }, related.map((i) => el("button", { class: "rel", onclick: () => focusItem(i.id), text: str(i.title) })))));
+      const links = isConcept
+        ? arr(p.refs).filter((r) => r && safeUrl(r.url)).map((r) => link("orig", r.url, str(r.title)))
+        : [aid ? link("alphaxiv", `https://www.alphaxiv.org/abs/${aid}`, "alphaXiv") : null, aid ? link("arxiv", `https://arxiv.org/abs/${aid}`, "arXiv") : url ? link("orig", url, "원문") : null].filter(Boolean);
+      if (links.length) kids.push(el("div", { class: "posted refs" }, el("span", { class: "k", text: isConcept ? "참고" : "읽기" }), el("span", { class: "ref-list" }, links)));
+    }
+    return el("article", { class: "study-card " + part }, kids);
+  }
+
+  function studySection(day, full) {
+    if (!day || !day.study) return null;
+    const n = studyDayNo(day.date);
+    return el("section", { class: "section study", "data-kind": "study" },
+      el("h2", { class: "section-head" }, el("span", { text: "오늘의 공부" }), el("span", { text: [TRACK_LABEL[day.study.track], n ? n + "일째" : ""].filter(Boolean).join(" · ") })),
+      el("div", { class: "study-cards" }, studyCard(day, "concept", full), studyCard(day, "classic", full)));
+  }
+
+  async function loadCurriculum() {
+    const C = S.study;
+    C.loading = true;
+    try {
+      C.units = arr((await getJSON("study/curriculum.json")).units).filter((u) => u && typeof u.id === "string" && u.concept && u.classic);
+    } catch (e) {
+      C.error = true;
+    }
+    C.loaded = true; C.loading = false;
+    renderFeed();
+  }
+
+  // Study tab: the selected day's cards in full, then the whole curriculum with the day each unit was published
+  function renderStudy() {
+    const feed = $("feed"), C = S.study;
+    if (!S.loaded) { feed.replaceChildren(el("div", { class: "empty" }, el("span", { text: "불러오는 중…" }))); return; }
+    const day = S.days.get(S.date);
+    const top = studySection(day, true) || el("div", { class: "empty" }, el("span", { text: "이 날짜에는 공부 카드가 없어요." }));
+    if (!C.loaded && !C.loading) loadCurriculum();
+    const doneAt = new Map(S.index.filter((d) => d.study && typeof d.study.unit === "string").map((d) => [d.study.unit, d.date]));
+    const cur = day && day.study ? day.study.unit : null;
+    const units = C.units;
+    const body = !C.loaded ? el("div", { class: "empty" }, el("span", { text: "불러오는 중…" }))
+      : C.error || !units.length ? el("div", { class: "empty" }, el("span", { text: "커리큘럼을 불러오지 못했어요." }))
+      : el("ol", { class: "list syllabus" }, units.map((u, n) => {
+          const d = doneAt.get(u.id);
+          return el("li", { class: "syl" + (d ? " done" : "") + (u.id === cur ? " cur" : "") },
+            el("span", { class: "rank", text: n + 1 }),
+            el("div", { class: "syl-body" },
+              el("span", { class: "syl-concept", text: splitTitle(u.concept.title)[0] }),
+              el("span", { class: "syl-classic" }, el("span", { class: "syl-track", text: TRACK_LABEL[u.track] || "" }), splitTitle(u.concept.title)[1]),
+              el("span", { class: "syl-classic" }, el("span", { class: "syl-track", text: "고전" }), str(u.classic.title))),
+            d ? el("button", { class: "mini", onclick: () => goDate(d), text: fmtDate(d) }) : el("span", { class: "syl-next", text: "예정" }));
+        }));
+    feed.replaceChildren(top, el("section", { class: "section" },
+      el("h2", { class: "section-head" }, el("span", { text: "커리큘럼" }), el("span", { text: units.length ? `${units.filter((u) => doneAt.has(u.id)).length} / ${units.length}` : "" })),
+      el("p", { class: "confnote", text: "SLAM·Spatial과 로보틱스를 번갈아, 필수 개념 하나와 그 개념 위에 선 고전 논문 한 편을 하루에 한 쌍씩 다뤄요." }),
+      body));
+  }
+
   // A redraw replaces all rows, including the button that was just tapped, and phone browsers then lose
   // their place and jump up. For redraws that change the list in place (더보기/접기, 자세히), keep the first
   // row on screen where it was; when that row is gone (after "접기"), keep its section's button where it was.
@@ -499,6 +593,7 @@
   function renderFeed() {
     if (S.kind === "conf") return renderConf();
     if (S.kind === "gh") return renderGh();
+    if (S.kind === "study") return renderStudy();
     const feed = $("feed");
     if (!S.loaded) { feed.replaceChildren(el("div", { class: "empty" }, el("span", { text: "불러오는 중…" }))); return; }
     if (!S.index.length) {
@@ -508,6 +603,7 @@
     const list = filtered();
     const papers = list.filter((i) => i.kind === "paper"), news = list.filter((i) => i.kind !== "paper");
     const out = [];
+    if (S.kind === "all" && !crossDay()) { const st = studySection(S.days.get(S.date), false); if (st) out.push(st); }
     if (S.kind !== "news") out.push(section("paper", "논문", "편", papers, "조건에 맞는 논문이 없어요."));
     if (S.kind !== "paper") out.push(section("news", "뉴스", "건", news, "조건에 맞는 뉴스가 없어요."));
     feed.replaceChildren(...out);
@@ -562,6 +658,7 @@
 
   function render() {
     document.body.classList.toggle("conf-mode", S.kind === "conf" || S.kind === "gh"); // dashboards: no date bar, word cloud or heatmap
+    document.body.classList.toggle("study-mode", S.kind === "study"); // study: keeps the date bar, drops the word cloud, heatmap and search
     renderDates(); renderToday(); renderToolbar(); renderFeed(); renderHeat(); renderStatus();
   }
 
