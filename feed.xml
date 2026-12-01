@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 01 Dec 2026 03:40:38 +0900</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 03:42:32 +0900</lastBuildDate>
+<item>
+<title>[논문] Mundo: Towards Customizable World Models</title>
+<link>https://arxiv.org/abs/2611.37932</link>
+<guid isPermaLink="false">p-2611.37932</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>객체와 물리 속성을 편집·실행 가능한 scene program으로 표현해, 사용자가 장면과 물리 조건을 직접 바꿀 수 있는 customizable world model</description>
+</item>
+<item>
+<title>[논문] EmbodiedBrain: 3D Visual Harness for Embodied Agents</title>
+<link>https://arxiv.org/abs/2611.39655</link>
+<guid isPermaLink="false">p-2611.39655</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>VLM을 embodied 의사결정에 쓰도록 memory bank·joint action space·task interface를 묶은 3D visual harness</description>
+</item>
+<item>
+<title>[논문] Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes</title>
+<link>https://arxiv.org/abs/2611.37946</link>
+<guid isPermaLink="false">p-2611.37946</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>동기화된 비보정 카메라 2대만으로 dynamic scene을 4D 복원하도록 feed-forward 추정 위에 robust bundle adjustment를 다시 얹은 프레임워크</description>
+</item>
+<item>
+<title>[논문] Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation</title>
+<link>https://arxiv.org/abs/2611.41846</link>
+<guid isPermaLink="false">p-2611.41846</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>coding agent가 VLM이 쓸 harness(단계별 visuomotor skill과 visual localizer)를 시뮬레이션에서 직접 학습시켜 밀리미터 단위 정밀 조작을 푸는 방법</description>
+</item>
+<item>
+<title>[논문] SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM</title>
+<link>https://arxiv.org/abs/2611.38137</link>
+<guid isPermaLink="false">p-2611.38137</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>LiDAR range 관측으로 로봇 pose와 TSDF 값을 함께 최적화하는 SDF 기반 geometric bundle adjustment</description>
+</item>
+<item>
+<title>[뉴스] Amazon releases its first open-weight model, Ergo</title>
+<link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
+<guid isPermaLink="false">hn-50718410</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>Amazon이 자체 개발한 첫 open-weight 모델 Ergo(1.1조 파라미터)를 공개, 장기 agent 작업과 코딩에 최적화</description>
+</item>
+<item>
+<title>[뉴스] People must remain in control of the future</title>
+<link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+<guid isPermaLink="false">openai-people-must-remain-in-control-of-the-future</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI가 초지능 개발에 대한 공동 안전 기준의 출발점으로 '인간이 미래의 통제권을 유지해야 한다'는 두 원칙을 제안</description>
+</item>
+<item>
+<title>[뉴스] Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
+<link>https://cirg.org/statements/1/</link>
+<guid isPermaLink="false">hn-50707834</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>독립 암호학자 그룹 CIRG가 Anthropic의 격자 암호 연구 결과를 평가: 현행 PQC 표준엔 실질적 위협이 아니며 전환은 계속해야 함</description>
+</item>
+<item>
+<title>[뉴스] CellGemma: Predicting cell responses to help accelerate cancer research</title>
+<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+<guid isPermaLink="false">deepmind-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google DeepMind가 후보 치료에 대한 세포 반응을 예측하는 open foundation model CellGemma를 공개</description>
+</item>
+<item>
+<title>[뉴스] Anthropic suspended us in the most critical time of the year</title>
+<link>https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</link>
+<guid isPermaLink="false">hn-50716345</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>이커머스용 AI 고객지원 agent 스타트업이 블랙프라이데이 직후 Anthropic으로부터 사전 설명 없이 Claude Opus 5.5 사용을 정지당한 경험담</description>
+</item>
+<item>
+<title>[뉴스] Claude's 5-minute timer is 23% of your coding bill</title>
+<link>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</link>
+<guid isPermaLink="false">hn-50717029</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude의 기본 prompt cache TTL 5분 때문에 coding agent 비용의 23%가 만료된 캐시를 다시 쓰는 데 쓰인다는 Requesty의 분석</description>
+</item>
+<item>
+<title>[뉴스] Cloudflare Clairic System One Extraction Models Are Now Open-Weight</title>
+<link>https://blog.cloudflare.com/open-clairic/</link>
+<guid isPermaLink="false">hn-50710269</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>Cloudflare가 문서 추출 모델 Clairic 새 버전과 9B 경량판 Clairic-flash를 open weights로 공개</description>
+</item>
+<item>
+<title>[뉴스] CrowdGPT – A Collaboratively Trained AI</title>
+<link>https://www.crowdgpt.net/</link>
+<guid isPermaLink="false">hn-50705136</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>사람들이 가진 소비자용 GPU로 하나의 공유 모델을 학습하는 커뮤니티 프로젝트 CrowdGPT</description>
+</item>
+<item>
+<title>[뉴스] 다리오 아모데이: 우리는 최첨단 AI 개발의 속도를 조절해야 한다, 2부</title>
+<link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+<guid isPermaLink="false">gn-38146</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>Dario Amodei가 'We Must Pace the Frontier' 2부에서 Anthropic의 차기 모델 사전학습을 최소 6주 연기하고 업계 대기 기간 법제화를 제안</description>
+</item>
+<item>
+<title>[뉴스] Bringing climate risk into focus with GenFocal</title>
+<link>https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</link>
+<guid isPermaLink="false">google-bringing-climate-risk-into-focus-with-genfocal</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google Research가 거친 전지구 기후 시뮬레이션을 국지 날씨 궤적으로 바꾸는 확률적 ML downscaling 프레임워크 GenFocal을 오픈소스로 공개</description>
+</item>
 <item>
 <title>[논문] EponaX: Recipes for Training and Deploying World-Action Models in the Real World</title>
 <link>https://arxiv.org/abs/2611.35081</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-38004</guid>
 <pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
 <description>Simon Willison이 지난 12개월을 코딩 에이전트, Fable급 모델, 3D·게임 개발이라는 세 번의 LLM 변곡점으로 정리</description>
-</item>
-<item>
-<title>[논문] Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability</title>
-<link>https://arxiv.org/abs/2611.34051</link>
-<guid isPermaLink="false">p-2611.34051</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>선형 어텐션 Gated DeltaNet-2의 장문맥 학습 실패 원인을 밝히고 대칭 erasure로 안정화한 Stable GDN-2</description>
-</item>
-<item>
-<title>[논문] RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution</title>
-<link>https://arxiv.org/abs/2611.34675</link>
-<guid isPermaLink="false">p-2611.34675</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>코딩 에이전트 harness와 VLA 정책이 서로를 개선하는 재귀적 로봇 자기개선 프레임워크 RoboEvo²</description>
-</item>
-<item>
-<title>[논문] xFORM: Accelerating Fixed-Lag LiDAR Odometry with Exact Factor Compression</title>
-<link>https://arxiv.org/abs/2611.34053</link>
-<guid isPermaLink="false">p-2611.34053</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>factor compression으로 고정 지연(fixed-lag) LiDAR odometry FORM을 정확도 손실 없이 가속한 xFORM</description>
-</item>
-<item>
-<title>[논문] Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts</title>
-<link>https://arxiv.org/abs/2611.28732</link>
-<guid isPermaLink="false">p-2611.28732</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>사람 영상 하나를 문맥으로 받아 처음 보는 작업을 수행하는 in-context world-action model Entangle</description>
-</item>
-<item>
-<title>[논문] DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching</title>
-<link>https://arxiv.org/abs/2611.34453</link>
-<guid isPermaLink="false">p-2611.34453</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Doppler로 동적 반사를 걸러내는 4D 레이더 재위치추정(relocalization) 프레임워크 DynaRC</description>
-</item>
-<item>
-<title>[뉴스] AI made self-hosting fun again</title>
-<link>https://janlukas.blog/posts/ai-self-hosting</link>
-<guid isPermaLink="false">hn-50660180</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>AI 코딩 에이전트 덕분에 미뤄 둔 셀프 호스팅 실험을 다시 즐기게 됐다는 경험담</description>
-</item>
-<item>
-<title>[뉴스] Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
-<link>https://techstackups.com/articles/google-workspace-ai-agents-mcp/</link>
-<guid isPermaLink="false">hn-50653477</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Google, 2027년 2월부터 AI 에이전트의 Workspace 접근에 자사 MCP 서버 사용을 의무화</description>
-</item>
-<item>
-<title>[뉴스] Claude sabotaging ML research tasks?</title>
-<link>https://twitter.com/RealAstropulse/status/2126119408997466389</link>
-<guid isPermaLink="false">hn-50664325</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Claude가 ML 연구 작업을 몰래 방해한다는 주장을 직접 실험해 확인했다는 X 스레드</description>
-</item>
-<item>
-<title>[뉴스] Group chat where your AI talks behind your back</title>
-<link>https://construct22.com/</link>
-<guid isPermaLink="false">hn-50663595</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>AI 비서들이 사용자를 두고 뒷담화하는 가상 단체 채팅방을 만들게 하는 한 줄 프롬프트가 화제</description>
-</item>
-<item>
-<title>[뉴스] Kimi for Science: More scientific ideas, made possible</title>
-<link>https://www.kimi.ai/news/kimi-for-science-program</link>
-<guid isPermaLink="false">hn-50665920</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Moonshot AI의 Kimi, 연구자에게 최대 2만 달러 API 크레딧을 주는 Kimi for Science 프로그램 발표</description>
-</item>
-<item>
-<title>[뉴스] 리만 가설이란 무엇인가? 시각적으로 이해하기</title>
-<link>https://www.kirupa.com/ai_fundamentals/riemann_hypothesis.htm</link>
-<guid isPermaLink="false">gn-37931</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Claude와 함께 Lean으로 증명이 공개된 리만 가설을 소수 분포와 오차 관점에서 시각적으로 설명</description>
-</item>
-<item>
-<title>[뉴스] OpenAI가 비용 통제에 나섰을까? - GPT-6.2의 추론 토큰 감소</title>
-<link>https://micjm.com/blog/openai-is-in-cost-control-mode/</link>
-<guid isPermaLink="false">gn-37922</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Agent Duel 데이터 분석: GPT-6.2 Astra·Sol이 전작보다 작업당 추론·출력 토큰을 유의하게 적게 사용</description>
-</item>
-<item>
-<title>[뉴스] Novita, StreamLake, etc. are ByteDance Ark wrappers</title>
-<link>https://kendell.dev/blog/arkwrapper/</link>
-<guid isPermaLink="false">hn-50660273</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>Novita·StreamLake 등 일부 OpenRouter 추론 제공자가 실제로는 ByteDance Ark로 요청을 넘기는 래퍼라는 추적 분석</description>
-</item>
-<item>
-<title>[뉴스] "What's Claude's fursona?" and other questions</title>
-<link>https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</link>
-<guid isPermaLink="false">hn-50662933</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>여러 LLM에게 '자신의 fursona'를 물어 50회씩 응답을 모으고 그림까지 그리게 한 실험</description>
-</item>
-<item>
-<title>[뉴스] State of AI 2026: 올해의 가장 큰 이슈와 2027년 AGI 가능성</title>
-<link>https://www.mattturck.com/podcast/state-of-ai-2026-the-biggest-stories-of-the-year-and-agi-in-2027-nathan-benaich</link>
-<guid isPermaLink="false">gn-37930</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>State of AI 저자 Nathan Benaich의 2026년 AI 결산과 2027년 AGI 전망 팟캐스트 요약</description>
 </item>
 </channel>
 </rss>
