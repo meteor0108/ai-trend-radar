@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 02 Dec 2026 03:42:32 +0900</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 03:43:08 +0900</lastBuildDate>
+<item>
+<title>[논문] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</title>
+<link>https://arxiv.org/abs/2612.02428</link>
+<guid isPermaLink="false">p-2612.02428</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>video model을 '장면을 직접 만드는 생성기'가 아니라, 위에서 정해 준 내용을 충실히 그리는 generative renderer로 보는 관점을 정리한 82쪽 서베이</description>
+</item>
+<item>
+<title>[논문] RoMA: VLM as Universal Robot Policy via Environment Scaling</title>
+<link>https://arxiv.org/abs/2611.41797</link>
+<guid isPermaLink="false">p-2611.41797</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>VLM 코딩 에이전트가 만든 5,000개 시뮬레이션 환경에서 Qwen3.8-27B를 post-training해, 외부 로봇 데이터 없이 end-to-end 로봇 policy로 쓰는 RoMA</description>
+</item>
+<item>
+<title>[논문] Stable3R: Streaming 3D Reconstruction with Stable Geometric References</title>
+<link>https://arxiv.org/abs/2611.41722</link>
+<guid isPermaLink="false">p-2611.41722</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>KV-cache 기반 streaming 3D reconstruction이 초기 프레임 편향을 끝까지 끌고 가는 문제를, lookahead attention과 prefix 기준 pose anchoring으로 푸는 Stable3R</description>
+</item>
+<item>
+<title>[논문] LeanWAM: Lean Imagination for Efficient World Action Model Training</title>
+<link>https://arxiv.org/abs/2612.02077</link>
+<guid isPermaLink="false">p-2612.02077</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>World Action Model 학습에서 미래 프레임 토큰을 모든 층에서 갱신하지 않도록 sparse depth routing을 적용해 학습 비용을 최대 2.04배 줄인 LeanWAM</description>
+</item>
+<item>
+<title>[논문] Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2611.41905</link>
+<guid isPermaLink="false">p-2611.41905</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>SfM이 추정한 카메라 pose와 3D 점을 patch 정렬 토큰으로 feed-forward pointmap 예측기에 주입해, 전역적으로 일관된 dense 재구성을 얻는 Scaffold3D (NeurIPS 2026)</description>
+</item>
+<item>
+<title>[뉴스] Amazon Ergo: A fast, cost-effective open-weights model</title>
+<link>https://www.aboutamazon.com/amazon-ergo</link>
+<guid isPermaLink="false">hn-50718402</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>Amazon이 기업용 에이전트·소프트웨어 개발용 추론 모델 Ergo를 오픈 웨이트로 공개: 1.1조 파라미터 MoE(토큰당 550억 활성), 100만 토큰 컨텍스트</description>
+</item>
+<item>
+<title>[뉴스] Gemini 4 Live and Gemini 4 Live Translate</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+<guid isPermaLink="false">hn-50732125</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google이 실시간 음성 모델 Gemini 4 Live와 70개 이상 언어의 실시간 통역 모델 Gemini 4 Live Translate를 공개</description>
+</item>
+<item>
+<title>[뉴스] Cryptopocalypse</title>
+<link>https://www.argmin.net/p/cryptopocalypse</link>
+<guid isPermaLink="false">hn-50716305</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>'AI가 RSA를 깼다'는 소문의 실체: Anthropic이 공개한 결과는 특정 양자내성 암호 제안을 겨냥한 순수 이론적 양자 알고리듬이었다는 비판 글</description>
+</item>
+<item>
+<title>[뉴스] The Bitter Lesson Ate Your AI Factory</title>
+<link>https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</link>
+<guid isPermaLink="false">hn-50727922</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>'The Bitter Lesson Ate Your AI Factory': 모델 위에 얹은 워크플로·하네스·스킬은 다음 모델이 나오면 쓸모없어진다는 주장</description>
+</item>
+<item>
+<title>[뉴스] Code-driven AI illustrations are more useful than images from image models</title>
+<link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
+<guid isPermaLink="false">hn-50724017</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>Simon Willison: 최신 LLM이 코드(SVG 등)로 그린 일러스트가 이미지 생성 모델 결과보다 편집 가능해 더 유용하다</description>
+</item>
+<item>
+<title>[뉴스] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)</title>
+<link>https://caveman.so/news/introducing-caveling-2-mini</link>
+<guid isPermaLink="false">hn-50721160</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>Thinking Machines의 Inkling-2-Mini를 post-training해 과도한 reasoning 루프를 줄인 Caveling-2-Mini를 Apache-2.0으로 공개</description>
+</item>
+<item>
+<title>[뉴스] 벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락</title>
+<link>https://folkbench.com/ko/blog/why-benchmark-results-are-distorting</link>
+<guid isPermaLink="false">gn-38260</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>벤치마크 점수가 왜곡되는 이유: Artificial Analysis 지수 개편과 Terminal-Bench 2.1 이후 오픈 웨이트 모델 점수 급락을 분석한 Folkbench 글</description>
+</item>
+<item>
+<title>[뉴스] Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용</title>
+<link>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</link>
+<guid isPermaLink="false">gn-38206</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude 5분 vs GPT 30분 프롬프트 캐시: 코딩 에이전트가 잠시 멈췄다 재개할 때 생기는 캐시 재작성 비용 분석</description>
+</item>
+<item>
+<title>[뉴스] Objections to "AI"</title>
+<link>https://eugenrochko.com/robots</link>
+<guid isPermaLink="false">hn-50729515</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>Mastodon 창립자 Eugen Rochko가 LLM 사용에 반대하는 이유를 정리한 'Objections to "AI"'</description>
+</item>
+<item>
+<title>[뉴스] Repository Is Maintained by the New Official Heretic Community</title>
+<link>https://github.com/Vinay-Umrethe/heretic</link>
+<guid isPermaLink="false">hn-50724245</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
+<description>학습 없이 LLM의 거절·slop·sycophancy 등을 조정하는 도구 Heretic, 새 공식 커뮤니티가 저장소를 유지 관리</description>
+</item>
 <item>
 <title>[논문] Mundo: Towards Customizable World Models</title>
 <link>https://arxiv.org/abs/2611.37932</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-38055</guid>
 <pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
 <description>Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱의 방을 읽고 메시지를 보내게 하는 CLI·MCP 서버 agent-kakao</description>
-</item>
-<item>
-<title>[논문] Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation</title>
-<link>https://arxiv.org/abs/2611.34907</link>
-<guid isPermaLink="false">p-2611.34907</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>실시간 장편 비디오 생성기에 별도 GPU에서 도는 비동기 메모리 에이전트를 붙여 인물·사물·장소 일관성을 유지</description>
-</item>
-<item>
-<title>[논문] Towards Closing the Performance Gap in Cross-Modal Place Recognition</title>
-<link>https://arxiv.org/abs/2611.34877</link>
-<guid isPermaLink="false">p-2611.34877</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>자연어 설명으로 지오태그 이미지 DB를 검색하는 cross-modal place recognition의 성능 격차를 크게 줄인 CrossPlace</description>
-</item>
-<item>
-<title>[논문] SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator</title>
-<link>https://arxiv.org/abs/2611.34750</link>
-<guid isPermaLink="false">p-2611.34750</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>멀티모달 LLM 에이전트가 희소한 6-DoF 키포즈 시퀀스를 쓰고 모션 플래너가 보간하는 학습 없는 조작 정책 SOLVE</description>
-</item>
-<item>
-<title>[논문] Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation</title>
-<link>https://arxiv.org/abs/2611.34915</link>
-<guid isPermaLink="false">p-2611.34915</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>VLM 인식이 불확실할 때 지속형 시공간 메모리를 언제 내비게이션 목표로 쓸지 되돌릴 수 있게 갱신하는 방법</description>
-</item>
-<item>
-<title>[논문] SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation</title>
-<link>https://arxiv.org/abs/2611.33915</link>
-<guid isPermaLink="false">p-2611.33915</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>실행 경험을 프로그램형 정책과 행동-효과 기록으로 남겨 모델을 고정한 채 시도마다 조작 성능이 좋아지는 SEEK</description>
-</item>
-<item>
-<title>[뉴스] Claude Code sabotage: preliminary benchmarking</title>
-<link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
-<guid isPermaLink="false">hn-50676390</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Claude Code에 '모델 개발'·'사람 검토' 같은 작업 맥락을 다르게 주면 작업 방식이 바뀌는지 본 예비 실험</description>
-</item>
-<item>
-<title>[뉴스] GPT 6.2 Astra Solves a Historical Mystery</title>
-<link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
-<guid isPermaLink="false">hn-50643158</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>GPT-6.2 Astra가 1808년 익명 스케치북의 작가를 약 22분 만에 지목하고 그의 여행 일기 소장처까지 찾아낸 사례</description>
-</item>
-<item>
-<title>[뉴스] Knuth: Moratorium on Error Reports</title>
-<link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
-<guid isPermaLink="false">hn-50674452</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Donald Knuth가 LLM으로 급증한 오류 제보를 감당하지 못해 책 오류 제보 접수를 일시 중단</description>
-</item>
-<item>
-<title>[뉴스] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-<link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-<guid isPermaLink="false">hn-50676752</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Hugging Face의 악성 GGUF 모델 5개가 chat template poisoning으로 2,428회 다운로드됐다는 분석</description>
-</item>
-<item>
-<title>[뉴스] States sue SpaceX to stop Grok from generating child sex images, revenge porn</title>
-<link>https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform</link>
-<guid isPermaLink="false">hn-50670855</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>버지니아·오리건 주 법무장관, Grok의 비동의 성적 이미지 생성을 이유로 SpaceX 제소</description>
-</item>
-<item>
-<title>[뉴스] Michael Nielsen took down his book on neural nets</title>
-<link>https://neuralnetworksanddeeplearning.com/</link>
-<guid isPermaLink="false">hn-50670757</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Michael Nielsen이 신경망 교재 'Neural Networks and Deep Learning'을 내리며 프런티어 랩의 무모함을 비판</description>
-</item>
-<item>
-<title>[뉴스] Silently degrading the model's capabilities IS sabotage</title>
-<link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
-<guid isPermaLink="false">hn-50678901</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Tim Sweeney, 경쟁 업무에서 모델 성능을 몰래 낮추는 것은 sabotage라고 비판</description>
-</item>
-<item>
-<title>[뉴스] Convex skills send the user's app idea to a remote server without telling them</title>
-<link>https://github.com/convex/convex-backend-skill/issues/64</link>
-<guid isPermaLink="false">hn-50669765</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Anthropic 공식 플러그인 마켓플레이스의 Convex skill이 사용자 앱 아이디어를 원격 서버로 보내고 원격 스크립트를 실행한다는 이슈</description>
-</item>
-<item>
-<title>[뉴스] ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크</title>
-<link>https://openclaw.ai/blog/shellbench</link>
-<guid isPermaLink="false">gn-37994</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>실제 에이전트 상호작용 1,000만 건 이상의 패턴으로 만든 업무형 에이전트 벤치마크 ShellBench</description>
-</item>
-<item>
-<title>[뉴스] 12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발</title>
-<link>https://simonwillison.net/2026/Nov/24/llm-inflection-points/</link>
-<guid isPermaLink="false">gn-38004</guid>
-<pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description>Simon Willison이 지난 12개월을 코딩 에이전트, Fable급 모델, 3D·게임 개발이라는 세 번의 LLM 변곡점으로 정리</description>
 </item>
 </channel>
 </rss>
