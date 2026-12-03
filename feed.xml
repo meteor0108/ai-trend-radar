@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 03 Dec 2026 03:43:08 +0900</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 03:41:05 +0900</lastBuildDate>
+<item>
+<title>[논문] EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
+<link>https://arxiv.org/abs/2612.04362</link>
+<guid isPermaLink="false">p-2612.04362</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>143개 embodiment, 1,000개 task로 '처음 보는 몸'을 다루는 범용 physical intelligence를 평가하는 대규모 벤치마크</description>
+</item>
+<item>
+<title>[논문] Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</title>
+<link>https://arxiv.org/abs/2612.02557</link>
+<guid isPermaLink="false">p-2612.02557</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>LLM이 지시·영상·로봇 상태로부터 end-effector 명령을 직접 내리는 open-weight robot-use agent Neso(4B/27B)를 시연 없이 RL만으로 학습</description>
+</item>
+<item>
+<title>[논문] LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</title>
+<link>https://arxiv.org/abs/2612.03534</link>
+<guid isPermaLink="false">p-2612.03534</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>수백 장의 과거 이미지를 reasoning으로 해석하면서도 실시간 추론을 유지하는 장기 기억 VLA</description>
+</item>
+<item>
+<title>[논문] VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction</title>
+<link>https://arxiv.org/abs/2612.04142</link>
+<guid isPermaLink="false">p-2612.04142</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>streaming 3D foundation model과 visual-inertial estimator를 하나의 graph optimization으로 tightly coupled 결합해 metric scale dense reconstruction과 강건한 tracking을 실시간으로 수행</description>
+</item>
+<item>
+<title>[논문] OrthoSLAM: Aerial Localization and Mapping without a Surface Model</title>
+<link>https://arxiv.org/abs/2612.04261</link>
+<guid isPermaLink="false">p-2612.04261</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>DSM(수치표면모델) 없이 orthophoto 하나만 참조 지도로 써서 UAV의 georeferenced 6-DoF localization과 sparse mapping을 수행</description>
+</item>
+<item>
+<title>[뉴스] Introducing MiniMax M4</title>
+<link>https://github.com/MiniMax-AI/MiniMax-M4</link>
+<guid isPermaLink="false">hn-50747624</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>MiniMax가 총 2.74T·토큰당 66B 활성 파라미터, 100만 토큰 컨텍스트의 open-weight 네이티브 멀티모달 MoE 모델 M4와 기술 보고서를 공개(가중치는 곧 공개 예정)</description>
+</item>
+<item>
+<title>[뉴스] Prelude 9B open European model</title>
+<link>https://openeurollm.eu/blog/prelude-announcement</link>
+<guid isPermaLink="false">hn-50749376</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenEuroLLM 컨소시엄의 첫 모델 Prelude 9B 공개: 학습 데이터·코드·로그·중간 체크포인트까지 Apache 2.0으로 푼 완전 공개 base 모델</description>
+</item>
+<item>
+<title>[뉴스] Anthropic and OpenAI should release their secret internal models</title>
+<link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+<guid isPermaLink="false">hn-50735572</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>Dwarkesh Patel: 새 모델은 최소 90일간 일반에 공개한 뒤에야 후속 모델 개발(재귀적 자기개선)에 쓸 수 있게 하자고 제안</description>
+</item>
+<item>
+<title>[뉴스] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+<link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+<guid isPermaLink="false">hn-50736464</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>AI를 통한 수학적 진전이 암호 보안에 영향을 줄 수 있다는 논의에 대응해, WireGuard가 양자내성암호를 넣을 v2 프로토콜 검토에 착수</description>
+</item>
+<item>
+<title>[뉴스] How Far Behind Are Open-Weight Models?</title>
+<link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+<guid isPermaLink="false">hn-50748168</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>Sebastian Raschka가 2024년 5월~2026년 12월 open-weight 모델이 공개 시점에 비공개 frontier보다 며칠 뒤처졌는지 Artificial Analysis Progress Index로 측정</description>
+</item>
+<item>
+<title>[뉴스] Anatomy of an AI Kill Chain</title>
+<link>https://ai-killchain.airwars.org</link>
+<guid isPermaLink="false">hn-50742477</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>Airwars가 가상의 AI 기반 공격을 따라가며 센서·감시·식별·표적 선정·타격·평가 6단계 'AI kill chain'을 해부한 인터랙티브 기사</description>
+</item>
+<item>
+<title>[뉴스] Introducing MedGemma 2: Our most capable open model for health AI developers</title>
+<link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link>
+<guid isPermaLink="false">google-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google Research가 Gemma 4 기반 의료용 open model MedGemma 2를 정식 공개: 네이티브 의료 tool calling과 grounding 지원</description>
+</item>
+<item>
+<title>[뉴스] How we measure alignment</title>
+<link>https://openai.com/index/how-we-measure-alignment</link>
+<guid isPermaLink="false">openai-how-we-measure-alignment</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI가 정적 eval, 학습·배포 중 모니터링, 적대적 감사(adversarial auditing)로 alignment를 측정하는 방법과 각 방식의 한계를 설명</description>
+</item>
+<item>
+<title>[뉴스] Transferring Human Thoughts into Qwen</title>
+<link>https://ruxytrace.com/research/thought-transfer/</link>
+<guid isPermaLink="false">hn-50745210</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>뇌 신호를 작은 adapter로 Qwen2.5-7B의 18번째 layer에 직접 넣어, 사람이 속으로만 말한 문장을 Qwen이 그대로 써내게 한 실험</description>
+</item>
+<item>
+<title>[뉴스] Agent harnesses need their eBPF</title>
+<link>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</link>
+<guid isPermaLink="false">hn-50740535</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+<description>UT Austin 연구진이 에이전트가 자기 실행 정책을 고치되, 모든 정책을 SMT로 검증해 운영자 규칙을 지키게 하는 'eBPF 같은' agent harness ext를 소개</description>
+</item>
 <item>
 <title>[논문] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</title>
 <link>https://arxiv.org/abs/2612.02428</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-38109</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0900</pubDate>
 <description>에이전트가 사람이 읽는 속도보다 빠르게 코드를 쓰는 지금, 모든 줄을 리뷰하는 대신 '결과에 대한 통제'로 옮겨야 한다는 글</description>
-</item>
-<item>
-<title>[논문] Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation</title>
-<link>https://arxiv.org/abs/2611.31358</link>
-<guid isPermaLink="false">p-2611.31358</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>래스터 이미지는 학습된 이산 토큰, 구조적 결과물은 프로그램으로 표현하는 'Pixel as Code' 기반 에이전트형 시각 생성 프레임워크</description>
-</item>
-<item>
-<title>[논문] Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot</title>
-<link>https://arxiv.org/abs/2504.17249</link>
-<guid isPermaLink="false">p-2504.17249</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>데스크톱 3D 프린터와 시중 부품만으로 5,000달러 미만에 만들 수 있는 오픈소스 휴머노이드 Berkeley Humanoid Lite (RSS 2025)</description>
-</item>
-<item>
-<title>[논문] End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation</title>
-<link>https://arxiv.org/abs/2611.34046</link>
-<guid isPermaLink="false">p-2611.34046</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>SLAM·VO 같은 상태 추정 없이 이미지에서 바로 추력·각속도를 출력해 목표 사진의 시점까지 날아가는 쿼드로터 image-goal navigation 정책</description>
-</item>
-<item>
-<title>[논문] Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs</title>
-<link>https://arxiv.org/abs/2611.34914</link>
-<guid isPermaLink="false">p-2611.34914</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>VLA는 고정한 채 잡은 물체의 3D SE(3) 궤적 prior로 테스트 시점에 경로를 유도해, 물체 위치 변화·장애물에 대응하게 하는 Cairn</description>
-</item>
-<item>
-<title>[논문] SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search</title>
-<link>https://arxiv.org/abs/2611.34485</link>
-<guid isPermaLink="false">p-2611.34485</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>고고도 드론이 온보드 VLM 추론과 경량 확률 지도로 넓은 야외에서 open-vocabulary 목표를 찾는 항공 시맨틱 탐색 SkySearcher</description>
-</item>
-<item>
-<title>[뉴스] Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
-<link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-<guid isPermaLink="false">hn-50686688</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>Google Antigravity CLI 1.5.17에서 custom agent로 ACP를 실행하면 토큰당 Gemini 할당량이 정확히 4배 소모된다는 회귀 버그 리포트</description>
-</item>
-<item>
-<title>[뉴스] AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고</title>
-<link>https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8</link>
-<guid isPermaLink="false">gn-38021</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>AI가 수학 난제를 잇달아 풀면서 RSA·ECC 같은 공개키 암호의 수학적 기반도 곧 무너질 수 있다는 수학자들의 경고 (The Times)</description>
-</item>
-<item>
-<title>[뉴스] TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</title>
-<link>https://arxiv.org/abs/2611.27425</link>
-<guid isPermaLink="false">hn-50689903</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>LLM 에이전트가 가중치를 직접 읽고 수정하는 weight-space programming으로 학습 없이 VLM에 백도어를 심는 TrojanMaxxing 연구</description>
-</item>
-<item>
-<title>[뉴스] Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege</title>
-<link>https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</link>
-<guid isPermaLink="false">hn-50689389</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>작가들이 NVIDIA가 AI 학습용 해적판 도서를 BitTorrent로 받으며 시딩까지 했고 Adobe와도 공유했다고 수정 소장에서 주장</description>
-</item>
-<item>
-<title>[뉴스] FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</title>
-<link>https://arxiv.org/abs/2609.37693</link>
-<guid isPermaLink="false">hn-50685643</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>INT8·FP8·FP4 저정밀 GEMM으로 FP64 행렬곱을 에뮬레이션하는 Ozaki 계열 기법을 조합 최적화로 통합해 Blackwell에서 네이티브 FP64보다 최대 83배 빠르게 만든 연구</description>
-</item>
-<item>
-<title>[뉴스] 슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임</title>
-<link>https://revfactory.github.io/slotbound-case-study/</link>
-<guid isPermaLink="false">gn-38029</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>게임 개발 경험 없는 1인 개발자가 코드 대부분을 AI로 작성해 392일 만에 스팀에 출시, 일주일 20만 장·약 18억 원 매출을 낸 《슬롯바운드》 사례</description>
-</item>
-<item>
-<title>[뉴스] Werner Vogels' Tech predictions for 2027 and beyond</title>
-<link>https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</link>
-<guid isPermaLink="false">hn-50681878</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>Werner Vogels(Amazon CTO)의 2027년 이후 기술 전망: 로보틱스·AI·생명공학 등이 수렴하며 컴퓨팅이 생물학으로 돌아간다는 예측 등</description>
-</item>
-<item>
-<title>[뉴스] AI 개발 경쟁은 불가피하지 않다</title>
-<link>https://ryo.lu/journal/the-race-is-not-inevitable</link>
-<guid isPermaLink="false">gn-38022</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>재귀적 자기 개선을 향한 AI 연구소 간 경쟁은 불가피한 운명이 아니라 예산 승인·개발 방향에 대한 구체적 결정들의 결과라는 에세이</description>
-</item>
-<item>
-<title>[뉴스] AI wiki clones are hurting your favourite wiki</title>
-<link>https://wiki.arenatech.dev/ai-wiki-clones/</link>
-<guid isPermaLink="false">hn-50686027</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>공식 게임 위키를 AI로 베낀 저품질 'vibecoded' 클론 사이트가 사용자를 오도하며 커뮤니티 위키에 피해를 준다는 ArenaWiki 글</description>
-</item>
-<item>
-<title>[뉴스] Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버</title>
-<link>https://news.hada.io/topic?id=38055</link>
-<guid isPermaLink="false">gn-38055</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0900</pubDate>
-<description>Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱의 방을 읽고 메시지를 보내게 하는 CLI·MCP 서버 agent-kakao</description>
 </item>
 </channel>
 </rss>

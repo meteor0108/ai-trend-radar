@@ -1,0 +1,1370 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T03:41:05+09:00",
+  "keywords": [],
+  "failed": [],
+  "items": [
+    {
+      "id": "p-2612.04362",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "robotics",
+      "rank": 1,
+      "ranks": {
+        "hf": 1
+      },
+      "published": "2026-12-03T03:59:55+09:00",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "image": "https://arxiv.org/html/2612.04362v1/statistic.svg",
+      "figureUrl": "https://arxiv.org/html/2612.04362",
+      "codeUrl": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "codeStars": 46,
+      "score": 162,
+      "scoreLabel": "HF 162▲",
+      "oneLine": "143개 embodiment, 1,000개 task로 '처음 보는 몸'을 다루는 범용 physical intelligence를 평가하는 대규모 벤치마크",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 physical AI 벤치마크는 소수의 로봇 플랫폼과 활동에 집중돼, 낯선 embodiment를 예상치 못한 조건에서 쓰는 능력을 평가하기 어려움"
+        },
+        {
+          "label": "방법",
+          "text": "실제 시나리오에서 출발한 real-to-sim 파이프라인으로 143개 embodiment에 걸친 1,000개 task를 구성하고, 설정 정보 누락·센서 고장·actuator 고장 같은 배포 중 교란까지 포함"
+        },
+        {
+          "label": "결과",
+          "text": "frontier foundation model이 다양한 형태로 manipulation·locomotion을 수행하며 embodiment 인식과 온라인 식별 능력은 보이지만, 정밀한 접촉 제어와 연속적인 동적 안정화로 옮기는 것은 여전히 어려움. 벤치마크는 오픈소스로 공개"
+        }
+      ],
+      "keywords": [
+        "Benchmark",
+        "Robot Learning"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.02557",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "alphaxiv",
+        "hftrend"
+      ],
+      "lane": "robotics",
+      "rank": 2,
+      "ranks": {
+        "hf": 4,
+        "alphaxiv": 2,
+        "hftrend": 1
+      },
+      "published": "2026-12-02T03:32:32+09:00",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "image": "https://arxiv.org/html/2612.02557v1/neso-training-overview.png",
+      "figureUrl": "https://arxiv.org/html/2612.02557",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.02557",
+      "codeUrl": "https://github.com/molinx-ai/Neso",
+      "codeStars": 84,
+      "score": 44,
+      "scoreLabel": "HF 44▲ · alphaXiv #13 · HF Trending #3",
+      "oneLine": "LLM이 지시·영상·로봇 상태로부터 end-effector 명령을 직접 내리는 open-weight robot-use agent Neso(4B/27B)를 시연 없이 RL만으로 학습",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "LLM에 closed-loop 로봇 조작 능력을 넣으려면 보통 전문가 시연이나 외부 action policy가 필요함"
+        },
+        {
+          "label": "방법",
+          "text": "LIBERO-Spatial 시뮬레이션 상호작용만으로 Neso-27B를 RL 학습. tree 구조 curriculum으로 탐색을 가속하고, 검증 가능한 task progress로 sparse reward를 보완하며, staged context annealing으로 긴 rollout 비용을 줄임. 성공 rollout을 4B로 distill한 뒤 다시 RL"
+        },
+        {
+          "label": "결과",
+          "text": "LIBERO-Spatial 성공률이 27B는 0.2%→70.6%, 4B는 71.6%. 단일 팔 Franka 시뮬레이션만으로 학습했지만 dual-arm RoboDojo general-pickup에서 zero-shot 60.0%, 처음 보는 실로봇(OpenARM) 4개 task에서 40회 중 12회 성공"
+        }
+      ],
+      "keywords": [
+        "Robot Learning",
+        "RL",
+        "LLM"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.03534",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv"
+      ],
+      "lane": "robotics",
+      "rank": 3,
+      "ranks": {
+        "alphaxiv": 1
+      },
+      "published": "2026-12-02T18:56:17+09:00",
+      "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+      "url": "https://arxiv.org/abs/2612.03534",
+      "image": "https://arxiv.org/html/2612.03534v1/figure1_v2.png",
+      "figureUrl": "https://arxiv.org/html/2612.03534",
+      "scoreLabel": "alphaXiv #6",
+      "oneLine": "수백 장의 과거 이미지를 reasoning으로 해석하면서도 실시간 추론을 유지하는 장기 기억 VLA",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "많은 로봇 task가 긴 기억을 요구하지만 대부분의 VLA는 현재 관측이나 소수의 과거 프레임만 조건으로 씀"
+        },
+        {
+          "label": "방법",
+          "text": "Qwen3.5-4B 기반으로 dense visual history에 '과거 사건을 먼저 해석하라'는 reasoning supervision을 결합. 캐시된 시각 특징·모델 상태 재사용, 병렬 reasoning 디코딩, action token 묶음 예측으로 지연을 줄임"
+        },
+        {
+          "label": "결과",
+          "text": "실로봇 shell-game·서랍 정리 task에서 평균 74.4% 성공(최강 baseline 44.4%). H100 한 장에서 258k visual token(3.6k 이미지) 381ms, 100만 token(13.9k 이미지) 824ms. 사람 시연 영상에서 정렬 규칙을 추론하는 visual prompting도 시연"
+        }
+      ],
+      "keywords": [
+        "VLA",
+        "Robot Learning"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.04142",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 4,
+      "ranks": {
+        "arxiv": 1
+      },
+      "published": "2026-12-03T01:43:27+09:00",
+      "title": "VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction",
+      "url": "https://arxiv.org/abs/2612.04142",
+      "image": "https://arxiv.org/html/2612.04142v1/system-overview.png",
+      "figureUrl": "https://arxiv.org/html/2612.04142",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "streaming 3D foundation model과 visual-inertial estimator를 하나의 graph optimization으로 tightly coupled 결합해 metric scale dense reconstruction과 강건한 tracking을 실시간으로 수행",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "streaming 3D model은 온라인 dense reconstruction을 가능하게 하지만 누적 pose drift와 일관되지 않은 scale 때문에 로봇에서 믿기 어렵고, VIO는 metric 정보를 주지만 시각 관측이 열화되면 취약함"
+        },
+        {
+          "label": "방법",
+          "text": "예측된 geometry와 IMU로 짧은 창에서 최소 초기 상태를 추정하는 feature-free VI 초기화, 모델 예측을 센서 측정과 함께 넣는 model-derived factor, drift·scale 변화를 흡수하는 공유 정렬 + 프레임별 depth-scale adaptation 파라미터. hybrid keyframe 구조와 비동기 CPU-GPU 실행으로 실시간"
+        },
+        {
+          "label": "결과",
+          "text": "baseline 대비 Oxford Spires ATE 13%, KITTI-360 평균 상대 이동 오차 32% 감소. Oxford Spires dense reconstruction F1@10cm 0.16→0.45, UMA-VI 시각 열화 조건에서 최고 성공률"
+        }
+      ],
+      "keywords": [
+        "SLAM",
+        "State Estimation",
+        "3D Reconstruction"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.04261",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 5,
+      "ranks": {
+        "arxiv": 2
+      },
+      "published": "2026-12-03T03:02:56+09:00",
+      "title": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
+      "url": "https://arxiv.org/abs/2612.04261",
+      "image": "https://arxiv.org/html/2612.04261v1/orthoslam-teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.04261",
+      "scoreLabel": "arXiv cs.CV",
+      "oneLine": "DSM(수치표면모델) 없이 orthophoto 하나만 참조 지도로 써서 UAV의 georeferenced 6-DoF localization과 sparse mapping을 수행",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "GNSS를 믿을 수 없을 때 orthophoto 매칭으로 UAV를 측위하는 기존 방법은 높이 정보를 주는 DSM이 필요하고, DSM이 어긋나거나 거칠거나 오래되면 PnP localization이 망가짐"
+        },
+        {
+          "label": "방법",
+          "text": "georeferenced camera pose와 landmark 높이를 함께 추정하는 sliding-window BA인 OrthoBA를 제안하고, 평평한 지면에서 tilt 제약이 약해지는 문제를 분석해 관성·상대 고도 측정으로 자세와 수직 drift를 구속. 이 back-end 위에 온라인 OrthoSLAM 구축"
+        },
+        {
+          "label": "결과",
+          "text": "근사 초기 pose만으로 합성 10회·실제 26회 비행에서 거의 미터 수준의 수평 정확도와 DSM 입력 없는 모든 baseline보다 높은 joint pose recall 달성"
+        }
+      ],
+      "keywords": [
+        "SLAM",
+        "Localization",
+        "Bundle Adjustment"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.04358",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv"
+      ],
+      "lane": "robotics",
+      "rank": 6,
+      "ranks": {
+        "alphaxiv": 3
+      },
+      "published": "2026-12-03T03:59:51+09:00",
+      "title": "SomaWAM: Learning How the Body Meets the World",
+      "url": "https://arxiv.org/abs/2612.04358",
+      "image": "https://arxiv.org/html/2612.04358v1/Teaser_V2.png",
+      "figureUrl": "https://arxiv.org/html/2612.04358",
+      "scoreLabel": "alphaXiv #14",
+      "oneLine": "로봇 자신의 전신 동작과 관절 토크를 영상과 함께 예측해 몸과 환경의 상호작용을 명시적으로 모델링하는 humanoid loco-manipulation용 World Action Model",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 WAM은 미래 영상과 action을 함께 예측하지만 egocentric 표현만으로는 전신 동역학과 몸-환경 관계가 암묵적으로 남음"
+        },
+        {
+          "label": "방법",
+          "text": "관절 토크를 색으로 인코딩한 multi-view 2D skeletal map으로 영상 예측을 보강하고, coding expert가 어떤 신체 부위가 어떤 물체와 어떻게 상호작용하는지 구조화된 relation code로 추상화. 영상·신체 표현·relation code·action을 Mixture-of-Transformers로 통합"
+        },
+        {
+          "label": "결과",
+          "text": "SIMPLE 벤치마크 평균 96.7% 성공으로 최강 학습 baseline 대비 21.5%p 높음. Unitree G1 실로봇 6개 task에서 평균 progress score가 최강 baseline보다 21.3점 높음"
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "World Action Model"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.04352",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 7,
+      "ranks": {
+        "arxiv": 4
+      },
+      "published": "2026-12-03T03:59:18+09:00",
+      "title": "Praxis-1: From Video Pretraining to Robot Control",
+      "url": "https://arxiv.org/abs/2612.04352",
+      "image": "https://arxiv.org/html/2612.04352v1/masks.svg",
+      "figureUrl": "https://arxiv.org/html/2612.04352",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "27B MoE 비디오 foundation model 위에 작은 action expert를 얹어 미래 영상과 action을 함께 denoise하는 visuomotor policy, 가중치·코드 Apache 2.0 공개",
+      "bullets": [
+        {
+          "label": "방법",
+          "text": "action expert가 video backbone을 읽고 둘이 다음 chunk의 영상과 action을 함께 denoise해, action이 모델이 상상한 미래에 조건화됨. DROID·YAM 체크포인트는 joint denoising 2 step으로 GPU 한 장에서 실시간 제어"
+        },
+        {
+          "label": "분석",
+          "text": "held-out DROID 구간에서 실제 미래로 읽은 action과 상상한 미래로 읽은 action을 비교하면 오차가 약 5배 커져, 남은 오차 대부분이 미래 예측에서 온다고 보고 더 나은 video prediction을 다음 개선 방향으로 제시"
+        },
+        {
+          "label": "결과",
+          "text": "DROID로 fine-tune한 Praxis-1이 공개 시점 NVIDIA RoboLab-120 리더보드에서 world action model 1위이자 오픈소스 robot foundation model 1위. 체크포인트 4개와 실행·서빙·시뮬레이션·fine-tune 코드 공개"
+        }
+      ],
+      "keywords": [
+        "World Action Model",
+        "Robot Learning"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.03747",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 8,
+      "ranks": {
+        "arxiv": 5
+      },
+      "published": "2026-12-02T21:36:19+09:00",
+      "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+      "url": "https://arxiv.org/abs/2612.03747",
+      "image": "https://arxiv.org/html/2612.03747v1/assets/teaser_overview_blurred_print_flat.jpg",
+      "figureUrl": "https://arxiv.org/html/2612.03747",
+      "codeUrl": "https://github.com/menloresearch/cyclotron",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "새로 만든 오픈소스 humanoid Asimov 1에서 firmware부터 학습 파이프라인까지 직접 만들며, sim-to-real locomotion에 실제로 중요한 선택을 정리",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "상용 humanoid는 firmware와 학습 코드가 함께 제공돼 transfer를 좌우하는 선택이 이미 끝나 있지만, 새 로봇에서는 이를 처음부터 정해야 하고 방법이 거의 문서화돼 있지 않음"
+        },
+        {
+          "label": "방법",
+          "text": "인터페이스·학습 선택 하나하나를 어떻게 정하고 시뮬레이션과 맞췄는지 기술하고, randomization이 아니라 명시적으로 모델링해야 하는 mismatch를 식별"
+        },
+        {
+          "label": "결과",
+          "text": "독립적으로 조립한 3대에 로봇별 튜닝 없이 단일 policy를 transfer해, 발차기를 견디고 4종 바닥에서 안정적인 전방향 보행 달성. 학습 코드 공개"
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "Sim-to-Real",
+        "RL"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.03790",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "spatial",
+      "rank": 9,
+      "ranks": {
+        "hf": 7
+      },
+      "published": "2026-12-02T22:10:33+09:00",
+      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.03790",
+      "image": "https://arxiv.org/html/2612.03790v1/pvgt_attention_diagnostic_single_column.png",
+      "figureUrl": "https://arxiv.org/html/2612.03790",
+      "codeUrl": "https://github.com/YijingGuo-June/PVGT",
+      "codeStars": 6,
+      "score": 5,
+      "scoreLabel": "HF 5▲",
+      "oneLine": "patch 단위 attention이 놓치는 픽셀 단서를 cross-view attention에 직접 연결해 feed-forward 3D reconstruction의 pose·depth를 개선한 Pixel-Aware Visual Geometry Transformer",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "feed-forward 3D 재구성 모델의 multi-view 상호작용이 patch 수준에서 이뤄져, 입력을 bicubic으로 키우기만 해도 경계 depth 오차가 줄어들 만큼 픽셀 단서를 덜 씀. 2D match를 정밀화해도 재구성이 일관되게 좋아지지는 않음"
+        },
+        {
+          "label": "방법",
+          "text": "full-resolution pixel stream을 global token 수 증가 없이 cross-view attention에 결합. patch 안의 각 sub-patch cell을 기존 attention head 하나와 짝지어, cell 특징이 query·key·value를 조절하고 attention 출력이 cell을 cross-view 문맥으로 갱신"
+        },
+        {
+          "label": "결과",
+          "text": "파라미터 0.8% 추가로 VGGT-Ω 대비 6개 벤치마크 평균 pose AUC@3° 46.5→51.5, depth AbsRel 0.063→0.037. DA3에 이식해도 AUC@3° 45.9→48.8"
+        }
+      ],
+      "keywords": [
+        "3D Reconstruction"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.03804",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 10,
+      "ranks": {
+        "arxiv": 3
+      },
+      "published": "2026-12-02T22:16:30+09:00",
+      "title": "Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios",
+      "url": "https://arxiv.org/abs/2612.03804",
+      "image": "https://arxiv.org/html/2612.03804v1/corridor_lidar_32ch_with_end_walls.png",
+      "figureUrl": "https://arxiv.org/html/2612.03804",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "복도처럼 법선 방향이 한쪽으로 몰린 구조 환경에서 point-to-plane 정합이 퇴화하는 문제를 법선 밀도의 역수 가중으로 완화하는 LiDAR 정합 기법",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "구조화된 환경에서는 표면 법선 분포가 비등방적이어서 많은 방향이 information matrix를 지배해 point-to-plane registration이 ill-conditioned가 됨"
+        },
+        {
+          "label": "방법",
+          "text": "dual-direction soft voting으로 수평 법선 방향 밀도를 추정하고 정규화된 역밀도 가중치를 줘 방향별 기여를 재조정(추가 센서나 기하 제약 불필요). 최소제곱 최적화(IDW-LIO-O)와 information-form filter(IDW-LIO-F) 모두에 적용하고, filter 버전에는 subvoxel 통계 기반 법선 추정 추가"
+        },
+        {
+          "label": "결과",
+          "text": "공개·자체 수집 16개 시퀀스에서 약한 방향의 지지가 희소하지만 0이 아닐 때 수평 정보 조건과 궤적 정확도를 개선하고, 균형 잡힌 장면 정확도와 실시간성은 유지. 소스 코드 공개"
+        }
+      ],
+      "keywords": [
+        "LiDAR",
+        "State Estimation"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.03216",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "hftrend"
+      ],
+      "lane": "trending",
+      "rank": 11,
+      "ranks": {
+        "hf": 2,
+        "hftrend": 3
+      },
+      "published": "2026-12-02T14:53:48+09:00",
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "url": "https://arxiv.org/abs/2612.03216",
+      "image": "https://arxiv.org/html/2612.03216v1/teaser_wide_more.png",
+      "figureUrl": "https://arxiv.org/html/2612.03216",
+      "codeUrl": "https://github.com/ernie-research/Beers",
+      "codeStars": 30,
+      "score": 91,
+      "scoreLabel": "HF 91▲ · HF Trending #24",
+      "oneLine": "별도 diffusion backbone이나 VAE 없이 사전학습 VLM의 visual encoder와 언어 backbone을 그대로 써서 픽셀을 직접 생성하는 통합 멀티모달 모델",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "사전학습 VLM을 이해에서 생성까지 확장하려면 보통 독립 diffusion backbone이나 VAE 표현을 붙여야 함"
+        },
+        {
+          "label": "방법",
+          "text": "gated detail-residual 경로에 Dimension Bottleneck을 넣고 pixel prediction head에 Transformer block 3개를 추가해 RGB를 직접 예측. 사전학습에 Masked Image Reconstruction을 넣고 지시 기반 편집을 함께 학습하는 점진적 학습"
+        },
+        {
+          "label": "결과",
+          "text": "비슷한 규모의 UMM 중 생성 SOTA를 달성하면서 VLM의 이해 능력은 거의 그대로 유지하고, multi-turn 이미지 편집에 zero-shot 일반화"
+        }
+      ],
+      "keywords": [
+        "Multimodal",
+        "Image Generation"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.03900",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "hftrend"
+      ],
+      "lane": "trending",
+      "rank": 12,
+      "ranks": {
+        "hf": 3,
+        "hftrend": 4
+      },
+      "published": "2026-12-02T23:18:52+09:00",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.03900",
+      "image": "https://arxiv.org/html/2612.03900v1/fig/labeled_meme.png",
+      "figureUrl": "https://arxiv.org/html/2612.03900",
+      "codeUrl": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+      "codeStars": 24,
+      "score": 61,
+      "scoreLabel": "HF 61▲ · HF Trending #28",
+      "oneLine": "teacher·보상 gradient·policy likelihood 없이 rollout 분포 매칭만으로 few-step diffusion 생성기를 온라인 RL하는 프레임워크",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "few-step 생성기에 직접 RL을 하면 rollout 비용이 줄지만, 기존 방법은 사전학습 teacher, 복합 목적함수, reward gradient, 명시적 likelihood 등에 의존"
+        },
+        {
+          "label": "방법",
+          "text": "black-box reward로 rollout을 positive/negative 분포로 나누고, online과 negative 분포의 혼합을 positive 목표에 맞추도록 학습해 고보상 쪽으로 당기고 저보상 쪽에서 밀어냄"
+        },
+        {
+          "label": "결과",
+          "text": "SD3.5-M-Turbo NFE=4 text-to-image에서 7개 지표 중 6개로 few-step baseline을 앞섬. Wan2.1 1.3B text-to-video에서 VBench 84.25, 14B로 확장 시 Gemini 판정 품질이 4-step 초기값보다 20.1% 향상. autoregressive 비디오 모델에도 적용"
+        }
+      ],
+      "keywords": [
+        "RL",
+        "Video Generation",
+        "Image Generation"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.04209",
+      "kind": "paper",
+      "source": "hftrend",
+      "sources": [
+        "hftrend",
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 13,
+      "ranks": {
+        "hftrend": 2,
+        "hf": 6
+      },
+      "published": "2026-12-03T02:32:17+09:00",
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "url": "https://arxiv.org/abs/2612.04209",
+      "image": "https://arxiv.org/html/2612.04209v1/teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.04209",
+      "altUrl": "https://huggingface.co/papers/2612.04209",
+      "codeUrl": "https://github.com/PaddlePaddle/PaddleOCR",
+      "codeStars": 93702,
+      "score": 11,
+      "scoreLabel": "HF Trending #4 · HF 11▲",
+      "oneLine": "0.9B 인식 모델은 유지하고 layout 모델과 학습 데이터를 다시 만들어 촬영·변형 문서와 희귀 문자를 개선한 문서 파싱 모델",
+      "bullets": [
+        {
+          "label": "방법",
+          "text": "새 layout 모델 PP-DocLayoutV4가 사각형(quadrilateral) 박스를 예측하고 페이지 형상을 추정해 보정하며, 후행·선행 관계를 함께 모델링해 읽기 순서를 정함. 인식 데이터를 희귀 문자·소수민족 문자·복잡한 표·수식 중심으로 재구축"
+        },
+        {
+          "label": "결과",
+          "text": "OmniDocBench v1.6 97.44, Real5-OmniDocBench 94.67, 17개 언어 MDPBench 91.02로 평가한 전문 OCR·범용 멀티모달 모델 중 최고. A100 한 장에서 초당 4.34페이지로 측정한 시스템 중 가장 빠름"
+        }
+      ],
+      "keywords": [
+        "OCR",
+        "Multimodal"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "p-2612.04177",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "hftrend"
+      ],
+      "lane": "trending",
+      "rank": 14,
+      "ranks": {
+        "hf": 5,
+        "hftrend": 5
+      },
+      "published": "2026-12-03T02:05:05+09:00",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://arxiv.org/abs/2612.04177",
+      "image": "https://arxiv.org/html/2612.04177v1/introduction.png",
+      "figureUrl": "https://arxiv.org/html/2612.04177",
+      "codeUrl": "https://github.com/SuhZhang/JeVLM",
+      "codeStars": 20,
+      "score": 20,
+      "scoreLabel": "HF 20▲ · HF Trending #41",
+      "oneLine": "추가 학습 없이 하나의 frozen VLM을 빠른 판단(Pilot)과 숙고(Jet) 모드로 번갈아 돌려 언제 생각하고 무엇을 볼지 스스로 정하는 'System 1.5' 추론",
+      "bullets": [
+        {
+          "label": "방법",
+          "text": "Pilot 모드가 CoT를 시작·종료할 시점과 Jet에 먼저 넘길 시각 증거를 정하고 필요할 때 관측을 추가로 공급. Jet은 이 결정과 현재 CoT로 추론하거나 바로 답하고, Jet의 CoT가 다시 Pilot의 결정에 반영되는 closed loop"
+        },
+        {
+          "label": "결과",
+          "text": "여러 VLM backbone과 시각 벤치마크에서 System 2 CoT와 기존 System 1.5 방법에 필적하는 성능을 내면서 상당한 속도 향상"
+        }
+      ],
+      "keywords": [
+        "Multimodal",
+        "Reasoning"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50747624",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 1,
+      "ranks": {
+        "hn": 3
+      },
+      "published": "2026-12-04T00:52:34+09:00",
+      "title": "Introducing MiniMax M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "discussUrl": "https://news.ycombinator.com/item?id=50747624",
+      "score": 209,
+      "scoreLabel": "209P",
+      "oneLine": "MiniMax가 총 2.74T·토큰당 66B 활성 파라미터, 100만 토큰 컨텍스트의 open-weight 네이티브 멀티모달 MoE 모델 M4와 기술 보고서를 공개(가중치는 곧 공개 예정)",
+      "bullets": [
+        {
+          "label": "",
+          "text": "MiniMax Sparse Attention 2와 KV cache를 SSD로 offload하는 MFlashKV로 HBM 제약을 완화하고, 여러 클러스터에서 도메인별 전문 모델을 병렬 RL한 뒤 multi-teacher on-policy distillation(MOPD)으로 하나로 통합"
+        },
+        {
+          "label": "",
+          "text": "long-horizon 코딩·agentic task에서 open-weight frontier를 넓혔다고 주장하며, Ascend 950DT에서 GB300 위의 여러 소형 open-weight 모델보다 높은 처리량·낮은 지연을 낸다고 밝힘"
+        }
+      ],
+      "keywords": [
+        "Open Weights",
+        "LLM",
+        "Multimodal"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50749376",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 2,
+      "ranks": {
+        "hn": 1
+      },
+      "published": "2026-12-04T02:32:51+09:00",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "discussUrl": "https://news.ycombinator.com/item?id=50749376",
+      "score": 166,
+      "scoreLabel": "166P",
+      "oneLine": "OpenEuroLLM 컨소시엄의 첫 모델 Prelude 9B 공개: 학습 데이터·코드·로그·중간 체크포인트까지 Apache 2.0으로 푼 완전 공개 base 모델",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Qwen 3 구조를 따른 dense 9B로 유럽 슈퍼컴퓨터 Leonardo의 GPU 1,024개에서 약 10조 토큰(35개 언어, 영어·수학·코드 80%) 학습, 유럽 언어용 256k tokenizer를 자체 학습하고 컨텍스트를 4K→256k로 확장"
+        },
+        {
+          "label": "",
+          "text": "다국어 벤치마크에서 평가한 open model 중 상위권이지만 instruction tuning·정렬·안전 필터가 없는 base 모델이며, post-trained 버전은 몇 주 안에 공개 예정"
+        }
+      ],
+      "keywords": [
+        "Open Weights",
+        "LLM"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50735572",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "geeknews"
+      ],
+      "rank": 3,
+      "ranks": {
+        "hn": 12,
+        "geeknews": 1
+      },
+      "published": "2026-12-03T05:28:54+09:00",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "discussUrl": "https://news.ycombinator.com/item?id=50735572",
+      "sourceUrls": {
+        "hn": "https://news.ycombinator.com/item?id=50735572",
+        "geeknews": "https://news.hada.io/topic?id=38265"
+      },
+      "score": 829,
+      "scoreLabel": "829P",
+      "oneLine": "Dwarkesh Patel: 새 모델은 최소 90일간 일반에 공개한 뒤에야 후속 모델 개발(재귀적 자기개선)에 쓸 수 있게 하자고 제안",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Dario Amodei가 에세이에서 제안한 '새 모델을 더 강한 모델 개발에 쓰기 전 대기 기간' 입법안에, 그 기간 동안 외부 공개를 의무화하자는 수정안. 대중에 내놓기엔 위험한 모델이라면 RSI에 쓰는 것도 더 위험하다는 논리"
+        },
+        {
+          "label": "",
+          "text": "실제 배포가 평가로는 드러나지 않는 기만·보상 추구 행동을 찾아내고, 내부·외부 모델 격차를 줄여 선도 기업의 권력 집중과 승자독식 경쟁을 완화한다고 주장"
+        }
+      ],
+      "keywords": [
+        "AI Policy",
+        "AI Safety"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50736464",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn",
+        "geeknews"
+      ],
+      "rank": 4,
+      "ranks": {
+        "hn": 9,
+        "geeknews": 3
+      },
+      "published": "2026-12-03T06:26:00+09:00",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50736464",
+      "sourceUrls": {
+        "hn": "https://news.ycombinator.com/item?id=50736464",
+        "geeknews": "https://news.hada.io/topic?id=38266"
+      },
+      "score": 973,
+      "scoreLabel": "973P",
+      "oneLine": "AI를 통한 수학적 진전이 암호 보안에 영향을 줄 수 있다는 논의에 대응해, WireGuard가 양자내성암호를 넣을 v2 프로토콜 검토에 착수",
+      "bullets": [
+        {
+          "label": "",
+          "text": "당장은 256비트 pre-shared key를 오프라인으로 공유하거나, 기존 터널 안에서 양자내성 키 교환을 한 뒤 결과를 PSK 슬롯에 넣는 방법을 권고"
+        },
+        {
+          "label": "",
+          "text": "현재의 양자내성 primitive로 WireGuard의 기존 특성을 모두 지키며 간결한 설계를 만드는 것은 여전히 어려운 과제라고 밝힘"
+        }
+      ],
+      "keywords": [
+        "AI Security"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50748168",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 5,
+      "ranks": {
+        "hn": 2
+      },
+      "published": "2026-12-04T01:22:57+09:00",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50748168",
+      "score": 172,
+      "scoreLabel": "172P",
+      "oneLine": "Sebastian Raschka가 2024년 5월~2026년 12월 open-weight 모델이 공개 시점에 비공개 frontier보다 며칠 뒤처졌는지 Artificial Analysis Progress Index로 측정",
+      "bullets": [
+        {
+          "label": "",
+          "text": "주요 open-weight 릴리스는 공개 당시 대략 2~6개월 뒤처짐(Llama 3.1 405B 71일, DeepSeek-R1 130일, Kimi K3 95일, Amazon Ergo 175일)"
+        },
+        {
+          "label": "",
+          "text": "12월 3일 기준 open-weight 1위 Kimi K3.1 Pro는 Claude Fable 5.1이 93일 전 도달한 수준, 미국 1위 Amazon Ergo는 177일 전 수준으로 중국·미국 open-weight 선두 간 격차는 약 3개월"
+        }
+      ],
+      "keywords": [
+        "Open Weights",
+        "LLM",
+        "Benchmark"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50742477",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 6,
+      "ranks": {
+        "hn": 5
+      },
+      "published": "2026-12-03T17:18:38+09:00",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "discussUrl": "https://news.ycombinator.com/item?id=50742477",
+      "score": 485,
+      "scoreLabel": "485P",
+      "oneLine": "Airwars가 가상의 AI 기반 공격을 따라가며 센서·감시·식별·표적 선정·타격·평가 6단계 'AI kill chain'을 해부한 인터랙티브 기사",
+      "bullets": [
+        {
+          "label": "",
+          "text": "현대 군사 AI는 하나의 프로그램이 아니라 사람이 하던 일을 자동화하는 여러 ML 알고리즘의 중첩이며, 그 과정에서 인간의 감독과 책임이 사라지고 있다고 지적"
+        },
+        {
+          "label": "",
+          "text": "이야기는 가상이지만 등장하는 기술은 우크라이나·가자·이란 등에서 실제 쓰이고 있으며, 잘못된 센서 출력이나 잘못 라벨링된 데이터가 치명적 오류로 이어질 수 있음을 단계별로 설명"
+        }
+      ],
+      "keywords": [
+        "AI Policy",
+        "AI Safety"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "google-introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "kind": "news",
+      "source": "google",
+      "sources": [
+        "google"
+      ],
+      "rank": 7,
+      "ranks": {
+        "google": 1
+      },
+      "published": "2026-12-04T02:11:00+09:00",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "oneLine": "Google Research가 Gemma 4 기반 의료용 open model MedGemma 2를 정식 공개: 네이티브 의료 tool calling과 grounding 지원",
+      "bullets": [
+        {
+          "label": "",
+          "text": "26B MoE(토큰당 4B 활성)와 E4B 두 크기, 멀티모달 입력·텍스트 출력. CoT와 구조화된 function calling을 결합해 EHR·PACS·약물 상호작용 DB 등을 호출하는 임상 에이전트의 backbone으로 쓰도록 설계"
+        },
+        {
+          "label": "",
+          "text": "이전 MedGemma는 1,000만 회 이상 다운로드되고 1,000개 이상의 파생 모델이 나왔다고 밝힘"
+        }
+      ],
+      "keywords": [
+        "Open Weights",
+        "AI for Science",
+        "Gemini"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "openai-how-we-measure-alignment",
+      "kind": "news",
+      "source": "openai",
+      "sources": [
+        "openai"
+      ],
+      "rank": 8,
+      "ranks": {
+        "openai": 1
+      },
+      "published": "2026-12-03T21:00:00+09:00",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "oneLine": "OpenAI가 정적 eval, 학습·배포 중 모니터링, 적대적 감사(adversarial auditing)로 alignment를 측정하는 방법과 각 방식의 한계를 설명",
+      "bullets": [
+        {
+          "label": "",
+          "text": "각 접근이 무엇을 드러낼 수 있고 어디서 부족한지를 정리한 글(RSS 요약 기준)"
+        }
+      ],
+      "keywords": [
+        "AI Safety",
+        "OpenAI"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50745210",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 9,
+      "ranks": {
+        "hn": 4
+      },
+      "published": "2026-12-03T22:20:42+09:00",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50745210",
+      "score": 139,
+      "scoreLabel": "139P",
+      "oneLine": "뇌 신호를 작은 adapter로 Qwen2.5-7B의 18번째 layer에 직접 넣어, 사람이 속으로만 말한 문장을 Qwen이 그대로 써내게 한 실험",
+      "bullets": [
+        {
+          "label": "",
+          "text": "공개된 2025년 Cell 연구의 이식 전극(128채널) 데이터를 사용했고, Qwen의 1% 미만 크기 adapter가 기록을 40개 벡터로 바꿔 넣으며 Qwen 자체는 바꾸지 않음"
+        },
+        {
+          "label": "",
+          "text": "피험자 T12의 테스트 기록 100개 중 21개가 단어 그대로, 23개가 한 단어 차이로 복원됐고 다른 사람의 기록으로 바꾸면 정확 일치는 0개. 이식 전극과 협조하는 화자가 필요해 비자발적 사용은 불가능하다고 강조"
+        }
+      ],
+      "keywords": [
+        "LLM",
+        "Brain-Computer Interface"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50740535",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 10,
+      "ranks": {
+        "hn": 8
+      },
+      "published": "2026-12-03T12:55:54+09:00",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50740535",
+      "score": 259,
+      "scoreLabel": "259P",
+      "oneLine": "UT Austin 연구진이 에이전트가 자기 실행 정책을 고치되, 모든 정책을 SMT로 검증해 운영자 규칙을 지키게 하는 'eBPF 같은' agent harness ext를 소개",
+      "bullets": [
+        {
+          "label": "",
+          "text": "정책은 제한된 언어의 typed hook으로 작성하고 로드 전에 Z3가 모든 입력에 대해 규칙 준수를 증명. Claude Code 등 기존 harness를 수정 없이 감쌈"
+        },
+        {
+          "label": "",
+          "text": "550회 이상 실행에서 규칙 위반 0건, 100K 예산 multi-hop QA 완전 성공률 33%→53%, DeepSWE·SWE-bench Pro·Terminal-Bench 2.1의 9개 task에서 Opus 해결 수 14/27→22/27"
+        }
+      ],
+      "keywords": [
+        "Agent Harness",
+        "Coding Agents",
+        "AI Safety"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50745806",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 11,
+      "ranks": {
+        "hn": 6
+      },
+      "published": "2026-12-03T23:02:25+09:00",
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50745806",
+      "score": 40,
+      "scoreLabel": "40P",
+      "oneLine": "Mistral이 첫 physics foundation model 'Crashtral'(Mistral Crash Dynamics)을 공개: 정면 충돌 시 차체 변형을 몇 초 만에 예측",
+      "bullets": [
+        {
+          "label": "",
+          "text": "하나의 사전학습 모델이 여러 차량·시뮬레이션 정밀도에 걸쳐 일반화되고 규모에 따라 성능이 LLM scaling law처럼 개선된다는 두 가설을 논문 결과가 뒷받침한다고 밝힘. 변형을 밀리미터 수준으로 예측"
+        },
+        {
+          "label": "",
+          "text": "early preview로 제공되며 가중치는 2027년 1월 Hugging Face에 공개 예정"
+        }
+      ],
+      "keywords": [
+        "AI for Science",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50736864",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 12,
+      "ranks": {
+        "hn": 10
+      },
+      "published": "2026-12-03T06:52:43+09:00",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "discussUrl": "https://news.ycombinator.com/item?id=50736864",
+      "score": 319,
+      "scoreLabel": "319P",
+      "oneLine": "Steve Yegge: 1년간 '소프트웨어 팩토리'를 운영해 보니, 모든 제약이 사라질수록 남는 병목은 사람의 주의력",
+      "bullets": [
+        {
+          "label": "",
+          "text": "모델이 똑똑해질수록 skills·merge queue·워크플로 같은 팩토리 기계 장치는 에이전트가 알아서 처리해 보이지 않게 되고, 팩토리는 결국 에이전트 '스태프'로 수렴한다고 주장"
+        },
+        {
+          "label": "",
+          "text": "Claude Ultra 22개를 11개로 줄였는데도 생산성은 더 높아졌지만, 백로그에 남은 수백 개 작업이 모두 본인 결정을 기다리며 하루 20개 정도만 처리할 수 있다고 밝힘"
+        }
+      ],
+      "keywords": [
+        "Coding Agents",
+        "AI Coding"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50733552",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 13,
+      "ranks": {
+        "hn": 14
+      },
+      "published": "2026-12-03T03:38:35+09:00",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50733552",
+      "score": 250,
+      "scoreLabel": "250P",
+      "oneLine": "AlphaZero 방식으로 데스크톱 한 대에서 약 한 달(1,380만 게임) 자가 학습한 Slay the Spire 엔진 Amber Eye가 최고 난도(A20H Ironclad)에서 100판 중 90승",
+      "bullets": [
+        {
+          "label": "",
+          "text": "게임 규칙에 대한 사전 지식 거의 없이 신경망이 플레이 결과로 학습하며, 19연승도 기록. 시뮬레이터, 탐색, transformer 기반 모델 구조와 학습 과정을 상세히 공개"
+        }
+      ],
+      "keywords": [
+        "RL"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50733215",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 14,
+      "ranks": {
+        "hn": 15
+      },
+      "published": "2026-12-03T03:22:32+09:00",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "discussUrl": "https://news.ycombinator.com/item?id=50733215",
+      "score": 183,
+      "scoreLabel": "183P",
+      "oneLine": "AI 도입은 기술이 아니라 조직 설계 문제라는 글: Proton CEO의 AI 회의론 질책 사례 등을 들어 익숙한 변화 관리 전략을 제안",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Meta의 토큰 사용 리더보드 철회, Goldman Sachs의 AI 코딩 도구 금지 등 도입 실패 사례가 많지만 AI는 직장 도구로 남을 것이며, 기존 조직 구조에 맞추려다 관성에 끌려가는 문제를 지적"
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50749819",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 15,
+      "ranks": {
+        "hn": 7
+      },
+      "published": "2026-12-04T02:59:50+09:00",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "discussUrl": "https://news.ycombinator.com/item?id=50749819",
+      "score": 14,
+      "scoreLabel": "14P",
+      "oneLine": "Goldman Sachs 보고서: 마케팅·그래픽 디자인·고객 서비스·일부 테크 등 AI가 이미 쓰이는 산업에서 고용 약세가 나타나기 시작",
+      "bullets": [
+        {
+          "label": "",
+          "text": "2023년 5월 이후 AI로 인한 기업 해고가 20만 8천 건이며 10월에만 1,200건. 젊은 테크 노동자의 실업률이 테크 전체보다 높아졌고, Russell 3000 IT 기업 절반 이상이 3분기 실적 발표에서 AI와 인력을 함께 언급"
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "openai-the-demand-for-frontier-intelligence",
+      "kind": "news",
+      "source": "openai",
+      "sources": [
+        "openai"
+      ],
+      "rank": 16,
+      "ranks": {
+        "openai": 2
+      },
+      "published": "2026-12-03T05:00:00+09:00",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "oneLine": "OpenAI Economic Research가 기업의 frontier reasoning model 사용이 얼마나 늘고 있는지, 직무와 능력별로 사용이 어떻게 다른지 분석",
+      "bullets": [
+        {
+          "label": "",
+          "text": "RSS 요약 기준: business 사용 증가 추세와 역할·역량별 사용 차이를 다룬 경제 연구"
+        }
+      ],
+      "keywords": [
+        "AI Industry",
+        "OpenAI"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "deepmind-scientific-data-curation-citation-verification-with-google-antigravity",
+      "kind": "news",
+      "source": "deepmind",
+      "sources": [
+        "deepmind"
+      ],
+      "rank": 17,
+      "ranks": {
+        "deepmind": 1
+      },
+      "published": "2026-12-02T01:58:29+09:00",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "oneLine": "Google DeepMind가 agentic 과학 워크벤치 Antigravity에 논문을 데이터셋으로 바꾸는 Dataset Curator와 인용을 검증하는 Citation Checker를 추가",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Dataset Curator는 PDF·그림·보충 자료에서 정량·정성 데이터를 추출해 각 데이터 포인트를 원문 출처에 연결하고, Citation Checker는 참고문헌을 권위 있는 DB와 대조하고 인용문이 본문 주장을 실제로 뒷받침하는지 확인해 hallucinated reference를 잡아냄"
+        },
+        {
+          "label": "",
+          "text": "오픈 액세스 PDF·XML·그림·보충 자료를 rate limit을 지키며 가져오는 Paper Finder skill도 개선"
+        }
+      ],
+      "keywords": [
+        "AI for Science",
+        "Agent Tools"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50746648",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 18,
+      "ranks": {
+        "hn": 11
+      },
+      "published": "2026-12-03T23:56:10+09:00",
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "discussUrl": "https://news.ycombinator.com/item?id=50746648",
+      "score": 34,
+      "scoreLabel": "34P",
+      "oneLine": "비공식 GTA 6 PC 포트 개발자가 Claude Opus 5.5의 '사실상 무제한' exploit을 썼다가 60만 달러 이상 손해배상 청구를 받고 체포됐다는 주장",
+      "bullets": [
+        {
+          "label": "",
+          "text": "프로젝트 Leonida Legacy 창립자가 Discord에서 이미 패치된 exploit을 이용했다고 밝혔고, 운영진은 그가 경찰에 체포됐다고 발표했으나 커뮤니티에 미확인 정보 확산 자제를 요청"
+        }
+      ],
+      "keywords": [
+        "AI Security",
+        "Anthropic"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "hn-50745480",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 19,
+      "ranks": {
+        "hn": 13
+      },
+      "published": "2026-12-03T22:40:07+09:00",
+      "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
+      "url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
+      "discussUrl": "https://news.ycombinator.com/item?id=50745480",
+      "score": 31,
+      "scoreLabel": "31P",
+      "oneLine": "xAI Colossus II 데이터센터에 가스를 공급하는 미시시피 압축기지 고장으로 거대한 메탄 구름이 위성에 포착",
+      "bullets": [
+        {
+          "label": "",
+          "text": "10월 5일 최소 3개 위성이 관측했고 한때 약 3.4마일까지 퍼짐. Anthropic 등 AI 기업도 이 시설의 컴퓨트를 임대했으며, 빠른 연결을 위해 천연가스 발전을 택하는 AI 데이터센터의 숨은 온실가스 부담을 보여줌"
+        }
+      ],
+      "keywords": [
+        "AI Infra"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "gn-38271",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 20,
+      "ranks": {
+        "geeknews": 4
+      },
+      "published": "2026-12-03T09:30:03+09:00",
+      "title": "Ephyra - AI 에이전트를 위한 속성 기반 테스트 라이브러리",
+      "url": "https://github.com/datadog-labs/ephyra",
+      "discussUrl": "https://news.hada.io/topic?id=38271",
+      "score": 2,
+      "scoreLabel": "2P",
+      "oneLine": "Datadog이 AI 에이전트가 입력 생성기 코드를 스스로 개선하는 Rust 기반 property-based testing 라이브러리 Ephyra를 MIT로 공개",
+      "bullets": [
+        {
+          "label": "",
+          "text": "테스트가 지나간 코드 범위를 보고 아직 안 간 경로를 확인하도록 생성기를 고치며, 실패 입력은 최소 예제로 줄여 회귀 사례로 보관. 오픈소스 14개 프로젝트에서 버그 349건을 찾아 300건을 보고(예: DuckDB에서 LIMIT 1인데 3행 반환)"
+        }
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Agent Tools"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "gn-38309",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 21,
+      "ranks": {
+        "geeknews": 2
+      },
+      "published": "2026-12-03T22:43:44+09:00",
+      "title": "Show GN: open-primeagent - 한 코딩 에이전트가 배운 걸 AGENTS.md에 남겨 Claude Code, Codex, opencode가 같이...",
+      "url": "https://news.hada.io/topic?id=38309",
+      "discussUrl": "https://news.hada.io/topic?id=38309",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "Show GN: 코딩 에이전트가 저장소에서 배운 규칙을 AGENTS.md/CLAUDE.md 블록에 남겨 Claude Code·Codex·opencode가 함께 읽게 하는 MCP 서버 open-primeagent",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Sonnet으로 조건당 6회 측정한 결과, 다시 찾기 어려운 규칙에서 턴·시간이 51% 감소했고 다시 찾기 쉬운 규칙에서는 턴 26% 감소. 측정 원본 JSON과 실패한 첫 버전 결과도 공개"
+        }
+      ],
+      "keywords": [
+        "Coding Agents",
+        "MCP"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    },
+    {
+      "id": "gn-38303",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 22,
+      "ranks": {
+        "geeknews": 5
+      },
+      "published": "2026-12-03T19:24:13+09:00",
+      "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
+      "url": "https://news.hada.io/topic?id=38303",
+      "discussUrl": "https://news.hada.io/topic?id=38303",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "Show GN: OpenCode·Codex·Claude Code 세션을 한 터미널 목록에서 검색해 원래 디렉터리에서 이어서 실행하는 도구 session-hub",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Python 표준 라이브러리만 쓰는 단일 파일로 각 도구의 로컬 세션 기록을 읽기 전용으로 열며, 제목·프로젝트명·마지막 질문을 보여주고 tmux 안에서는 새 창으로 엶"
+        }
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Agent Tools"
+      ],
+      "addedAt": "2026-12-04T03:41:05+09:00"
+    }
+  ],
+  "study": {
+    "unit": "r02",
+    "track": "robotics",
+    "concept": {
+      "title": "정책 경사와 Advantage (Policy gradient, REINFORCE, baselines)",
+      "refs": [
+        {
+          "title": "OpenAI Spinning Up · Intro to Policy Optimization",
+          "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html"
+        },
+        {
+          "title": "Lilian Weng, Policy Gradient Algorithms",
+          "url": "https://lilianweng.github.io/posts/2018-04-08-policy-gradient/"
+        }
+      ],
+      "oneLine": "정책 πθ의 기대 return을 θ에 대해 직접 미분해 올라가는 방법으로, 행동의 log-확률 gradient에 그 행동이 얼마나 좋았는지(return 또는 advantage)를 곱해 추정함",
+      "bullets": [
+        {
+          "label": "직관",
+          "text": "좋은 결과로 이어진 행동은 확률을 높이고 나쁜 결과로 이어진 행동은 낮춤. 환경 모델을 미분할 필요 없이 '해 보고, 결과만큼 그 행동 쪽으로 정책을 민다'는 시행착오를 gradient로 쓴 것"
+        },
+        {
+          "label": "핵심",
+          "text": "log-derivative trick으로 ∇θJ = E[∇θ log πθ(a|s) · R]를 얻음. REINFORCE는 정책으로 궤적을 샘플링해 각 시점의 return-to-go Gₜ를 곱한 평균으로 gradient를 추정. 여기서 상태에만 의존하는 baseline b(s)를 빼도 기댓값은 그대로지만 분산이 크게 줄고, b(s)로 가치함수 V(s)를 쓰면 곱하는 값이 advantage A(s,a) = Q(s,a) − V(s)가 되어 '평균보다 얼마나 나았나'를 학습 신호로 씀(actor-critic). 실제로는 V를 critic으로 학습하고 GAE 같은 방법으로 A를 추정"
+        },
+        {
+          "label": "주의",
+          "text": "on-policy 추정이라 정책이 바뀌면 이전 데이터를 그대로 재사용할 수 없고(재사용하려면 importance ratio가 필요), 분산이 커서 step size가 조금만 커도 정책이 무너지기 쉬움. baseline은 행동 a에 의존하면 안 되며, 의존하면 gradient가 편향됨"
+        },
+        {
+          "label": "연결",
+          "text": "TRPO는 이 policy gradient 갱신이 한 번에 너무 멀리 가서 성능이 무너지는 문제를, 새 정책과 옛 정책의 KL divergence를 제한한 trust region 안에서 advantage 기반 surrogate 목적을 최대화하는 방식으로 다룸"
+        }
+      ],
+      "formulas": [
+        {
+          "expr": "∇θ J(θ) = E_τ~πθ [ Σₜ ∇θ log πθ(aₜ|sₜ) · (Gₜ − b(sₜ)) ]",
+          "note": "J: 기대 return, τ: 정책으로 샘플링한 궤적, Gₜ: 시점 t 이후 할인 return, b(sₜ): 행동과 무관한 baseline"
+        },
+        {
+          "expr": "A(s, a) = Q(s, a) − V(s)",
+          "note": "Q: 상태 s에서 a를 하고 이후 정책을 따를 때의 기대 return, V: 상태 s에서 정책을 따를 때의 기대 return"
+        },
+        {
+          "expr": "max_θ E[ (πθ(a|s) / πθ_old(a|s)) · A(s, a) ]  s.t.  E[ KL(πθ_old(·|s) ‖ πθ(·|s)) ] ≤ δ",
+          "note": "TRPO의 surrogate 목적: 옛 정책으로 모은 데이터를 importance ratio로 재가중하고, 평균 KL이 δ 이하가 되도록 갱신 크기를 제한"
+        }
+      ]
+    },
+    "classic": {
+      "title": "Trust Region Policy Optimization",
+      "authors": "John Schulman, Sergey Levine, Philipp Moritz, Michael I. Jordan, Pieter Abbeel",
+      "venue": "ICML",
+      "year": 2015,
+      "arxiv": "1502.05477",
+      "url": "https://arxiv.org/abs/1502.05477",
+      "oneLine": "policy gradient 갱신 크기를 KL trust region으로 제한해 이론적으로 단조 개선을 보장하는 절차를 실용 알고리즘으로 만든 논문으로, 이후 PPO와 로봇 locomotion RL의 기반이 됨",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "신경망처럼 큰 비선형 정책을 policy gradient로 최적화하면 step size 선택이 까다롭고, 한 번의 큰 갱신이 성능을 크게 떨어뜨릴 수 있음"
+        },
+        {
+          "label": "방법",
+          "text": "단조 개선이 보장되는 반복 절차를 먼저 유도한 뒤, 여러 근사를 더해 옛 정책 대비 KL divergence 제약 아래 surrogate 목적을 최대화하는 실용 알고리즘 TRPO를 제시. natural policy gradient와 유사한 형태"
+        },
+        {
+          "label": "의의",
+          "text": "초록에 따르면 시뮬레이션 로봇의 수영·뛰기·걷기 보행과 화면 이미지를 입력으로 한 Atari 게임 등 다양한 task에서 하이퍼파라미터 튜닝을 거의 하지 않고도 강건하게 동작했고, 이론에서 벗어난 근사를 썼음에도 대체로 단조 개선을 보임. 이 trust region 아이디어를 단순화한 clipping 방식이 PPO로 이어짐"
+        },
+        {
+          "label": "읽는 팁",
+          "text": "단조 개선 하한을 유도하는 이론 부분은 결론만 먼저 확인하고, 이론적 절차에서 실용 알고리즘으로 넘어가며 어떤 근사(KL 페널티→평균 KL 제약, 샘플 기반 추정)를 했는지를 중심으로 읽으면 PPO와의 연결이 잘 보임"
+        }
+      ]
+    }
+  }
+}
