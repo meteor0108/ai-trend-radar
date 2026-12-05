@@ -1,0 +1,28 @@
+{
+ "unit": {
+  "id": "r03",
+  "track": "robotics",
+  "concept": {
+   "title": "PPO의 clipped objective와 GAE (Generalized advantage estimation)",
+   "refs": [
+    {
+     "title": "OpenAI Spinning Up · PPO",
+     "url": "https://spinningup.openai.com/en/latest/algorithms/ppo.html"
+    },
+    {
+     "title": "Schulman et al., High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+     "url": "https://arxiv.org/abs/1506.02438"
+    }
+   ]
+  },
+  "classic": {
+   "title": "Proximal Policy Optimization Algorithms",
+   "authors": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov",
+   "venue": "arXiv",
+   "year": 2017,
+   "arxiv": "1707.06347",
+   "url": "https://arxiv.org/abs/1707.06347",
+   "abstract": "We propose a new family of policy gradient methods for reinforcement learning, which alternate between sampling data through interaction with the environment, and optimizing a \"surrogate\" objective function using stochastic gradient ascent. Whereas standard policy gradient methods perform one gradient update per data sample, we propose a novel objective function that enables multiple epochs of minibatch updates. The new methods, which we call proximal policy optimization (PPO), have some of the benefits of trust region policy optimization (TRPO), but they are much simpler to implement, more general, and have better sample complexity (empirically). Our experiments test PPO on a collection of benchmark tasks, including simulated robotic locomotion and Atari game playing, and we show that PPO outperforms other online policy gradient methods, and overall strikes a favorable balance between sample complexity, simplicity, and wall-time."
+  }
+ }
+}
