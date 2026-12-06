@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 06 Dec 2026 03:42:01 +0900</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 03:39:57 +0900</lastBuildDate>
+<item>
+<title>[논문] WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</title>
+<link>https://arxiv.org/abs/2612.01618</link>
+<guid isPermaLink="false">p-2612.01618</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>이해와 생성을 하나의 native pixel-space 구조로 통합한 61B(활성 7B) 멀티모달 창작 foundation model</description>
+</item>
+<item>
+<title>[논문] InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning</title>
+<link>https://arxiv.org/abs/2612.04415</link>
+<guid isPermaLink="false">p-2612.04415</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>VLM planner(System 2)가 저수준 정책(System 1)의 실행 결과를 따라가도록 world-state verifier 보상으로 RL 정렬하는 InSync</description>
+</item>
+<item>
+<title>[논문] KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization</title>
+<link>https://arxiv.org/abs/2612.05821</link>
+<guid isPermaLink="false">p-2612.05821</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>3DGS 기반 visual relocalization에서 Gaussian 대신 학습 영상의 keypoint를 landmark로 쓰는 coarse-only 방법 KeyLoc</description>
+</item>
+<item>
+<title>[논문] Language to Co-Design (L2D): Towards Self Evolving Robots</title>
+<link>https://arxiv.org/abs/2612.06259</link>
+<guid isPermaLink="false">p-2612.06259</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>프롬프트와 시작 로봇만으로 설계·제어기·제작 가능한 부품까지 최적화하는 학습 없는 co-design 프레임워크 L2D</description>
+</item>
+<item>
+<title>[논문] World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds</title>
+<link>https://arxiv.org/abs/2612.05553</link>
+<guid isPermaLink="false">p-2612.05553</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>재구성한 3D world를 frontier agent가 직접 둘러보고 가리켜 목적지를 고르는 학습 없는 embodied navigation 인터페이스 3DWorld-Nav</description>
+</item>
+<item>
+<title>[뉴스] Tencent solves 65 unsolved math problems with open-weight models and traces</title>
+<link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
+<guid isPermaLink="false">hn-50784883</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>Tencent가 open-weight 모델로 미해결 수학 문제 65개를 풀었다고 밝히고 풀이 trace를 공개</description>
+</item>
+<item>
+<title>[뉴스] The bitter lesson for agent memory</title>
+<link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+<guid isPermaLink="false">hn-50779419</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>agent memory에서도 bitter lesson이 통한다: 특화 memory 시스템보다 event log를 SQL·검색으로 직접 뒤지는 agent가 낫다는 주장</description>
+</item>
+<item>
+<title>[뉴스] MAI Transcribe 2.5: The new frontier of speech recognition</title>
+<link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
+<guid isPermaLink="false">hn-50780836</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>Microsoft가 65개 언어·시간당 0.10달러의 음성 인식 모델 MAI Transcribe 2.5 공개</description>
+</item>
+<item>
+<title>[뉴스] Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델</title>
+<link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+<guid isPermaLink="false">gn-38350</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>Qwen이 텍스트·이미지·동영상 입력에 100만 토큰 context를 지원하는 MoE 모델 Qwen4-35B-A3B를 Apache-2.0으로 공개</description>
+</item>
+<item>
+<title>[뉴스] FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스</title>
+<link>https://microsoft.github.io/FreeHand/</link>
+<guid isPermaLink="false">gn-38425</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>모델에 셸·스스로 관리하는 memory·사용량 표시만 주고 나머지 판단을 맡기는 Microsoft의 agent harness Freehand</description>
+</item>
+<item>
+<title>[뉴스] FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델</title>
+<link>https://bfl.ai/blog/flux-3-1</link>
+<guid isPermaLink="false">gn-38391</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>Black Forest Labs가 1 MP 3초·16 MP 15초 미만 생성과 마스크 기반 정밀 편집을 지원하는 FLUX 3.1 Image 공개</description>
+</item>
+<item>
+<title>[뉴스] I gave Claude a $100 drone and some instructions</title>
+<link>https://oleksgorpynich.com/blog/claude-drone</link>
+<guid isPermaLink="false">hn-50778976</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>100달러짜리 Ryze Tello 드론을 Claude가 카메라 프레임과 텔레메트리를 보며 직접 조종하게 한 실험기</description>
+</item>
+<item>
+<title>[뉴스] Plato's Key-a rotation and a global scale let an LLM use other's representations</title>
+<link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
+<guid isPermaLink="false">hn-50780294</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>회전 하나와 전역 scale만으로 한 LLM의 hidden state를 다른 LLM이 쓸 수 있다는 Stanford Hazy Research의 Plato's Key</description>
+</item>
+<item>
+<title>[뉴스] LLM UI Smells and How to Avoid Them</title>
+<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+<guid isPermaLink="false">hn-50783703</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>LLM이 만든 UI의 'slop' 패턴(이유 없는 장식)을 분류하고 피하는 규칙을 정리한 가이드</description>
+</item>
+<item>
+<title>[뉴스] Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트</title>
+<link>https://mistral.ai/products/vibe/</link>
+<guid isPermaLink="false">gn-38433</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
+<description>Mistral이 Le Chat을 계승해 업무용 채팅과 코딩 agent를 통합한 Vibe 공개</description>
+</item>
 <item>
 <title>[논문] SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</title>
 <link>https://arxiv.org/abs/2612.06090</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-50740535</guid>
 <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
 <description>UT Austin 연구진이 에이전트가 자기 실행 정책을 고치되, 모든 정책을 SMT로 검증해 운영자 규칙을 지키게 하는 'eBPF 같은' agent harness ext를 소개</description>
-</item>
-<item>
-<title>[논문] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</title>
-<link>https://arxiv.org/abs/2612.02428</link>
-<guid isPermaLink="false">p-2612.02428</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>video model을 '장면을 직접 만드는 생성기'가 아니라, 위에서 정해 준 내용을 충실히 그리는 generative renderer로 보는 관점을 정리한 82쪽 서베이</description>
-</item>
-<item>
-<title>[논문] RoMA: VLM as Universal Robot Policy via Environment Scaling</title>
-<link>https://arxiv.org/abs/2611.41797</link>
-<guid isPermaLink="false">p-2611.41797</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>VLM 코딩 에이전트가 만든 5,000개 시뮬레이션 환경에서 Qwen3.8-27B를 post-training해, 외부 로봇 데이터 없이 end-to-end 로봇 policy로 쓰는 RoMA</description>
-</item>
-<item>
-<title>[논문] Stable3R: Streaming 3D Reconstruction with Stable Geometric References</title>
-<link>https://arxiv.org/abs/2611.41722</link>
-<guid isPermaLink="false">p-2611.41722</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>KV-cache 기반 streaming 3D reconstruction이 초기 프레임 편향을 끝까지 끌고 가는 문제를, lookahead attention과 prefix 기준 pose anchoring으로 푸는 Stable3R</description>
-</item>
-<item>
-<title>[논문] LeanWAM: Lean Imagination for Efficient World Action Model Training</title>
-<link>https://arxiv.org/abs/2612.02077</link>
-<guid isPermaLink="false">p-2612.02077</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>World Action Model 학습에서 미래 프레임 토큰을 모든 층에서 갱신하지 않도록 sparse depth routing을 적용해 학습 비용을 최대 2.04배 줄인 LeanWAM</description>
-</item>
-<item>
-<title>[논문] Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction</title>
-<link>https://arxiv.org/abs/2611.41905</link>
-<guid isPermaLink="false">p-2611.41905</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>SfM이 추정한 카메라 pose와 3D 점을 patch 정렬 토큰으로 feed-forward pointmap 예측기에 주입해, 전역적으로 일관된 dense 재구성을 얻는 Scaffold3D (NeurIPS 2026)</description>
-</item>
-<item>
-<title>[뉴스] Amazon Ergo: A fast, cost-effective open-weights model</title>
-<link>https://www.aboutamazon.com/amazon-ergo</link>
-<guid isPermaLink="false">hn-50718402</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>Amazon이 기업용 에이전트·소프트웨어 개발용 추론 모델 Ergo를 오픈 웨이트로 공개: 1.1조 파라미터 MoE(토큰당 550억 활성), 100만 토큰 컨텍스트</description>
-</item>
-<item>
-<title>[뉴스] Gemini 4 Live and Gemini 4 Live Translate</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
-<guid isPermaLink="false">hn-50732125</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google이 실시간 음성 모델 Gemini 4 Live와 70개 이상 언어의 실시간 통역 모델 Gemini 4 Live Translate를 공개</description>
-</item>
-<item>
-<title>[뉴스] Cryptopocalypse</title>
-<link>https://www.argmin.net/p/cryptopocalypse</link>
-<guid isPermaLink="false">hn-50716305</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>'AI가 RSA를 깼다'는 소문의 실체: Anthropic이 공개한 결과는 특정 양자내성 암호 제안을 겨냥한 순수 이론적 양자 알고리듬이었다는 비판 글</description>
-</item>
-<item>
-<title>[뉴스] The Bitter Lesson Ate Your AI Factory</title>
-<link>https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/</link>
-<guid isPermaLink="false">hn-50727922</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>'The Bitter Lesson Ate Your AI Factory': 모델 위에 얹은 워크플로·하네스·스킬은 다음 모델이 나오면 쓸모없어진다는 주장</description>
-</item>
-<item>
-<title>[뉴스] Code-driven AI illustrations are more useful than images from image models</title>
-<link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-<guid isPermaLink="false">hn-50724017</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>Simon Willison: 최신 LLM이 코드(SVG 등)로 그린 일러스트가 이미지 생성 모델 결과보다 편집 가능해 더 유용하다</description>
-</item>
-<item>
-<title>[뉴스] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)</title>
-<link>https://caveman.so/news/introducing-caveling-2-mini</link>
-<guid isPermaLink="false">hn-50721160</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>Thinking Machines의 Inkling-2-Mini를 post-training해 과도한 reasoning 루프를 줄인 Caveling-2-Mini를 Apache-2.0으로 공개</description>
-</item>
-<item>
-<title>[뉴스] 벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락</title>
-<link>https://folkbench.com/ko/blog/why-benchmark-results-are-distorting</link>
-<guid isPermaLink="false">gn-38260</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>벤치마크 점수가 왜곡되는 이유: Artificial Analysis 지수 개편과 Terminal-Bench 2.1 이후 오픈 웨이트 모델 점수 급락을 분석한 Folkbench 글</description>
-</item>
-<item>
-<title>[뉴스] Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용</title>
-<link>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</link>
-<guid isPermaLink="false">gn-38206</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>Claude 5분 vs GPT 30분 프롬프트 캐시: 코딩 에이전트가 잠시 멈췄다 재개할 때 생기는 캐시 재작성 비용 분석</description>
-</item>
-<item>
-<title>[뉴스] Objections to "AI"</title>
-<link>https://eugenrochko.com/robots</link>
-<guid isPermaLink="false">hn-50729515</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mastodon 창립자 Eugen Rochko가 LLM 사용에 반대하는 이유를 정리한 'Objections to "AI"'</description>
-</item>
-<item>
-<title>[뉴스] Repository Is Maintained by the New Official Heretic Community</title>
-<link>https://github.com/Vinay-Umrethe/heretic</link>
-<guid isPermaLink="false">hn-50724245</guid>
-<pubDate>Thu, 03 Dec 2026 08:00:00 +0900</pubDate>
-<description>학습 없이 LLM의 거절·slop·sycophancy 등을 조정하는 도구 Heretic, 새 공식 커뮤니티가 저장소를 유지 관리</description>
 </item>
 </channel>
 </rss>
