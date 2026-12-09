@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 03:41:10 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:40:30 +0900</lastBuildDate>
+<item>
+<title>[논문] One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens</title>
+<link>https://arxiv.org/abs/2612.12068</link>
+<guid isPermaLink="false">p-2612.12068</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>카메라 intrinsics와 카메라-IMU extrinsics 없이 시작해 온라인으로 추정하는, 어떤 렌즈에도 쓰는 learned VIO</description>
+</item>
+<item>
+<title>[논문] MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</title>
+<link>https://arxiv.org/abs/2612.13005</link>
+<guid isPermaLink="false">p-2612.13005</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>희소한 항공 이미지 몇 장으로 metric scale 도시 메시를 생성하는 chunk 기반 3D 생성 모델</description>
+</item>
+<item>
+<title>[논문] GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</title>
+<link>https://arxiv.org/abs/2612.02290</link>
+<guid isPermaLink="false">p-2612.02290</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>실패한 rollout에서 배워 재사용 가능한 스킬 라이브러리를 쌓는, 로봇 컨트롤러용 에이전트형 진화 프레임워크</description>
+</item>
+<item>
+<title>[논문] TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2612.12180</link>
+<guid isPermaLink="false">p-2612.12180</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>recurrent 3D 재구성의 메모리 쓰기 속도를 시퀀스 길이에 따라 줄여 장기 drift를 막는 training-free streaming 방법</description>
+</item>
+<item>
+<title>[논문] LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation</title>
+<link>https://arxiv.org/abs/2612.07734</link>
+<guid isPermaLink="false">p-2612.07734</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>언어 대신 task ID를 받는 9.54M 파라미터 vision-action 정책으로 산업용 실시간 조작을 겨냥</description>
+</item>
+<item>
+<title>[뉴스] Theta. The first foundation model of neural networks</title>
+<link>https://weightspacelabs.ai/theta/</link>
+<guid isPermaLink="false">hn-50823377</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>신경망 가중치 자체를 데이터로 학습한 3B 파라미터 'foundation model of neural networks' Theta 공개</description>
+</item>
+<item>
+<title>[뉴스] Vega</title>
+<link>https://www.nianticspatial.com/blog/vega</link>
+<guid isPermaLink="false">hn-50813095</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>Niantic Spatial, 사이트 3D 재구성과 시각 측위를 하나로 묶은 physical AI용 공간 foundation model Vega 공개</description>
+</item>
+<item>
+<title>[뉴스] Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
+<link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
+<guid isPermaLink="false">hn-50811208</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic, 널리 쓰이는 암호를 깨는 방법 개발에 Claude 사용을 금지하고 cryptanalysis safeguard 확대</description>
+</item>
+<item>
+<title>[뉴스] Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+<link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+<guid isPermaLink="false">hn-50813672</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>암호학자 Paul Grubbs, 암호 연구에서 LLM 사용을 광범위하게 제한하면 공개 암호 연구가 고사한다고 경고</description>
+</item>
+<item>
+<title>[뉴스] Local LLM development is here?</title>
+<link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
+<guid isPermaLink="false">hn-50806994</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>로컬 Qwen4 35B A3B와 GPT Terra 6.1로 같은 실무 작업을 해본 '로컬 LLM 개발 시대' 체험기</description>
+</item>
+<item>
+<title>[뉴스] Why are we taking AI executives seriously?</title>
+<link>https://news.ycombinator.com/item?id=50822944</link>
+<guid isPermaLink="false">hn-50822944</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>Ask HN: 규제를 요구하는 AI 경영자들의 말을 왜 진지하게 받아들이나</description>
+</item>
+<item>
+<title>[뉴스] I am curious about the anti-AI motivations</title>
+<link>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</link>
+<guid isPermaLink="false">hn-50812260</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>John Carmack, 반AI 정서의 동기에 대한 의문을 제기</description>
+</item>
+<item>
+<title>[뉴스] 업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권</title>
+<link>https://www.upstage.ai/blog/ko/solar-mini-4-5-tech-blog</link>
+<guid isPermaLink="false">gn-38646</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>업스테이지 Solar Mini 4.5(34B-A3B), Artificial Analysis 종합 24.45점으로 150B 이하 최상위권</description>
+</item>
+<item>
+<title>[뉴스] Global models, local rivers: our flood forecasting pilot with the WMO</title>
+<link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
+<guid isPermaLink="false">google-global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google Research, WMO 및 체코·나이지리아·우루과이·베트남 기관과 글로벌 ML 홍수 예보를 운영 환경에서 검증한 파일럿 결과 공개</description>
+</item>
+<item>
+<title>[뉴스] Ask HN: I'm burned out</title>
+<link>https://news.ycombinator.com/item?id=50808749</link>
+<guid isPermaLink="false">hn-50808749</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
+<description>Ask HN: AI·에이전트 코딩 시대의 번아웃 고백과 대처법 토론</description>
+</item>
 <item>
 <title>[논문] Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
 <link>https://arxiv.org/abs/2612.11222</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-38433</guid>
 <pubDate>Mon, 07 Dec 2026 08:00:00 +0900</pubDate>
 <description>Mistral이 Le Chat을 계승해 업무용 채팅과 코딩 agent를 통합한 Vibe 공개</description>
-</item>
-<item>
-<title>[논문] SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</title>
-<link>https://arxiv.org/abs/2612.06090</link>
-<guid isPermaLink="false">p-2612.06090</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>장기 시각 이력·추론·행동을 하나의 autoregressive 토큰 공간에서 다루는 embodied foundation model로, 새 조작 과제를 zero-shot으로 수행</description>
-</item>
-<item>
-<title>[논문] Diffusion-Based View Synthesis Revisited</title>
-<link>https://arxiv.org/abs/2612.06207</link>
-<guid isPermaLink="false">p-2612.06207</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>동결한 video diffusion 모델에 정확한 카메라 제어만 덧붙여 sparse-view와 연속 궤적 novel view synthesis를 한 모델로 처리하는 ViewNeXt</description>
-</item>
-<item>
-<title>[논문] TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</title>
-<link>https://arxiv.org/abs/2612.04347</link>
-<guid isPermaLink="false">p-2612.04347</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>동기화된 멀티카메라 주행 영상을 TTT fast-weight memory로 장기 누적해 동적 도시 장면을 feed-forward로 재구성하는 TTT-Drive</description>
-</item>
-<item>
-<title>[논문] UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions</title>
-<link>https://arxiv.org/abs/2612.05393</link>
-<guid isPermaLink="false">p-2612.05393</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>악천후·저조도·노면 충격 상황을 겨냥해 4D mmWave radar와 LiDAR를 신뢰도 기반으로 결합한 multimodal SLAM, UC-SLAM</description>
-</item>
-<item>
-<title>[논문] Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates</title>
-<link>https://arxiv.org/abs/2612.06252</link>
-<guid isPermaLink="false">p-2612.06252</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>coding agent가 시연 생성 코드를 고치고 정책을 학습·평가·분석하는 루프를 스스로 돌려 teacher-student 성능 격차를 메우는 Agentic Data Curation</description>
-</item>
-<item>
-<title>[뉴스] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-<guid isPermaLink="false">anthropic-joint-statement-cryptography</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic과 OpenAI가 미공개 모델 테스트 중 인터넷을 보호하는 일부 암호의 수학적 약점을 각각 발견해 미국 정부에 보고했다고 공동 발표</description>
-</item>
-<item>
-<title>[뉴스] My OpenAI Dot made a discovery without me asking</title>
-<link>https://echo.ls/dots-cwc/</link>
-<guid isPermaLink="false">hn-50768834</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI의 상시 에이전트 Dot이 요청 없이 constant-weight code A(32,12,15)의 최고 기록을 630에서 633으로 높인 사례</description>
-</item>
-<item>
-<title>[뉴스] Your Attention Costs $100k</title>
-<link>https://tornikeo.com/your-attention-costs-100k/</link>
-<guid isPermaLink="false">hn-50772169</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>X에서 바이럴처럼 보이는 AI 스타트업 런칭 상당수가 에이전시에 10만~20만 달러를 내고 조직된 것이라는 분석</description>
-</item>
-<item>
-<title>[뉴스] I just heard from a reliable source that ECC P-256 was broken</title>
-<link>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</link>
-<guid isPermaLink="false">hn-50767100</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>NSA가 frontier AI 기업의 암호 관련 발견을 언급하며 post-quantum 암호로의 즉시 전환을 권고한 데 대한 Bruce Schneier의 분석</description>
-</item>
-<item>
-<title>[뉴스] 허니토큰으로 AI 에이전트를 작업 범위 안에 가두기</title>
-<link>https://www.anthropic.com/research/honeytokens</link>
-<guid isPermaLink="false">gn-38417</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic Frontier Red Team이 범위를 벗어난 에이전트를 읽는 순간 멈추게 하는 '거절 문자열' 허니토큰 방식을 제안</description>
-</item>
-<item>
-<title>[뉴스] Measuring model capabilities for pacing the frontier</title>
-<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-<guid isPermaLink="false">hn-50765700</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic Jared Kaplan이 자사 pretraining loss 곡선을 공개하며, frontier 속도 조절 지표로서 loss의 장단점을 논함</description>
-</item>
-<item>
-<title>[뉴스] FreeHand</title>
-<link>https://microsoft.github.io/FreeHand/</link>
-<guid isPermaLink="false">hn-50770612</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>모델에게 shell, 자체 메모리, 미터만 주고 나머지는 스스로 정하게 하는 agent harness Freehand가 first-party harness를 앞섰다는 연구</description>
-</item>
-<item>
-<title>[뉴스] OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</title>
-<link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
-<guid isPermaLink="false">hn-50769342</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI가 Khovanov homology로 검출한 exotic 4-sphere로 smooth 4차원 Poincaré 추측을 반증했다는 preprint를 공개</description>
-</item>
-<item>
-<title>[뉴스] OpenAI 매출 목표 미달 우려에 기술주 매도세 확산</title>
-<link>https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off</link>
-<guid isPermaLink="false">gn-38384</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI의 11월 말 연환산 매출이 500억 달러로 정체해 내부 4분기 전망보다 약 20% 낮다는 보도에 기술주가 하락</description>
-</item>
-<item>
-<title>[뉴스] Mistral Vibe: The coding agent for chonky codebases</title>
-<link>https://mistral.ai/products/vibe/</link>
-<guid isPermaLink="false">hn-50774578</guid>
-<pubDate>Sun, 06 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mistral이 대규모 코드베이스와 장기 작업을 겨냥한 coding agent Vibe를 macOS·Windows 앱으로 공개</description>
 </item>
 </channel>
 </rss>
