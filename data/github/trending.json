@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:38:23+09:00",
+  "updated": "2026-12-13T03:37:51+09:00",
   "repos": [
     {
       "id": "gh-mksglu-context-mode",
@@ -7,11 +7,15 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 36471,
+      "stars": 37701,
       "periods": {
         "daily": {
           "rank": 1,
-          "gained": 469
+          "gained": 1273
+        },
+        "weekly": {
+          "rank": 9,
+          "gained": 1630
         }
       },
       "created": "2026-02-23T14:56:28+09:00",
@@ -26,44 +30,20 @@
       ]
     },
     {
-      "id": "gh-cloudflare-security-audit-skill",
-      "repo": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars": 84876,
-      "periods": {
-        "daily": {
-          "rank": 2,
-          "gained": 453
-        }
-      },
-      "created": "2026-06-18T23:08:44+09:00",
-      "oneLine": "코딩 에이전트를 코드베이스 보안 감사자로 만드는 Cloudflare의 에이전트 skill",
-      "bullets": [
-        "코드베이스 전체 감사, CI에서 변경분을 감사 결과와 대조하는 리뷰, 격리된 에이전트로 샌드박스에서 결과를 재현하는 6단계 워크플로 제공",
-        "Cloudflare 취약점 탐색 harness의 출발점이 된 단일 저장소용 skill"
-      ],
-      "keywords": [
-        "Agent Skills",
-        "AI Security"
-      ]
-    },
-    {
       "id": "gh-langbot-app-langbot",
       "repo": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, opencl",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K",
       "language": "Python",
-      "stars": 22881,
+      "stars": 23766,
       "periods": {
         "daily": {
-          "rank": 3,
-          "gained": 1555
+          "rank": 2,
+          "gained": 926
         },
         "weekly": {
-          "rank": 9,
-          "gained": 1916
+          "rank": 4,
+          "gained": 3346
         }
       },
       "created": "2022-12-07T17:48:02+09:00",
@@ -78,120 +58,103 @@
       ]
     },
     {
-      "id": "gh-kkkkhazix-khazix-skills",
-      "repo": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "language": "Python",
-      "stars": 23407,
+      "id": "gh-baarai-artex",
+      "repo": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 38887,
+      "periods": {
+        "daily": {
+          "rank": 3,
+          "gained": 1068
+        },
+        "monthly": {
+          "rank": 1,
+          "gained": 35721
+        }
+      },
+      "created": "2026-10-09T06:14:39+09:00",
+      "oneLine": "자체 호스팅형 멀티 에이전트 자율 침투 테스트 시스템",
+      "bullets": [
+        "플래너가 탐색하고 워커가 실제 도구를 실행하며, 모든 발견 사항을 이를 증명하는 자산·HTTP 트래픽과 묶어 기록",
+        "Go 단일 바이너리와 Next.js UI, PostgreSQL로 동작하고 Anthropic/OpenAI 호환 엔드포인트나 로컬 Ollama를 사용하며, 승인 루프·범위 제한·토큰 예산 등 안전장치를 둠"
+      ],
+      "keywords": [
+        "AI Security",
+        "LLM Agents"
+      ]
+    },
+    {
+      "id": "gh-cloudflare-security-audit-skill",
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 86098,
       "periods": {
         "daily": {
           "rank": 4,
-          "gained": 175
+          "gained": 1418
         }
       },
-      "created": "2026-04-06T16:37:02+09:00",
-      "oneLine": "저자가 매일 쓰는 AI Skill을 모아 공개한 Agent Skills 모음",
+      "created": "2026-06-18T23:08:44+09:00",
+      "oneLine": "코딩 에이전트를 코드베이스 보안 감사자로 만드는 Cloudflare의 에이전트 skill",
       "bullets": [
-        "여러 AI 협업(agent-cast), 목표 정의(leader), 디스크 정리, AI 뉴스 조회, 문서·CLAUDE.md 정리 등 7개 skill 제공",
-        "Agent Skills 표준을 따라 Claude Code·Codex 등에서 바로 설치 가능"
+        "코드베이스 전체 감사, CI에서 변경분을 감사 결과와 대조하는 리뷰, 격리된 에이전트로 샌드박스에서 결과를 재현하는 6단계 워크플로 제공",
+        "Cloudflare 취약점 탐색 harness의 출발점이 된 단일 저장소용 skill"
       ],
       "keywords": [
-        "Agent Skills"
+        "Agent Skills",
+        "AI Security"
       ]
     },
     {
-      "id": "gh-hindsightai-hindsight",
-      "repo": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "stars": 70689,
+      "id": "gh-copilotkit-openbot",
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": 15431,
       "periods": {
         "daily": {
           "rank": 5,
-          "gained": 1288
+          "gained": 223
         }
       },
-      "created": "2025-10-30T20:49:48+09:00",
-      "oneLine": "대화 기록 회상을 넘어 시간이 지나며 학습하는 에이전트용 메모리 시스템",
+      "created": "2026-08-17T09:44:59+09:00",
+      "oneLine": "모델과 에이전트를 골라 쓰는, 자체 호스팅 가능한 엔터프라이즈용 AI 동료 워크스페이스",
       "bullets": [
-        "RAG·지식 그래프 방식의 한계를 넘어 장기 메모리 작업에서 SOTA 성능을 낸다고 소개",
-        "MIT 라이선스이며 서버·클라이언트·Python 임베디드 방식으로 에이전트에 붙일 수 있음"
+        "봇이 브라우저와 도구를 사용하고 보내기 전에 사용자 승인을 기다리며, 기존에 운영하던 에이전트를 연결할 수 있음",
+        "Mac·Windows용 데스크톱 앱과 Kubernetes 배포, 소스 실행을 지원 (AG-UI를 만든 CopilotKit 제작)"
       ],
       "keywords": [
-        "Agent Memory"
+        "AI Agents",
+        "Self-Hosted"
       ]
     },
     {
-      "id": "gh-forcedotcom-sf-skills",
-      "repo": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "id": "gh-nousresearch-hermes-agent",
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 1476,
+      "stars": 271000,
       "periods": {
         "daily": {
           "rank": 6,
-          "gained": 213
+          "gained": 336
         }
       },
-      "created": "2025-11-08T02:10:54+09:00",
-      "oneLine": "Salesforce 개발용 에이전트 스킬·플러그인·샘플 앱 모음",
+      "created": "2025-07-23T07:22:28+09:00",
+      "oneLine": "경험에서 스킬을 만들고 사용하며 개선하는 Nous Research의 자기 개선형 AI 에이전트",
       "bullets": [
-        "Agentforce 에이전트, Lightning 앱, Flow, Apex, SOQL, LWC, 권한 세트 등을 다루는 스킬을 제공",
-        "builder 플러그인은 스킬에 에이전트·훅·명령·MCP 서버를 묶어 제공하며, Agentforce Vibes에 최적화돼 있지만 스킬을 지원하는 다른 AI 도구에서도 사용 가능"
+        "과거 대화 검색과 세션 간 사용자 모델링 등 내장 학습 루프를 갖추고, Nous Portal·OpenRouter·OpenAI 등 원하는 모델로 전환 가능",
+        "TUI와 함께 Telegram, Discord, Slack, WhatsApp, Signal을 하나의 게이트웨이 프로세스로 지원"
       ],
       "keywords": [
+        "AI Agents",
         "Agent Skills"
-      ]
-    },
-    {
-      "id": "gh-minimax-ai-minimax-code",
-      "repo": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "language": "TypeScript",
-      "stars": 3286,
-      "periods": {
-        "daily": {
-          "rank": 7,
-          "gained": 413
-        }
-      },
-      "created": "2026-06-01T21:39:40+09:00",
-      "oneLine": "MiniMax의 오픈소스 에이전트 코딩 harness이자 로컬 런타임",
-      "bullets": [
-        "터미널 TUI, headless CLI, TypeScript·Python SDK, ACP 서버와 멀티 작업 조정기 Bunny(프리뷰)를 제공",
-        "기술 보고서는 같은 M4 체크포인트를 8개 코딩 harness에서 230개 과제로 돌렸을 때 과제당 토큰 비용이 거의 3배까지 차이 난다고 보고하고, 토큰·주의·레버리지 효율을 기준으로 설계"
-      ],
-      "keywords": [
-        "Coding Agents",
-        "Agent Harness"
-      ]
-    },
-    {
-      "id": "gh-mervinpraison-praisonai",
-      "repo": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "stars": 9999,
-      "periods": {
-        "daily": {
-          "rank": 8,
-          "gained": 24
-        }
-      },
-      "created": "2024-03-20T01:45:25+09:00",
-      "oneLine": "내 컴퓨터에서, 오프라인으로도 돌릴 수 있는 AI 에이전트 프레임워크",
-      "bullets": [
-        "팀·워크플로·메모리·도구를 갖춘 Python 에이전트 프레임워크와 메신저 봇, 터미널 코딩 에이전트, MCP 연동, 파인튜닝 패키지 제공",
-        "작업이 테스트를 통과해야 자체 AI로 넘기고 품질이 떨어지면 자동으로 되돌리는 규제 산업용 handover 기능 소개"
-      ],
-      "keywords": [
-        "LLM Agents",
-        "Local LLM"
       ]
     },
     {
@@ -200,11 +163,11 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 209158,
+      "stars": 210310,
       "periods": {
         "daily": {
-          "rank": 9,
-          "gained": 645
+          "rank": 7,
+          "gained": 1110
         }
       },
       "created": "2026-06-12T09:52:37+09:00",
@@ -224,11 +187,11 @@
       "url": "https://github.com/weave-os/router",
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
-      "stars": 5956,
+      "stars": 6218,
       "periods": {
         "daily": {
-          "rank": 10,
-          "gained": 93
+          "rank": 8,
+          "gained": 293
         }
       },
       "created": "2026-04-28T02:56:27+09:00",
@@ -248,11 +211,11 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 17408,
+      "stars": 18245,
       "periods": {
         "weekly": {
           "rank": 1,
-          "gained": 6347
+          "gained": 7587
         }
       },
       "created": "2026-06-12T18:06:26+09:00",
@@ -272,11 +235,11 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6048,
+      "stars": 6382,
       "periods": {
         "weekly": {
           "rank": 2,
-          "gained": 2859
+          "gained": 3232
         }
       },
       "created": "2026-10-07T07:17:02+09:00",
@@ -291,16 +254,40 @@
       ]
     },
     {
+      "id": "gh-bittersecurity-decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 11243,
+      "periods": {
+        "weekly": {
+          "rank": 3,
+          "gained": 3748
+        }
+      },
+      "created": "2025-06-06T21:55:02+09:00",
+      "oneLine": "레드팀 작업을 자율 수행하는 AI 해킹 에이전트",
+      "bullets": [
+        "현재 OSS CLI/TUI는 Docker Compose로 로컬에서 실행할 수 있음",
+        "프로젝트 전체를 Rust로 옮기는 중이며 Windows·Linux·macOS용 데스크톱 앱을 준비하고 있음"
+      ],
+      "keywords": [
+        "AI Security",
+        "LLM Agents"
+      ]
+    },
+    {
       "id": "gh-thesysdev-openui",
       "repo": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22717,
+      "stars": 23059,
       "periods": {
         "weekly": {
-          "rank": 3,
-          "gained": 5893
+          "rank": 5,
+          "gained": 5928
         }
       },
       "created": "2024-12-02T19:40:06+09:00",
@@ -319,11 +306,11 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 60542,
+      "stars": 61365,
       "periods": {
         "weekly": {
-          "rank": 4,
-          "gained": 9398
+          "rank": 6,
+          "gained": 9831
         }
       },
       "created": "2026-09-25T01:40:20+09:00",
@@ -342,11 +329,11 @@
       "repo": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "language": "Python",
-      "stars": 23174,
+      "stars": 23316,
       "periods": {
         "weekly": {
-          "rank": 5,
-          "gained": 2909
+          "rank": 7,
+          "gained": 2919
         }
       },
       "created": "2026-07-20T10:52:32+09:00",
@@ -361,49 +348,26 @@
       ]
     },
     {
-      "id": "gh-voltagent-awesome-design-md",
-      "repo": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 139108,
+      "id": "gh-stablyai-orca",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 177476,
       "periods": {
         "weekly": {
-          "rank": 6,
-          "gained": 6790
+          "rank": 8,
+          "gained": 19578
         }
       },
-      "created": "2026-04-01T01:37:01+09:00",
-      "oneLine": "유명 서비스 디자인 시스템을 분석한 DESIGN.md 파일 모음",
+      "created": "2026-03-17T12:28:57+09:00",
+      "oneLine": "Claude Code·Codex 등 여러 코딩 에이전트를 자기 구독으로 함께 돌리는 에이전트 IDE Orca",
       "bullets": [
-        "프로젝트에 DESIGN.md를 넣어 코딩 에이전트가 해당 스타일의 UI를 만들도록 하는 큐레이션 목록(134개)"
+        "worktree 기반으로 여러 봇을 병렬 실행·오케스트레이션하며 MIT 라이선스"
       ],
       "keywords": [
-        "AI Coding",
-        "Design"
-      ]
-    },
-    {
-      "id": "gh-bittersecurity-decepticon",
-      "repo": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 10965,
-      "periods": {
-        "weekly": {
-          "rank": 7,
-          "gained": 3337
-        }
-      },
-      "created": "2025-06-06T21:55:02+09:00",
-      "oneLine": "레드팀 작업을 자율 수행하는 AI 해킹 에이전트",
-      "bullets": [
-        "현재 OSS CLI/TUI는 Docker Compose로 로컬에서 실행할 수 있음",
-        "프로젝트 전체를 Rust로 옮기는 중이며 Windows·Linux·macOS용 데스크톱 앱을 준비하고 있음"
-      ],
-      "keywords": [
-        "AI Security",
-        "LLM Agents"
+        "Coding Agents",
+        "Agent Tools"
       ]
     },
     {
@@ -412,11 +376,11 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25464,
+      "stars": 25565,
       "periods": {
         "weekly": {
-          "rank": 8,
-          "gained": 1179
+          "rank": 10,
+          "gained": 1236
         }
       },
       "created": "2026-02-13T23:13:27+09:00",
@@ -431,50 +395,49 @@
       ]
     },
     {
-      "id": "gh-stablyai-orca",
-      "repo": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 175475,
-      "periods": {
-        "weekly": {
-          "rank": 10,
-          "gained": 18651
-        }
-      },
-      "created": "2026-03-17T12:28:57+09:00",
-      "oneLine": "Claude Code·Codex 등 여러 코딩 에이전트를 자기 구독으로 함께 돌리는 에이전트 IDE Orca",
-      "bullets": [
-        "worktree 기반으로 여러 봇을 병렬 실행·오케스트레이션하며 MIT 라이선스"
-      ],
-      "keywords": [
-        "Coding Agents",
-        "Agent Tools"
-      ]
-    },
-    {
-      "id": "gh-jackwener-opencli",
-      "repo": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "stars": 33145,
+      "id": "gh-voltagent-awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 139557,
       "periods": {
         "weekly": {
           "rank": 11,
-          "gained": 1540
+          "gained": 6685
         }
       },
-      "created": "2026-03-15T07:10:23+09:00",
-      "oneLine": "웹사이트를 CLI로 바꾸고 로그인된 Chrome에서 AI 에이전트가 브라우저를 조작하게 하는 도구",
+      "created": "2026-04-01T01:37:01+09:00",
+      "oneLine": "유명 서비스 디자인 시스템을 분석한 DESIGN.md 파일 모음",
       "bullets": [
-        "Bilibili·Reddit·HackerNews·X 등 170개 이상의 내장 사이트 어댑터 제공",
-        "opencli-browser skill로 Claude Code·Cursor 등 에이전트가 쿠키 내보내기 없이 페이지 탐색·클릭·입력·추출 가능"
+        "프로젝트에 DESIGN.md를 넣어 코딩 에이전트가 해당 스타일의 UI를 만들도록 하는 큐레이션 목록(134개)"
       ],
       "keywords": [
-        "Agent Tools",
-        "Browser Agents"
+        "AI Coding",
+        "Design"
+      ]
+    },
+    {
+      "id": "gh-purpledoubled-locally-uncensored",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 8153,
+      "periods": {
+        "weekly": {
+          "rank": 12,
+          "gained": 3083
+        }
+      },
+      "created": "2026-03-25T06:52:47+09:00",
+      "oneLine": "채팅, 이미지·동영상 생성, 코딩 에이전트를 한 앱에 담은 데스크톱용 로컬 AI 스튜디오",
+      "bullets": [
+        "로컬 모드에서는 모든 처리가 사용자 기기에서 실행되며 Docker나 터미널, 설정 파일이 필요 없음",
+        "채팅은 8GB RAM PC에서, 이미지는 6~8GB VRAM, 큰 동영상 모델은 12GB 이상 VRAM이 필요하며 Windows·macOS·Linux·Android 지원"
+      ],
+      "keywords": [
+        "Local LLM",
+        "Image Generation"
       ]
     },
     {
@@ -483,11 +446,11 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83349,
+      "stars": 83612,
       "periods": {
         "weekly": {
-          "rank": 12,
-          "gained": 2496
+          "rank": 13,
+          "gained": 2539
         }
       },
       "created": "2023-11-30T01:50:09+09:00",
@@ -502,86 +465,16 @@
       ]
     },
     {
-      "id": "gh-ethanplusai-sellbird",
-      "repo": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "stars": 10540,
-      "periods": {
-        "weekly": {
-          "rank": 13,
-          "gained": 2255
-        }
-      },
-      "created": "2026-03-12T10:24:50+09:00",
-      "oneLine": "Claude나 ChatGPT 구독 위에서 돌아가는 오픈소스 영업 아웃리치 에이전트",
-      "bullets": [
-        "대상 회사와 의사결정자를 찾고 이메일 주소를 검증한 뒤 개인화된 콜드메일을 작성·발송하고 답장까지 처리",
-        "로컬에서 실행되며 기본 설정에서는 사용자가 승인하기 전에는 아무것도 발송하지 않음"
-      ],
-      "keywords": [
-        "LLM Agents"
-      ]
-    },
-    {
-      "id": "gh-figma-mcp-server-guide",
-      "repo": "figma/mcp-server-guide",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
-      "language": "Python",
-      "stars": 2597,
-      "periods": {
-        "weekly": {
-          "rank": 14,
-          "gained": 304
-        }
-      },
-      "created": "2025-08-05T18:28:24+09:00",
-      "oneLine": "Figma 디자인 정보를 코드 생성 AI 에이전트에 제공하는 Figma MCP 서버 사용 가이드",
-      "bullets": [
-        "Figma 파일의 디자인 정보와 컨텍스트를 에이전트에 전달해 디자인 기반 코드 생성을 도움",
-        "플랜과 좌석 유형에 따라 읽기 도구 호출에 rate limit이 적용됨"
-      ],
-      "keywords": [
-        "MCP"
-      ]
-    },
-    {
-      "id": "gh-baarai-artex",
-      "repo": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 37842,
-      "periods": {
-        "monthly": {
-          "rank": 1,
-          "gained": 34521
-        }
-      },
-      "created": "2026-10-09T06:14:39+09:00",
-      "oneLine": "자체 호스팅형 멀티 에이전트 자율 침투 테스트 시스템",
-      "bullets": [
-        "플래너가 탐색하고 워커가 실제 도구를 실행하며, 모든 발견 사항을 이를 증명하는 자산·HTTP 트래픽과 묶어 기록",
-        "Go 단일 바이너리와 Next.js UI, PostgreSQL로 동작하고 Anthropic/OpenAI 호환 엔드포인트나 로컬 Ollama를 사용하며, 승인 루프·범위 제한·토큰 예산 등 안전장치를 둠"
-      ],
-      "keywords": [
-        "AI Security",
-        "LLM Agents"
-      ]
-    },
-    {
       "id": "gh-elementalsouls-claude-bughunter",
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37561,
+      "stars": 37796,
       "periods": {
         "monthly": {
           "rank": 2,
-          "gained": 32111
+          "gained": 32361
         }
       },
       "created": "2026-05-05T20:22:32+09:00",
@@ -601,11 +494,11 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17824,
+      "stars": 17896,
       "periods": {
         "monthly": {
           "rank": 3,
-          "gained": 9074
+          "gained": 9195
         }
       },
       "created": "2026-01-17T02:17:17+09:00",
@@ -620,40 +513,16 @@
       ]
     },
     {
-      "id": "gh-backnotprop-plannotator",
-      "repo": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 17200,
-      "periods": {
-        "monthly": {
-          "rank": 4,
-          "gained": 7241
-        }
-      },
-      "created": "2025-12-28T11:09:40+09:00",
-      "oneLine": "코딩 에이전트의 계획·산출물을 주석 달고 피드백하는 워크스페이스",
-      "bullets": [
-        "plan, spec, markdown, HTML 등 산출물에 주석을 달고 diff·PR을 리뷰해 에이전트에 피드백 전달",
-        "Claude Code, Codex, Amp, Copilot 등 여러 에이전트와 연동"
-      ],
-      "keywords": [
-        "Coding Agents",
-        "Agent Tools"
-      ]
-    },
-    {
       "id": "gh-mvanhorn-last30days-skill",
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83497,
+      "stars": 83771,
       "periods": {
         "monthly": {
-          "rank": 5,
-          "gained": 16266
+          "rank": 4,
+          "gained": 16529
         }
       },
       "created": "2026-01-24T05:37:37+09:00",
@@ -668,16 +537,40 @@
       ]
     },
     {
+      "id": "gh-backnotprop-plannotator",
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 17254,
+      "periods": {
+        "monthly": {
+          "rank": 5,
+          "gained": 7258
+        }
+      },
+      "created": "2025-12-28T11:09:40+09:00",
+      "oneLine": "코딩 에이전트의 계획·산출물을 주석 달고 피드백하는 워크스페이스",
+      "bullets": [
+        "plan, spec, markdown, HTML 등 산출물에 주석을 달고 diff·PR을 리뷰해 에이전트에 피드백 전달",
+        "Claude Code, Codex, Amp, Copilot 등 여러 에이전트와 연동"
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Agent Tools"
+      ]
+    },
+    {
       "id": "gh-p-e-w-heretic",
       "repo": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46770,
+      "stars": 46889,
       "periods": {
         "monthly": {
           "rank": 6,
-          "gained": 6655
+          "gained": 6681
         }
       },
       "created": "2025-09-21T14:46:16+09:00",
@@ -696,11 +589,11 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72713,
+      "stars": 72916,
       "periods": {
         "monthly": {
           "rank": 7,
-          "gained": 14158
+          "gained": 14377
         }
       },
       "created": "2026-03-08T22:52:57+09:00",
@@ -720,11 +613,11 @@
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
-      "stars": 28369,
+      "stars": 28858,
       "periods": {
         "monthly": {
           "rank": 8,
-          "gained": 13554
+          "gained": 13685
         }
       },
       "created": "2026-09-26T19:10:41+09:00",
@@ -744,11 +637,11 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15950,
+      "stars": 16181,
       "periods": {
         "monthly": {
           "rank": 9,
-          "gained": 10809
+          "gained": 10912
         }
       },
       "created": "2026-09-03T23:33:38+09:00",
@@ -763,16 +656,40 @@
       ]
     },
     {
+      "id": "gh-anthropics-skills",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 207360,
+      "periods": {
+        "monthly": {
+          "rank": 10,
+          "gained": 14784
+        }
+      },
+      "created": "2025-09-23T00:53:31+09:00",
+      "oneLine": "Anthropic이 공개한 Claude용 Agent Skills 구현 저장소",
+      "bullets": [
+        "스킬은 Claude가 특정 작업을 반복 가능하게 수행하도록 동적으로 불러오는 지침·스크립트·리소스 폴더",
+        "창작부터 업무 자동화까지 Claude 스킬 시스템으로 가능한 예시 스킬을 담음"
+      ],
+      "keywords": [
+        "Agent Skills",
+        "Anthropic"
+      ]
+    },
+    {
       "id": "gh-pingdotgg-t3code",
       "repo": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 96823,
+      "stars": 97928,
       "periods": {
         "monthly": {
-          "rank": 10,
-          "gained": 41066
+          "rank": 11,
+          "gained": 40904
         }
       },
       "created": "2026-02-09T08:46:22+09:00",
@@ -792,11 +709,11 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10623,
+      "stars": 10726,
       "periods": {
         "monthly": {
-          "rank": 11,
-          "gained": 6808
+          "rank": 12,
+          "gained": 6873
         }
       },
       "created": "2025-10-20T01:37:29+09:00",
@@ -811,27 +728,27 @@
       ]
     },
     {
-      "id": "gh-anthropics-skills",
-      "repo": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
+      "id": "gh-jingyaogong-minimind",
+      "repo": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars": 207050,
+      "stars": 76700,
       "periods": {
         "monthly": {
-          "rank": 12,
-          "gained": 15417
+          "rank": 13,
+          "gained": 11710
         }
       },
-      "created": "2025-09-23T00:53:31+09:00",
-      "oneLine": "Anthropic이 공개한 Claude용 Agent Skills 구현 저장소",
+      "created": "2024-07-27T13:34:12+09:00",
+      "oneLine": "작은 언어모델을 처음부터 직접 학습해 보는 LLM 학습용 오픈소스 프로젝트",
       "bullets": [
-        "스킬은 Claude가 특정 작업을 반복 가능하게 수행하도록 동적으로 불러오는 지침·스크립트·리소스 폴더",
-        "창작부터 업무 자동화까지 Claude 스킬 시스템으로 가능한 예시 스킬을 담음"
+        "Qwen3 / Qwen3-MoE 생태계에 맞춘 Dense + MoE 구조의 MiniMind-LLM 전체 코드 제공",
+        "고수준 라이브러리 대신 각 코드 줄을 이해하며 0부터 학습하는 것을 목표로 하는 Apache 2.0 프로젝트"
       ],
       "keywords": [
-        "Agent Skills",
-        "Anthropic"
+        "LLM",
+        "AI Learning"
       ]
     },
     {
@@ -840,11 +757,11 @@
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars": 6838,
+      "stars": 7090,
       "periods": {
         "monthly": {
-          "rank": 13,
-          "gained": 4221
+          "rank": 14,
+          "gained": 4330
         }
       },
       "created": "2026-07-05T17:36:06+09:00",
@@ -864,11 +781,11 @@
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 58121,
+      "stars": 58321,
       "periods": {
         "monthly": {
-          "rank": 14,
-          "gained": 6508
+          "rank": 15,
+          "gained": 6611
         }
       },
       "created": "2026-01-03T06:45:11+09:00",
@@ -879,30 +796,6 @@
       ],
       "keywords": [
         "Agent Skills"
-      ]
-    },
-    {
-      "id": "gh-jingyaogong-minimind",
-      "repo": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars": 76582,
-      "periods": {
-        "monthly": {
-          "rank": 15,
-          "gained": 11593
-        }
-      },
-      "created": "2024-07-27T13:34:12+09:00",
-      "oneLine": "작은 언어모델을 처음부터 직접 학습해 보는 LLM 학습용 오픈소스 프로젝트",
-      "bullets": [
-        "Qwen3 / Qwen3-MoE 생태계에 맞춘 Dense + MoE 구조의 MiniMind-LLM 전체 코드 제공",
-        "고수준 라이브러리 대신 각 코드 줄을 이해하며 0부터 학습하는 것을 목표로 하는 Apache 2.0 프로젝트"
-      ],
-      "keywords": [
-        "LLM",
-        "AI Learning"
       ]
     }
   ]

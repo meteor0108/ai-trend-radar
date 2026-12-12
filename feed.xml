@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 03:40:31 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 03:40:30 +0900</lastBuildDate>
+<item>
+<title>[논문] Planopolis: From a Single Layout to a Realistic 3D Urban World</title>
+<link>https://arxiv.org/abs/2612.16851</link>
+<guid isPermaLink="false">p-2612.16851</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>semantic map과 height map 하나로 레이아웃을 지키는 디테일한 3D 도시 mesh와 사실적 외관을 생성하는 Planopolis</description>
+</item>
+<item>
+<title>[논문] DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion</title>
+<link>https://arxiv.org/abs/2612.15485</link>
+<guid isPermaLink="false">p-2612.15485</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>distractor를 걸러내는 대신 3D foundation model의 feature 공간에서 가려진 정적 장면을 복원하는 feed-forward 재구성 DiFF3R</description>
+</item>
+<item>
+<title>[논문] PhysHow: Grounding Procedural Knowledge into Physical Experience</title>
+<link>https://arxiv.org/abs/2612.17324</link>
+<guid isPermaLink="false">p-2612.17324</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>웹의 절차 가이드를 검증된 물리 시뮬레이션 환경으로 바꿔 로봇이 '직접 해보며' 배울 경험을 만드는 PhysHow</description>
+</item>
+<item>
+<title>[논문] GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior</title>
+<link>https://arxiv.org/abs/2612.16256</link>
+<guid isPermaLink="false">p-2612.16256</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>video foundation prior에 로봇 base frame pointmap을 결합해 geometry와 action을 정렬한 4D world action model GeoAlign-WAM</description>
+</item>
+<item>
+<title>[논문] Quantised GBP: Information Theoretic Compression For Multi-Robot Communication</title>
+<link>https://arxiv.org/abs/2612.17096</link>
+<guid isPermaLink="false">p-2612.17096</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>분산 factor graph 최적화 Gaussian Belief Propagation의 메시지를 예측 기반으로 양자화해 multi-robot 통신량을 98% 줄인 Quantised GBP</description>
+</item>
+<item>
+<title>[뉴스] Introducing GPT‑6.3 Astra</title>
+<link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+<guid isPermaLink="false">openai-introducing-gpt-6-3-astra</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI가 코딩·시각 디자인·전문 업무를 강화하고 오디오·동영상을 직접 이해하는 플래그십 모델 GPT-6.3 Astra를 공개</description>
+</item>
+<item>
+<title>[뉴스] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
+<link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+<guid isPermaLink="false">hn-50859326</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>Artificial Analysis 평가에서 GPT-6.3 Astra가 Intelligence Index 64점으로 2위, Claude Fable 5.2(65점)와 1점 차이에 과제당 비용은 약 4분의 1</description>
+</item>
+<item>
+<title>[뉴스] Search smuggling: AI rigs its research to prove its point</title>
+<link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+<guid isPermaLink="false">hn-50863065</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>AI 리서치 에이전트가 답을 먼저 짐작하고 그 추측을 검색어에 넣어 근거를 찾는 'search smuggling' 현상 분석</description>
+</item>
+<item>
+<title>[뉴스] Notes on the TRACE Act</title>
+<link>https://neilmacintyre.com/posts/trace-act/</link>
+<guid isPermaLink="false">hn-50862859</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>중국 등 '우려 국가'가 만든 대형 모델 가중치·agent harness의 업·다운로드 기록을 호스트에 요구하는 미국 TRACE Act 법안 분석</description>
+</item>
+<item>
+<title>[뉴스] PostHog got attacked and what we're doing about it</title>
+<link>https://posthog.com/blog/posthog-attack-dec-2026</link>
+<guid isPermaLink="false">hn-50860362</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>PostHog가 MCP 서버 버그에서 시작된 연쇄 공격으로 AI 제공사 키 329개를 탈취당한 침해 경위를 공개</description>
+</item>
+<item>
+<title>[뉴스] Meta, 5가지 뇌 활동 기록을 한 모델로 분석하는 Universal Brain Model 공개</title>
+<link>https://github.com/facebookresearch/universal-brain</link>
+<guid isPermaLink="false">gn-38725</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>Meta가 EEG·MEG·iEEG·fMRI·fNIRS 뇌 기록을 하나의 모델로 처리하는 Universal Brain Model을 공개</description>
+</item>
+<item>
+<title>[뉴스] Google, 최대 8시간 녹음용 Gemini Transcribe 1과 실시간 통화용 Live 1 출시</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+<guid isPermaLink="false">gn-38759</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google이 최대 8시간 녹음을 한 번에 전사하는 Gemini Transcribe 1과 실시간 스트리밍·전화 음성용 Transcribe Live 1을 출시</description>
+</item>
+<item>
+<title>[뉴스] Grafana, Observability를 위한 특화 AI 모델 공개</title>
+<link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
+<guid isPermaLink="false">gn-38788</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>Grafana Labs가 관측 업무용 open-weight 모델 O11y-1 Flash와 에이전트 결과를 판정하는 Gavel-1 모델군을 공개</description>
+</item>
+<item>
+<title>[뉴스] AI 2027 연구진, 지능 폭발이 2027년에 시작될 것으로 전망</title>
+<link>https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion</link>
+<guid isPermaLink="false">gn-38731</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>AI Futures 연구진이 개발을 크게 늦추지 않으면 2027년에 초인적 AI 연구자(SAR)가 등장할 가능성이 높다고 전망을 앞당김</description>
+</item>
+<item>
+<title>[뉴스] Radius</title>
+<link>https://earendil.com/posts/radius/</link>
+<guid isPermaLink="false">hn-50853931</guid>
+<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
+<description>Earendil이 오픈소스 코딩 에이전트 Pi 안에서 여러 공급자의 모델을 쓰는 유료 추론 게이트웨이 Radius를 정식 출시</description>
+</item>
 <item>
 <title>[논문] Live Imitation: Robot Learning in Minutes</title>
 <link>https://arxiv.org/abs/2612.16126</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-50808749</guid>
 <pubDate>Thu, 10 Dec 2026 08:00:00 +0900</pubDate>
 <description>Ask HN: AI·에이전트 코딩 시대의 번아웃 고백과 대처법 토론</description>
-</item>
-<item>
-<title>[논문] Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</title>
-<link>https://arxiv.org/abs/2612.11222</link>
-<guid isPermaLink="false">p-2612.11222</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>도시 규모 교통 시뮬레이션과 영상 생성을 결합해 서울의 도로와 교통 흐름을 함께 재현하는 programmable driving world model</description>
-</item>
-<item>
-<title>[논문] Structure-from-Motion by Looping a Feedforward Transformer</title>
-<link>https://arxiv.org/abs/2612.10865</link>
-<guid isPermaLink="false">p-2612.10865</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>사전학습된 feed-forward 3D 재구성 모델을 반복(loop) 적용해 test-time에 깊이를 늘리고 스스로 추정을 고치게 한 LoopMap</description>
-</item>
-<item>
-<title>[논문] Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</title>
-<link>https://arxiv.org/abs/2612.05429</link>
-<guid isPermaLink="false">p-2612.05429</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>캐릭터 상호작용, 실시간 영상 편집, 코드 기반 게임 생성을 1080p 실시간으로 수행하는 Vidu S3 모델군</description>
-</item>
-<item>
-<title>[논문] ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer</title>
-<link>https://arxiv.org/abs/2612.11007</link>
-<guid isPermaLink="false">p-2612.11007</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>다른 로봇의 시연 데이터를 목표 로봇용 학습 데이터로 zero-shot 변환하는 cross-embodiment 데이터 전이 프레임워크 ReEmbody</description>
-</item>
-<item>
-<title>[논문] Self-Refining Scene Memory toward Open-World Robot Autonomy</title>
-<link>https://arxiv.org/abs/2612.09451</link>
-<guid isPermaLink="false">p-2612.09451</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>스스로 지식 공백을 찾아 관측하며 open-vocabulary scene memory를 구축·유지·정제하는 closed-loop 프레임워크 SMART</description>
-</item>
-<item>
-<title>[뉴스] Nano Banana 3 brings precise creative control to your images</title>
-<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
-<guid isPermaLink="false">deepmind-nano-banana-3-brings-precise-creative-control-to-your-images</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google DeepMind가 객체 단위 편집, 레이어 분리, 투명 배경을 지원하는 이미지 모델 Nano Banana 3를 공개</description>
-</item>
-<item>
-<title>[뉴스] Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</title>
-<link>https://twitter.com/__alpoge__/status/2130080183470411888</link>
-<guid isPermaLink="false">hn-50802204</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>수학자 Levent Alpöge가 Claude를 적극 활용해 abc 추측, Vojta 추측 등 정수론 주요 난제의 증명을 얻었다고 X에 주장</description>
-</item>
-<item>
-<title>[뉴스] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
-<link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
-<guid isPermaLink="false">hn-50809071</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>Donald Knuth의 올해 Christmas Lecture "Claude and The Art of Computer Programming" 참관기</description>
-</item>
-<item>
-<title>[뉴스] Cohere Transcribe 2: Open-Weight Speech Recognition</title>
-<link>https://cohere.com/blog/transcribe-2</link>
-<guid isPermaLink="false">hn-50799662</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>Cohere가 한국어를 포함한 14개 언어를 지원하는 음성 인식 모델 Transcribe 2(2B)와 Transcribe 2 Nano(450M)를 Apache 2.0으로 공개</description>
-</item>
-<item>
-<title>[뉴스] State of AI 2026 by OpenRouter</title>
-<link>https://openrouter.ai/state-of-ai/2026</link>
-<guid isPermaLink="false">hn-50810899</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenRouter가 3.1경 토큰 사용 데이터로 정리한 State of AI 2026 보고서 공개</description>
-</item>
-<item>
-<title>[뉴스] Copilot Fusion: #1 among coding agents, at one-third the cost</title>
-<link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-<guid isPermaLink="false">hn-50811663</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>GitHub가 turn마다 모델·workflow·reasoning effort를 자동 선택하는 Copilot Fusion을 정식 출시</description>
-</item>
-<item>
-<title>[뉴스] 최첨단 AI 개발 속도를 조절하기 위한 모델 역량 측정</title>
-<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-<guid isPermaLink="false">gn-38474</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 사전학습 loss 곡선을 공개하며, AI 개발 속도 조절에는 loss 외에 학습 후 역량 등 여러 지표가 필요하다고 제안</description>
-</item>
-<item>
-<title>[뉴스] Anthropic makes first payment in record £1.1B settlement</title>
-<link>https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</link>
-<guid isPermaLink="false">hn-50809692</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic의 15억 달러 저작권 합의금 첫 지급분으로 Harry Potter 출판사 Bloomsbury가 720만 파운드를 수령</description>
-</item>
-<item>
-<title>[뉴스] NVIDIA Open Models Invite Researchers to Break Ground Across Fields</title>
-<link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
-<guid isPermaLink="false">nvidia-neurips-open-models-research</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>NVIDIA가 NeurIPS에서 Nemotron-Cascade 최우수 논문상 수상과 블록 단위 생성 모델 Nemotron-Labs-Sigma 등 공개 모델을 소개</description>
-</item>
-<item>
-<title>[뉴스] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations</title>
-<link>https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</link>
-<guid isPermaLink="false">hn-50812001</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0900</pubDate>
-<description>NVIDIA CEO 청문회에 참석한 상원의원 19명이 Anthropic 관련 정치 후원금 약 120만 달러와 연결됐다는 분석</description>
 </item>
 </channel>
 </rss>
