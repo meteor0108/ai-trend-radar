@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 03:39:55 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 03:46:26 +0900</lastBuildDate>
+<item>
+<title>[논문] AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</title>
+<link>https://arxiv.org/abs/2612.21728</link>
+<guid isPermaLink="false">p-2612.21728</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>World action model에 학습 때만 쓰는 보조 geometry diffusion branch를 붙여 3D 위치 관계를 감독하고, 추론 구조는 그대로 두는 AuxGeoWAM</description>
+</item>
+<item>
+<title>[논문] ArcheOne-3D: Grounding Any 3D Object in the Wild</title>
+<link>https://arxiv.org/abs/2612.19038</link>
+<guid isPermaLink="false">p-2612.19038</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>이미지와 자연어 지시를 받아 지시된 물체의 3D bounding box를 직접 출력하는 3D-native MLLM ArcheOne-3D</description>
+</item>
+<item>
+<title>[논문] VGGM-Nexus: Unified Visual Geometry-Grounded Model</title>
+<link>https://arxiv.org/abs/2612.22103</link>
+<guid isPermaLink="false">p-2612.22103</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>정적 장면에 묶여 있던 visual geometry transformer를 query 기반으로 바꿔 동적 장면의 3D point tracking·포즈·재구성을 한 모델에서 효율적으로 처리하는 VGGM-Nexus</description>
+</item>
+<item>
+<title>[논문] InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation</title>
+<link>https://arxiv.org/abs/2612.21930</link>
+<guid isPermaLink="false">p-2612.21930</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>보정된 workcell 디지털 트윈과 사진 기반 시뮬레이션 자산으로 시뮬레이션에서 학습한 정책을 실제 듀얼암 로봇에 zero-shot 배치하는 오픈소스 real-to-sim-to-real 시스템 InSpatio-R2S2R</description>
+</item>
+<item>
+<title>[논문] LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence</title>
+<link>https://arxiv.org/abs/2612.18693</link>
+<guid isPermaLink="false">p-2612.18693</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>스트리밍 영상에서 3D 객체 인스턴스·카메라 궤적을 담은 온라인 spatial memory를 쌓고 질의 시 필요한 근거만 꺼내 frozen MLLM에 주는 training-free 프레임워크 LiveSpace</description>
+</item>
+<item>
+<title>[뉴스] Meet Skydive</title>
+<link>https://openai.com/index/meet-skydive</link>
+<guid isPermaLink="false">openai-meet-skydive</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI, ChatGPT macOS 앱에서 음성·텍스트 지시로 화면을 보며 Mac을 실시간 조작하는 Skydive 공개</description>
+</item>
+<item>
+<title>[뉴스] GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+<link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+<guid isPermaLink="false">hn-50899404</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>Simon Willison: GPT-6.3 Astra가 코드와 이미지 생성 도구를 조합해 2D 애니메이션·3D 모델링에서 인상적인 결과를 낸다는 체험기</description>
+</item>
+<item>
+<title>[뉴스] Principles of Loop Engineering</title>
+<link>https://jonathannen.com/principles-of-loop-engineering/</link>
+<guid isPermaLink="false">hn-50903585</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>AI가 자율적으로 작업·평가·수정을 반복하게 하는 'Loop Engineering'의 설계 원칙 정리</description>
+</item>
+<item>
+<title>[뉴스] MacBooks can feel what you type: read keystrokes from the built-in motion sensor</title>
+<link>https://github.com/ds-kimi/keytremor</link>
+<guid isPermaLink="false">hn-50896804</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>Apple Silicon MacBook 내장 모션 센서 진동만으로 작은 신경망이 타이핑한 글자를 복원하는 공격 재현 keytremor</description>
+</item>
+<item>
+<title>[뉴스] Lyria 4: Evolving music generation into co-production</title>
+<link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+<guid isPermaLink="false">deepmind-lyria-4-evolving-music-generation-into-co-production</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google DeepMind, 곡 구조를 먼저 계획하고 사용자의 녹음을 바탕으로 구간·악기 단위 편집이 가능한 음악 모델 Lyria 4 공개</description>
+</item>
+<item>
+<title>[뉴스] Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="false">anthropic-disrupting-deceptive-recruitment-russia</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic, 러시아군에 외국인을 기만적으로 모집하는 작전에 Claude가 쓰인 사례를 탐지·차단하고 OpenAI·Meta와 공동으로 보고</description>
+</item>
+<item>
+<title>[뉴스] I got hacked and now treat local security with more care</title>
+<link>https://mrlokans.work/posts/towards-a-more-secure-local-environment/</link>
+<guid isPermaLink="false">hn-50895210</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>로컬에 둔 OpenAI API 키가 유출된 뒤, 코딩 에이전트 시대의 로컬 보안 수칙을 다시 세운 경험담</description>
+</item>
+<item>
+<title>[뉴스] Go Contributions in the LLM Era</title>
+<link>https://go.dev/blog/llm-era</link>
+<guid isPermaLink="false">hn-50905666</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>Go 팀, LLM 생성 기여 급증에 따른 메인테이너 부담과 기여 정책 방향을 설명</description>
+</item>
+<item>
+<title>[뉴스] How Gemini 4 is helping scientists accelerate their research</title>
+<link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+<guid isPermaLink="false">deepmind-how-gemini-4-is-helping-scientists-accelerate-their-research</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google DeepMind, Gemini 4와 에이전트 플랫폼 Google Antigravity로 과학 연구를 가속한 사례 공유</description>
+</item>
+<item>
+<title>[뉴스] Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
+<link>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</link>
+<guid isPermaLink="false">hn-50899093</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
+<description>MIT Andrew Sutherland, Alpöge–Anonymous–Claude Lean 증명 15개 프로젝트를 독립 검증한 결과 공개</description>
+</item>
 <item>
 <title>[논문] Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
 <link>https://arxiv.org/abs/2612.18627</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-50853931</guid>
 <pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
 <description>Earendil이 오픈소스 코딩 에이전트 Pi 안에서 여러 공급자의 모델을 쓰는 유료 추론 게이트웨이 Radius를 정식 출시</description>
-</item>
-<item>
-<title>[논문] Live Imitation: Robot Learning in Minutes</title>
-<link>https://arxiv.org/abs/2612.16126</link>
-<guid isPermaLink="false">p-2612.16126</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>오프라인 데모나 사전학습 없이, 사람의 개입 수집과 동시에 정책을 즉시 갱신해 실제 bimanual 조작 과제를 수십 분 만에 학습하는 live imitation</description>
-</item>
-<item>
-<title>[논문] Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval</title>
-<link>https://arxiv.org/abs/2612.17335</link>
-<guid isPermaLink="false">p-2612.17335</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>이전 chunk의 Gaussian과 token을 memory에서 retrieval해 중복 없이 긴 영상 시퀀스를 streaming으로 재구성하는 feed-forward 3DGS(ReMemSplat)</description>
-</item>
-<item>
-<title>[논문] 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</title>
-<link>https://arxiv.org/abs/2612.17181</link>
-<guid isPermaLink="false">p-2612.17181</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>3D 콘텐츠를 실행 가능한 프로그램으로 표현하는 '3D coding' 분야를 통합 정식화와 taxonomy로 정리한 115쪽 서베이</description>
-</item>
-<item>
-<title>[논문] PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</title>
-<link>https://arxiv.org/abs/2612.17172</link>
-<guid isPermaLink="false">p-2612.17172</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>행동을 코드로 표현하고 줄 단위 의미 주석(Residual Contextual Reasoning)으로 긴 chain-of-thought를 대체한 27B 오픈 robot-use agent</description>
-</item>
-<item>
-<title>[논문] WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction after Loop Closure</title>
-<link>https://arxiv.org/abs/2612.16897</link>
-<guid isPermaLink="false">p-2612.16897</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>loop closure 후 전체 재적분 없이 관측 기반 변형 하나로 TSDF 지도를 보정하는 WarpVox (RA-L 2026)</description>
-</item>
-<item>
-<title>[뉴스] OpenFace – A permanent archive for open-source AI models</title>
-<link>https://openface.co/</link>
-<guid isPermaLink="false">hn-50850418</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>오픈소스 AI 모델과 데이터셋을 BitTorrent v2로 영구 보관하는 분산 아카이브 OpenFace</description>
-</item>
-<item>
-<title>[뉴스] GitLab pushes a prompt injection to every instance</title>
-<link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-<guid isPermaLink="false">hn-50843712</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>GitLab 19.2+가 모든 work item 페이지에 사용자에게 보이지 않는 AI 에이전트용 지시문을 삽입하고 있다는 폭로</description>
-</item>
-<item>
-<title>[뉴스] Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
-<link>https://www.anthropic.com/news/risk-report-updates</link>
-<guid isPermaLink="false">anthropic-risk-report-updates</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic, 최신 내부 모델 기준으로 misalignment 위험을 '낮음(상승)', AI R&amp;D 자동화 위험을 '불확실'로 상향</description>
-</item>
-<item>
-<title>[뉴스] Pretraining data can play a large role in misalignment</title>
-<link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
-<guid isPermaLink="false">hn-50847451</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic 정렬팀: 사전학습 데이터가 모델 misalignment의 상당한 원인이며 post-training으로 잘 지워지지 않음</description>
-</item>
-<item>
-<title>[뉴스] US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
-<link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
-<guid isPermaLink="false">hn-50847856</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>미 정부와 frontier 랩이 open-weight 모델을 규제하려 한다는 X 게시물의 소문이 HN에서 큰 논쟁</description>
-</item>
-<item>
-<title>[뉴스] DeepSeek weighs $250B IPO, filing by February</title>
-<link>https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</link>
-<guid isPermaLink="false">hn-50836838</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>DeepSeek, 기업가치 2,500억 달러 규모 IPO를 검토하며 2월 초까지 신청 고려</description>
-</item>
-<item>
-<title>[뉴스] A Statement from Cryptography Researchers</title>
-<link>https://cryptography-letter.ai</link>
-<guid isPermaLink="false">hn-50852427</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>암호학자들, Anthropic·OpenAI에 암호 취약점 연구를 위한 최신 모델 접근을 허용하라는 공개 성명</description>
-</item>
-<item>
-<title>[뉴스] How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
-<link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-<guid isPermaLink="false">openai-mozilla-firefox-security</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mozilla, GPT-6 Cyber로 약 3주간 테스트해 Firefox 버그 146개 발견</description>
-</item>
-<item>
-<title>[뉴스] ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</title>
-<link>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</link>
-<guid isPermaLink="false">hn-50843159</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>Zyphra, 한 가중치로 diffusion 초안과 autoregressive 검증을 같이 하는 8B 언어모델 ZAYA1.5-8B-Diffusion 공개</description>
-</item>
-<item>
-<title>[뉴스] Nvidia, 지연된 분기보고서 제출 - 사업 전반에 걸쳐 새 경고 쏟아내</title>
-<link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
-<guid isPermaLink="false">gn-38764</guid>
-<pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
-<description>Nvidia, 지연된 분기보고서 제출하며 내부통제 중대 취약점 등 위험 경고를 3개에서 11개로 늘림</description>
 </item>
 </channel>
 </rss>
