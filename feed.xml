@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 03:46:26 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:41:49 +0900</lastBuildDate>
+<item>
+<title>[논문] 360°-JEPA: Latent Prediction Is All You Need</title>
+<link>https://arxiv.org/abs/2612.22573</link>
+<guid isPermaLink="false">p-2612.22573</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>구면 위 ray 대응만 이용한 latent prediction으로 기존 visual encoder를 360° 파노라마에 적응시키는 360°-JEPA</description>
+</item>
+<item>
+<title>[논문] CROSS 2: Multi-Session Mapping with Change-Robust Relocalization</title>
+<link>https://arxiv.org/abs/2612.23926</link>
+<guid isPermaLink="false">p-2612.23926</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>VGGT-X를 cross-session 정합용으로 fine-tune하고 시간적 검증을 더해, 계절·조명·배치 변화 속에서도 relocalization하는 multi-session mapping 시스템 CROSS 2</description>
+</item>
+<item>
+<title>[논문] From States to Transitions: Revisiting Representation Alignment in World-Action Models</title>
+<link>https://arxiv.org/abs/2612.24271</link>
+<guid isPermaLink="false">p-2612.24271</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>World-Action Model을 pixel 미래 예측 대신 semantic·geometric 전이(latent action)에 정렬해 시각 분포 변화에 강하게 만든 DRAWAM</description>
+</item>
+<item>
+<title>[논문] FROG: A Field Report on Odometer &amp; Gyroscope Odometry for Automotive Applications</title>
+<link>https://arxiv.org/abs/2612.24759</link>
+<guid isPermaLink="false">p-2612.24759</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>바퀴 엔코더 1개와 자이로만 쓰는 Odometer-Gyroscope odometry가 1000 km 이상 자동차 데이터에서 LiDAR(-inertial) odometry를 능가함을 보인 field report FROG</description>
+</item>
+<item>
+<title>[논문] Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation</title>
+<link>https://arxiv.org/abs/2612.13532</link>
+<guid isPermaLink="false">p-2612.13532</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>32k 궤적의 visuo-tactile 데이터셋 TouchAtlas와, 촉각을 세 시간 스케일로 루프에 넣는 계층적 world action model TouchCompass</description>
+</item>
+<item>
+<title>[뉴스] Advancing frontier cyber defense with Gemini Titanium</title>
+<link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
+<guid isPermaLink="false">deepmind-advancing-frontier-cyber-defense-with-gemini-titanium</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google DeepMind, 사이버 방어 특화 frontier 모델 Gemini Titanium을 엄격히 심사한 파트너에게만 공개</description>
+</item>
+<item>
+<title>[뉴스] Gemini Decision 2: A frontier decision model</title>
+<link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
+<guid isPermaLink="false">deepmind-gemini-decision-2-a-frontier-decision-model</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google DeepMind, 입력과 고정 질문에 대해 선택지별 확률을 한 번에 돌려주는 결정 모델 Gemini Decision 2 출시</description>
+</item>
+<item>
+<title>[뉴스] AI attack tools are making margin calls on tech debt</title>
+<link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+<guid isPermaLink="false">hn-50914441</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>Krebs on Security: 쉬운 AI 공격 플랫폼 확산으로 미국 기업·정부의 침해와 장애가 급증</description>
+</item>
+<item>
+<title>[뉴스] Allstate has been attacked almost continuously by AI tools</title>
+<link>https://www.allstate.com/serviceupdate</link>
+<guid isPermaLink="false">hn-50921788</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>보험사 Allstate, 수주간 거의 계속된 AI 도구 기반 사이버 공격으로 일부 시스템을 순차 중단했다고 공지</description>
+</item>
+<item>
+<title>[뉴스] OpenPilot 1.0</title>
+<link>https://blog.comma.ai/openpilot1.0/</link>
+<guid isPermaLink="false">hn-50909348</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>comma.ai, 사람의 운전 영상 1,000만 분으로 학습한 end-to-end 주행 정책 openpilot 1.0 공개</description>
+</item>
+<item>
+<title>[뉴스] Advancing the Model Hardware Standard with Arm</title>
+<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+<guid isPermaLink="false">anthropic-model-hardware-standard-arm</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic, AI 에이전트가 물리 장비를 안전하게 조작하는 규격 Model Hardware Standard(MHS)를 Arm과 함께 센서·로봇·장비 fleet으로 확장</description>
+</item>
+<item>
+<title>[뉴스] New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index</title>
+<link>https://twitter.com/ArtificialAnlys/status/2133008110524805444</link>
+<guid isPermaLink="false">hn-50916885</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>Artificial Analysis: DeepSeek V4.1 Flash 1214가 Coding Agent Index 49점으로 12점 올라 Kimi K3.1 Pro와 함께 open weights 최고</description>
+</item>
+<item>
+<title>[뉴스] Opensky – Open-source alternative to OpenAI Skydive</title>
+<link>https://github.com/saadkamal/opensky</link>
+<guid isPermaLink="false">hn-50920909</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI Skydive의 오픈소스 대안을 표방한 데스크톱 AI 에이전트 Opensky</description>
+</item>
+<item>
+<title>[뉴스] LLM 시대, Go 프로젝트가 기여자에게 요구하는 것</title>
+<link>https://go.dev/blog/llm-era</link>
+<guid isPermaLink="false">gn-39065</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>Go 프로젝트, AI 사용 여부와 무관하게 기여자가 직접 이해하고 검토한 코드만 리뷰 요청하도록 정책 발표</description>
+</item>
+<item>
+<title>[뉴스] AI was cheap until we couldn't work without it</title>
+<link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link>
+<guid isPermaLink="false">hn-50911359</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate>
+<description>ThePricer: AI가 싸던 시대는 끝나고, 같은 구독료로 할 수 있는 일이 줄어드는 '보이지 않는 가격 인상'이 진행 중</description>
+</item>
 <item>
 <title>[논문] AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</title>
 <link>https://arxiv.org/abs/2612.21728</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-38859</guid>
 <pubDate>Mon, 14 Dec 2026 08:00:00 +0900</pubDate>
 <description>여러 AI 에이전트가 협력해 침투 테스트를 수행하는 오픈소스 ARTEX, 국내 금융권 해킹 악용 후 커뮤니티가 이어받아 개발 중</description>
-</item>
-<item>
-<title>[논문] Planopolis: From a Single Layout to a Realistic 3D Urban World</title>
-<link>https://arxiv.org/abs/2612.16851</link>
-<guid isPermaLink="false">p-2612.16851</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>semantic map과 height map 하나로 레이아웃을 지키는 디테일한 3D 도시 mesh와 사실적 외관을 생성하는 Planopolis</description>
-</item>
-<item>
-<title>[논문] DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion</title>
-<link>https://arxiv.org/abs/2612.15485</link>
-<guid isPermaLink="false">p-2612.15485</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>distractor를 걸러내는 대신 3D foundation model의 feature 공간에서 가려진 정적 장면을 복원하는 feed-forward 재구성 DiFF3R</description>
-</item>
-<item>
-<title>[논문] PhysHow: Grounding Procedural Knowledge into Physical Experience</title>
-<link>https://arxiv.org/abs/2612.17324</link>
-<guid isPermaLink="false">p-2612.17324</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>웹의 절차 가이드를 검증된 물리 시뮬레이션 환경으로 바꿔 로봇이 '직접 해보며' 배울 경험을 만드는 PhysHow</description>
-</item>
-<item>
-<title>[논문] GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior</title>
-<link>https://arxiv.org/abs/2612.16256</link>
-<guid isPermaLink="false">p-2612.16256</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>video foundation prior에 로봇 base frame pointmap을 결합해 geometry와 action을 정렬한 4D world action model GeoAlign-WAM</description>
-</item>
-<item>
-<title>[논문] Quantised GBP: Information Theoretic Compression For Multi-Robot Communication</title>
-<link>https://arxiv.org/abs/2612.17096</link>
-<guid isPermaLink="false">p-2612.17096</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>분산 factor graph 최적화 Gaussian Belief Propagation의 메시지를 예측 기반으로 양자화해 multi-robot 통신량을 98% 줄인 Quantised GBP</description>
-</item>
-<item>
-<title>[뉴스] Introducing GPT‑6.3 Astra</title>
-<link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
-<guid isPermaLink="false">openai-introducing-gpt-6-3-astra</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI가 코딩·시각 디자인·전문 업무를 강화하고 오디오·동영상을 직접 이해하는 플래그십 모델 GPT-6.3 Astra를 공개</description>
-</item>
-<item>
-<title>[뉴스] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
-<link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
-<guid isPermaLink="false">hn-50859326</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>Artificial Analysis 평가에서 GPT-6.3 Astra가 Intelligence Index 64점으로 2위, Claude Fable 5.2(65점)와 1점 차이에 과제당 비용은 약 4분의 1</description>
-</item>
-<item>
-<title>[뉴스] Search smuggling: AI rigs its research to prove its point</title>
-<link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
-<guid isPermaLink="false">hn-50863065</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>AI 리서치 에이전트가 답을 먼저 짐작하고 그 추측을 검색어에 넣어 근거를 찾는 'search smuggling' 현상 분석</description>
-</item>
-<item>
-<title>[뉴스] Notes on the TRACE Act</title>
-<link>https://neilmacintyre.com/posts/trace-act/</link>
-<guid isPermaLink="false">hn-50862859</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>중국 등 '우려 국가'가 만든 대형 모델 가중치·agent harness의 업·다운로드 기록을 호스트에 요구하는 미국 TRACE Act 법안 분석</description>
-</item>
-<item>
-<title>[뉴스] PostHog got attacked and what we're doing about it</title>
-<link>https://posthog.com/blog/posthog-attack-dec-2026</link>
-<guid isPermaLink="false">hn-50860362</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>PostHog가 MCP 서버 버그에서 시작된 연쇄 공격으로 AI 제공사 키 329개를 탈취당한 침해 경위를 공개</description>
-</item>
-<item>
-<title>[뉴스] Meta, 5가지 뇌 활동 기록을 한 모델로 분석하는 Universal Brain Model 공개</title>
-<link>https://github.com/facebookresearch/universal-brain</link>
-<guid isPermaLink="false">gn-38725</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>Meta가 EEG·MEG·iEEG·fMRI·fNIRS 뇌 기록을 하나의 모델로 처리하는 Universal Brain Model을 공개</description>
-</item>
-<item>
-<title>[뉴스] Google, 최대 8시간 녹음용 Gemini Transcribe 1과 실시간 통화용 Live 1 출시</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
-<guid isPermaLink="false">gn-38759</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google이 최대 8시간 녹음을 한 번에 전사하는 Gemini Transcribe 1과 실시간 스트리밍·전화 음성용 Transcribe Live 1을 출시</description>
-</item>
-<item>
-<title>[뉴스] Grafana, Observability를 위한 특화 AI 모델 공개</title>
-<link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
-<guid isPermaLink="false">gn-38788</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>Grafana Labs가 관측 업무용 open-weight 모델 O11y-1 Flash와 에이전트 결과를 판정하는 Gavel-1 모델군을 공개</description>
-</item>
-<item>
-<title>[뉴스] AI 2027 연구진, 지능 폭발이 2027년에 시작될 것으로 전망</title>
-<link>https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion</link>
-<guid isPermaLink="false">gn-38731</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>AI Futures 연구진이 개발을 크게 늦추지 않으면 2027년에 초인적 AI 연구자(SAR)가 등장할 가능성이 높다고 전망을 앞당김</description>
-</item>
-<item>
-<title>[뉴스] Radius</title>
-<link>https://earendil.com/posts/radius/</link>
-<guid isPermaLink="false">hn-50853931</guid>
-<pubDate>Sun, 13 Dec 2026 08:00:00 +0900</pubDate>
-<description>Earendil이 오픈소스 코딩 에이전트 Pi 안에서 여러 공급자의 모델을 쓰는 유료 추론 게이트웨이 Radius를 정식 출시</description>
 </item>
 </channel>
 </rss>
