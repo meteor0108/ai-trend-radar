@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 03:40:22 +0900</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:42:17 +0900</lastBuildDate>
+<item>
+<title>[논문] COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</title>
+<link>https://arxiv.org/abs/2612.27404</link>
+<guid isPermaLink="false">p-2612.27404</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>실제 사람과 로봇이 함께 요리하는 장기 과제로 embodied policy의 협업 능력을 평가하는 HRC 벤치마크 COOK-E</description>
+</item>
+<item>
+<title>[논문] MoM: Metric World Mapping on Maps</title>
+<link>https://arxiv.org/abs/2612.28885</link>
+<guid isPermaLink="false">p-2612.28885</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>표준 2D 도로 지도(SD map)를 metric prior로 삼아 loop closure 없이 단안 대규모 매핑의 수평 drift를 없애는 MoM</description>
+</item>
+<item>
+<title>[논문] The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity</title>
+<link>https://arxiv.org/abs/2612.28101</link>
+<guid isPermaLink="false">p-2612.28101</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>공개 LiDAR 데이터셋 6개에 숨은 beam elevation 보정 오차를 가속도계의 중력만으로 추정·보정한 연구</description>
+</item>
+<item>
+<title>[논문] PEAR-Go: Learning to Use Robots Efficiently</title>
+<link>https://arxiv.org/abs/2612.29072</link>
+<guid isPermaLink="false">p-2612.29072</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>범용 추론 모델로 로봇을 제어하는 robot-use agent의 RL 후학습 비용을 크게 줄인 PEAR-Go</description>
+</item>
+<item>
+<title>[논문] ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</title>
+<link>https://arxiv.org/abs/2612.28817</link>
+<guid isPermaLink="false">p-2612.28817</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>추상적 목표만 주고 물리 기반 3D 환경에서 로봇 과제 수행 능력을 재는 벤치마크 ARC-AGI-3D</description>
+</item>
+<item>
+<title>[뉴스] Mistral 5 Nano and Flash</title>
+<link>https://mistral.ai/news/mistral-5/</link>
+<guid isPermaLink="false">hn-50940325</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>Mistral이 NVIDIA와 공동 개발한 MoE 오픈 웨이트 모델 Mistral 5 Nano와 Flash를 프리뷰로 공식 발표</description>
+</item>
+<item>
+<title>[뉴스] Introducing GPT-Live-1.2 with full-duplex video</title>
+<link>https://openai.com/index/introducing-gpt-live-1-2</link>
+<guid isPermaLink="false">openai-introducing-gpt-live-1-2</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI가 듣고·말하고·보는 것을 동시에 하는 full-duplex video 음성 모델 GPT-Live-1.2를 ChatGPT와 API에 출시</description>
+</item>
+<item>
+<title>[뉴스] Gemini Helium</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+<guid isPermaLink="false">hn-50953587</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google이 대량 작업·병렬 subagent용으로 속도와 비용 효율을 높인 새 모델 Gemini Helium을 공개</description>
+</item>
+<item>
+<title>[뉴스] Anthropic's Rattle Language</title>
+<link>https://github.com/anthropics/rattle</link>
+<guid isPermaLink="false">hn-50953345</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic이 실행 바이트 수준까지 end-to-end 검증을 목표로 하는 Rust 유사 dependently-typed 언어 Rattle을 research preview로 공개</description>
+</item>
+<item>
+<title>[뉴스] Lies, Damned Lies, and AI Benchmarks</title>
+<link>https://hamel.dev/blog/posts/benchmarks/</link>
+<guid isPermaLink="false">hn-50948647</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>공개 AI 벤치마크의 grader 오류·불가능한 과제·채점 편향 등 구조적 문제를 사례로 정리한 글</description>
+</item>
+<item>
+<title>[뉴스] Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999</title>
+<link>https://www.gr.inc/releases/relic</link>
+<guid isPermaLink="false">hn-50946994</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>1999년 12월 31일 이전 텍스트로만 사전학습한 point-in-time 언어모델 Relic-Y2K-20B-Chat을 오픈 웨이트로 공개</description>
+</item>
+<item>
+<title>[뉴스] Open-source ~30 MB Go alternative to OpenAI Skydive</title>
+<link>https://github.com/web-casa/divemakeup</link>
+<guid isPermaLink="false">hn-50947359</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI Skydive를 대체하는 약 30MB 크기의 오픈소스 Go 기반 데스크톱 화면 튜터·computer use 동반자</description>
+</item>
+<item>
+<title>[뉴스] Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+<link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
+<guid isPermaLink="false">google-beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google Research가 도메인 전문가가 자기 데이터로 LLM을 맞춤화하도록 돕는 실험적 자율 에이전트 시스템 Model Specializer를 소개</description>
+</item>
+<item>
+<title>[뉴스] Pangram Bounty Claimed</title>
+<link>https://www.pangram.com/blog/false-positive-bounty-update-2026</link>
+<guid isPermaLink="false">hn-50944080</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>AI 텍스트 탐지기 Pangram의 false positive 현상금(2,500달러)이 2020년 업로드된 사람 작성 문서로 수령됨</description>
+</item>
+<item>
+<title>[뉴스] Run Gemma 4 faster on desktop with new LiteRT accelerators</title>
+<link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+<guid isPermaLink="false">hn-50952346</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google AI Edge의 LiteRT가 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 백엔드를 추가해 데스크톱에서 Gemma 4를 더 빠르게 실행</description>
+</item>
 <item>
 <title>[논문] Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution</title>
 <link>https://arxiv.org/abs/2612.26114</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-50899093</guid>
 <pubDate>Wed, 16 Dec 2026 08:00:00 +0900</pubDate>
 <description>MIT Andrew Sutherland, Alpöge–Anonymous–Claude Lean 증명 15개 프로젝트를 독립 검증한 결과 공개</description>
-</item>
-<item>
-<title>[논문] Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
-<link>https://arxiv.org/abs/2612.18627</link>
-<guid isPermaLink="false">p-2612.18627</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>VLM과 로봇 하드웨어 사이의 action·feedback 인터페이스를 최소·완전하게 설계해 실시간으로 도는 open-weight 로봇 사용 에이전트 Lento 1.0</description>
-</item>
-<item>
-<title>[논문] Action-Conditioned Video World Model as a Generalist Robotic Data Platform</title>
-<link>https://arxiv.org/abs/2612.18985</link>
-<guid isPermaLink="false">p-2612.18985</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>action-conditioned video world model을 로봇 학습용 데이터 플랫폼으로 쓰는 Echo-RoboWorld</description>
-</item>
-<item>
-<title>[논문] Edge-based Pose Optimization for 3D Foundation Models Revisited</title>
-<link>https://arxiv.org/abs/2612.18375</link>
-<guid isPermaLink="false">p-2612.18375</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>keypoint 매칭 없이 edge alignment만으로 3D foundation model의 카메라 포즈를 SfM 수준까지 끌어올리는 EPO</description>
-</item>
-<item>
-<title>[논문] Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model</title>
-<link>https://arxiv.org/abs/2612.18943</link>
-<guid isPermaLink="false">p-2612.18943</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>text-to-image, 단일·다중 이미지 편집, 투명(RGBA) 이미지 생성을 하나로 묶은 open 이미지 생성 foundation model Qwen-Image-2.1</description>
-</item>
-<item>
-<title>[논문] Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification</title>
-<link>https://arxiv.org/abs/2612.17922</link>
-<guid isPermaLink="false">p-2612.17922</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>SLAM 포즈·multi-view depth·VLM 특징을 분리한 채 proposal-verification으로 정보를 교환하는 training-free open-vocabulary dense 3D semantic mapping SAGE-Map</description>
-</item>
-<item>
-<title>[뉴스] DeepSeek-v4.1-Flash-1214</title>
-<link>https://api-docs.deepseek.com/zh-cn/updates/</link>
-<guid isPermaLink="false">hn-50889013</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>DeepSeek이 V4.1 Flash를 1214 버전으로 갱신해 웹·앱·API 모델을 교체, 가격과 호출 방식은 그대로</description>
-</item>
-<item>
-<title>[뉴스] OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소</title>
-<link>https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98</link>
-<guid isPermaLink="false">gn-38902</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>WSJ 입수 자료: OpenAI 11월 매출이 전월 대비 3% 증가에 그치고 주요 고객 3사의 GPT-6.2 Astra 지출은 전작 대비 95% 감소</description>
-</item>
-<item>
-<title>[뉴스] Gemini Agent</title>
-<link>https://gemini.google/overview/agent/</link>
-<guid isPermaLink="false">hn-50893169</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google이 하나의 연속 대화에서 질문·계획·백그라운드 작업을 처리하는 새 Gemini agent를 예고(Coming soon)</description>
-</item>
-<item>
-<title>[뉴스] Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</title>
-<link>https://github.com/google-antigravity/antigravity-cli/issues/1641</link>
-<guid isPermaLink="false">hn-50888073</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google Antigravity CLI가 끝나지 않은 백그라운드 작업 로그(25 MB)를 매초 통째로 다시 써 약 3.5시간에 287 GB를 기록한 버그 리포트</description>
-</item>
-<item>
-<title>[뉴스] Tell Congress: No ID Checks for Open Models – OSAI Defense</title>
-<link>https://osaidefense.org/campaigns/stop-the-trace-act/</link>
-<guid isPermaLink="false">hn-50892409</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>미 하원에 발의된 TRACE Act가 특정 open AI 모델 다운로드 시 신원 정보 수집을 요구한다며 OSAI Defense가 반대 캠페인</description>
-</item>
-<item>
-<title>[뉴스] RSCode - AI 에이전트가 Rust로 재구현한 VS Code</title>
-<link>https://github.com/rokartur/rscode</link>
-<guid isPermaLink="false">gn-38917</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>AI 에이전트가 19일간 187억 토큰을 써서 VS Code를 Rust·GPUI 네이티브 앱으로 재구현한 RSCode</description>
-</item>
-<item>
-<title>[뉴스] Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI</title>
-<link>https://huggingface.co/google/magenta-realtime-3</link>
-<guid isPermaLink="false">gn-38946</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google DeepMind가 사람의 연주를 들으며 실시간으로 반주를 생성하는 2.3B 음악 모델 Magenta RealTime 3 공개</description>
-</item>
-<item>
-<title>[뉴스] Show HN: Grad – open-source post-training stack for developers</title>
-<link>https://github.com/gradiated/grad</link>
-<guid isPermaLink="false">hn-50893397</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>Show HN: 프로덕션 LLM trace로 작은 open-weight 모델을 학습하는 오픈소스 post-training 스택 Grad</description>
-</item>
-<item>
-<title>[뉴스] 데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법</title>
-<link>https://martinfowler.com/articles/tests-as-data.html</link>
-<guid isPermaLink="false">gn-38955</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>Martin Fowler 사이트 글: AI가 작성한 코드를 검증하려면 인수 테스트를 표·DSL 같은 데이터로 분리해 사람과 AI 사이의 계약으로 삼자는 제안</description>
-</item>
-<item>
-<title>[뉴스] Ask HN: How do you deal with AI anxiety?</title>
-<link>https://news.ycombinator.com/item?id=50890747</link>
-<guid isPermaLink="false">hn-50890747</guid>
-<pubDate>Tue, 15 Dec 2026 08:00:00 +0900</pubDate>
-<description>Ask HN: AI 불안(AI anxiety)을 어떻게 다루는가 — 일자리 붕괴 우려로 무기력해졌다는 글에 349점</description>
 </item>
 </channel>
 </rss>
