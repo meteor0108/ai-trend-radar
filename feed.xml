@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 03:40:49 +0900</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:39:59 +0900</lastBuildDate>
+<item>
+<title>[논문] Delta3R: Delta Memory for Streaming 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2612.31363</link>
+<guid isPermaLink="false">p-2612.31363</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>고정 크기 recurrent state를 프레임 단위 delta rule로 갱신해 긴 영상에서도 메모리를 묶어 두는 streaming 3D reconstruction 모델</description>
+</item>
+<item>
+<title>[논문] Demystifying Thinking With Images</title>
+<link>https://arxiv.org/abs/2612.12272</link>
+<guid isPermaLink="false">p-2612.12272</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>'Thinking With Images'(grounding→crop→참조)의 이득이 어디서 오는지 구성 요소를 하나씩 제거해 분석한 연구</description>
+</item>
+<item>
+<title>[논문] Hyper-Dynamic Robot Manipulation</title>
+<link>https://arxiv.org/abs/2612.29536</link>
+<guid isPermaLink="false">p-2612.29536</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>공의 비행은 관찰로, 자신의 움직임은 시뮬레이션 RL로 따로 배워 날아오는 공 잡기 같은 초고속 조작을 해내는 ExoDyn</description>
+</item>
+<item>
+<title>[논문] MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM</title>
+<link>https://arxiv.org/abs/2612.30703</link>
+<guid isPermaLink="false">p-2612.30703</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>Co-SLAM을 재설계해 초저전력 마이크로컨트롤러(MCU) 위에서 통째로 돌아가는 최초의 neural dense SLAM</description>
+</item>
+<item>
+<title>[논문] Res-JEPA: Residual Prediction for Latent World Modeling</title>
+<link>https://arxiv.org/abs/2612.30832</link>
+<guid isPermaLink="false">p-2612.30832</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>현재 latent는 유지하고 행동이 만드는 latent residual만 예측하는 JEPA 계열 latent world model</description>
+</item>
+<item>
+<title>[뉴스] Introducing OpenAI Voyager</title>
+<link>https://openai.com/index/voyager</link>
+<guid isPermaLink="false">openai-voyager</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI가 차세대 AI 역량을 기업·연구자에게 먼저 제공하는 프로그램 Voyager를 발표, 첫 모델은 GPT-Ada</description>
+</item>
+<item>
+<title>[뉴스] GPT-Ada helps physicists make progress on decades-old problems</title>
+<link>https://openai.com/index/gpt-ada-physics</link>
+<guid isPermaLink="false">openai-gpt-ada-physics</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>물리학자들이 GPT-Ada로 수십 년 된 문제에서 진전을 냈다는 두 편의 preprint를 OpenAI가 소개</description>
+</item>
+<item>
+<title>[뉴스] 4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+<link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+<guid isPermaLink="false">hn-50992330</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>skills.sh에서 4,000개 넘는 악성 에이전트 스킬이 Hot 목록 상위를 점령해 Windows infostealer를 유포 중이라는 JFrog 분석</description>
+</item>
+<item>
+<title>[뉴스] Updating Claude’s constitution</title>
+<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+<guid isPermaLink="false">anthropic-updating-claudes-constitution</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic이 Claude의 성격과 행동 기준을 담은 constitution v2를 공개</description>
+</item>
+<item>
+<title>[뉴스] Meta Spies on Muse Conversations</title>
+<link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+<guid isPermaLink="false">hn-50989599</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>Meta가 AI 비서 Muse의 대화에서 관심사를 뽑아 Instagram·Facebook 광고 개인화에 쓰는 'Interests' 커넥터를 도입했다고 Bruce Schneier가 비판</description>
+</item>
+<item>
+<title>[뉴스] 연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트</title>
+<link>https://medium.com/google-cloud/5-agent-orchestration-patterns-backed-by-research-54be9f79171d</link>
+<guid isPermaLink="false">gn-39396</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>연구 결과를 근거로 코딩 에이전트 여러 개를 함께 쓰는 5가지 오케스트레이션 패턴과 실전 프롬프트를 정리한 글</description>
+</item>
+<item>
+<title>[뉴스] Pi Roam</title>
+<link>https://pi.dev/roam</link>
+<guid isPermaLink="false">hn-50993391</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>Pi CLI의 유연성을 데스크톱·브라우저로 옮겨, 코딩 에이전트부터 공유 캘린더·게임까지 에이전트 앱을 함께 만드는 공유 공간 Pi Roam(alpha)</description>
+</item>
+<item>
+<title>[뉴스] Brain adapts to robotic 'Third Thumb' almost instantly, study finds</title>
+<link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
+<guid isPermaLink="false">hn-50989948</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>착용형 로봇 엄지 'Third Thumb'의 촉각 정보를 뇌가 거의 즉시 신체 지도에 통합한다는 Cambridge 연구</description>
+</item>
+<item>
+<title>[뉴스] 이미 너무 늦었다 - 지오핫이 말하는 AI와 지식재산권의 종말</title>
+<link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
+<guid isPermaLink="false">gn-39363</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>geohot(조지 호츠)이 AI로 디지털 생산 비용이 0에 가까워지며 지식재산권 중심 사업 모델이 무너질 것이라고 주장</description>
+</item>
+<item>
+<title>[뉴스] Meta, 영상과 소리를 함께 생성하고 편집하는 AI 모델 Muse Video 2 공개</title>
+<link>https://dev.meta.ai/models/muse-video</link>
+<guid isPermaLink="false">gn-39380</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
+<description>Meta가 텍스트·참조 이미지·영상·오디오로 영상과 소리를 함께 생성·편집하는 Muse Video 2를 공개</description>
+</item>
 <item>
 <title>[논문] Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</title>
 <link>https://arxiv.org/abs/2612.25958</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-50952346</guid>
 <pubDate>Sat, 19 Dec 2026 08:00:00 +0900</pubDate>
 <description>Google AI Edge의 LiteRT가 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 백엔드를 추가해 데스크톱에서 Gemma 4를 더 빠르게 실행</description>
-</item>
-<item>
-<title>[논문] Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution</title>
-<link>https://arxiv.org/abs/2612.26114</link>
-<guid isPermaLink="false">p-2612.26114</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>일반 로봇 영상에서 디지털 트윈을 만들고 실기 로그로 보정해 sim-to-real 에이전트 진화를 돕는 오픈소스 real-to-sim 프레임워크 Narcissus</description>
-</item>
-<item>
-<title>[논문] OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning</title>
-<link>https://arxiv.org/abs/2612.27228</link>
-<guid isPermaLink="false">p-2612.27228</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>3D 라벨 없이 대규모 영상으로 multi-view transformer를 사전학습하고 소량의 3D 데이터로 적응시키는 개방형 visual geometry 레시피 OpenVGL</description>
-</item>
-<item>
-<title>[논문] Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</title>
-<link>https://arxiv.org/abs/2612.21936</link>
-<guid isPermaLink="false">p-2612.21936</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>로봇 행동이 사람에게 실제 해를 끼치는지를 보는 human-centric safety 벤치마크 Embodied-SafeWorld</description>
-</item>
-<item>
-<title>[논문] AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels</title>
-<link>https://arxiv.org/abs/2612.26110</link>
-<guid isPermaLink="false">p-2612.26110</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>도로 터널의 기하학적 degeneracy와 밀집 교통을 터널 축 기반으로 다루는 LiDAR-Inertial Odometry AA-LIO</description>
-</item>
-<item>
-<title>[논문] What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</title>
-<link>https://arxiv.org/abs/2612.11568</link>
-<guid isPermaLink="false">p-2612.11568</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>AI 어시스턴트 답변이 사용자의 당장 관심사와 어긋나는 attention misalignment를 정의하고 4만 턴 규모 벤치마크로 측정한 연구</description>
-</item>
-<item>
-<title>[뉴스] Mistral 5 Flash and Nano</title>
-<link>https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</link>
-<guid isPermaLink="false">hn-50937919</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mistral AI가 1M 토큰 context의 Mistral 5 Flash와 Nano를 API에 추가하고, 공식 발표나 벤치마크 없이 torrent 링크로 가중치를 배포</description>
-</item>
-<item>
-<title>[뉴스] Introducing Claude Conjectures</title>
-<link>https://www.anthropic.com/conjectures</link>
-<guid isPermaLink="false">anthropic-conjectures</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 Claude 에이전트로 공개 유전체 데이터를 분석해 얻은 생물학 후보 발견 중 수백 건을 공개 카탈로그 Claude Conjectures로 내고 최대 1억 달러 연구비 지원을 발표</description>
-</item>
-<item>
-<title>[뉴스] Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
-<guid isPermaLink="false">deepmind-introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google DeepMind가 보고·듣고·말하기를 동시에 하는 첫 full-duplex 모델 Gemini Live Duplex 1과 실시간 음성 대화 모델 Gemini Live 1을 공개</description>
-</item>
-<item>
-<title>[뉴스] OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM</title>
-<link>https://opencode.ai/changelog/v2.6.0</link>
-<guid isPermaLink="false">hn-50936753</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>오픈소스 코딩 에이전트 OpenCode v2.6.0이 Electron을 버리고 Rust 기반 네이티브 앱으로 전환해 최대 100배 빨라지고 메모리를 40 MB 수준으로 줄임</description>
-</item>
-<item>
-<title>[뉴스] Opus5.5 safeguards trigger when asking about Huawei GPU and local models</title>
-<link>https://news.ycombinator.com/item?id=50933107</link>
-<guid isPermaLink="false">hn-50933107</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>하드웨어 리서치 질문(Huawei Atlas 300i로 로컬 모델 구동)이 Opus 5.5에서 "Frontier AI" safeguard에 걸렸다는 사용자 보고가 575점을 얻으며 논쟁</description>
-</item>
-<item>
-<title>[뉴스] Google suspended our whole GCP project on a suspected Gemini terms violation</title>
-<link>https://canarics.com/blog/google-suspended-our-gcp-project</link>
-<guid isPermaLink="false">hn-50938539</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>라트비아의 2인 음성 에이전트 스타트업이 Gemini 약관 위반 "의심"만으로 GCP 프로젝트 전체가 정지돼 서비스가 멈춘 경험을 공유</description>
-</item>
-<item>
-<title>[뉴스] Muse Ember 1.1</title>
-<link>https://dev.meta.ai/models/muse-ember</link>
-<guid isPermaLink="false">hn-50925648</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>Meta가 대량 agentic 워크플로 실행용으로 만든 가장 작고 저렴한 멀티모달 모델 Muse Ember 1.1을 공개</description>
-</item>
-<item>
-<title>[뉴스] 설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝</title>
-<link>https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/</link>
-<guid isPermaLink="false">gn-39137</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>LLM의 gate 가중치 일부만 0으로 지우는 "삭제 튜닝(Deletion Tuning)"을 소개하고 Wordle 학습으로 full fine-tuning·LoRA와 비교한 글</description>
-</item>
-<item>
-<title>[뉴스] LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델</title>
-<link>https://huggingface.co/llamaindex/OCRia-nano</link>
-<guid isPermaLink="false">gn-39147</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>LlamaIndex가 GPU 없이 CPU에서 PDF·스캔 문서를 파싱하는 3,200만 파라미터 문서 인식 모델 OCRia Nano 1.5를 공개</description>
-</item>
-<item>
-<title>[뉴스] AI 공격 도구가 앞당긴 기술 부채 상환일</title>
-<link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-<guid isPermaLink="false">gn-39105</guid>
-<pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
-<description>자율형 AI 공격 도구가 쌓인 기술 부채(설정 오류·알려진 취약점·노출된 인증 정보)를 대규모로 조합해 공격하며 기업의 패치 유예 전제가 무너지고 있다는 Krebs on Security 분석</description>
 </item>
 </channel>
 </rss>
