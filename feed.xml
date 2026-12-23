@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 03:42:01 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 03:40:17 +0900</lastBuildDate>
+<item>
+<title>[논문] Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
+<link>https://arxiv.org/abs/2612.35514</link>
+<guid isPermaLink="false">p-2612.35514</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>코딩 에이전트가 50Hz 전신 모션 프로그램을 직접 작성·검증·개선하며 휴머노이드 동작을 합성하는 SIMON</description>
+</item>
+<item>
+<title>[논문] MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment</title>
+<link>https://arxiv.org/abs/2612.37628</link>
+<guid isPermaLink="false">p-2612.37628</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>레이더 Doppler로 스케일을 관측 가능하게 만들어 야간·우천에서도 동작하는 radar-stereo(-IMU) 실시간 MOS·ego-motion·매핑 파이프라인 MORSE</description>
+</item>
+<item>
+<title>[논문] When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</title>
+<link>https://arxiv.org/abs/2612.35476</link>
+<guid isPermaLink="false">p-2612.35476</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>프런티어 모델이 코드로 가중치를 직접 고쳐 RL로 강화된 LLM 안전장치를 무력화할 수 있음을 보이고, 이를 막는 weight-locking 방어를 제안</description>
+</item>
+<item>
+<title>[논문] VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2612.36944</link>
+<guid isPermaLink="false">p-2612.36944</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>VGGT의 'frame sink' 토큰을 다리 삼아 윈도 간 통신을 고르는 training-free 장시퀀스 feed-forward 3D 재구성 VGGT-Confluence</description>
+</item>
+<item>
+<title>[논문] Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</title>
+<link>https://arxiv.org/abs/2612.35146</link>
+<guid isPermaLink="false">p-2612.35146</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>시뮬레이터 상태로 만든 scripted 시연만으로 SFT해 4B VLM을 robot-use agent로 만드는 단순하지만 강한 베이스라인 Datum</description>
+</item>
+<item>
+<title>[뉴스] Tell HN: Claude Is Stopping My Everything</title>
+<link>https://news.ycombinator.com/item?id=51019938</link>
+<guid isPermaLink="false">hn-51019938</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>HN 사용자가 프로토콜·보드 fuzzing까지 막는 Claude의 제한에 반발해 오픈 웨이트 모델로 옮기겠다는 글, 1,400점 넘게 받으며 불만 공유 스레드가 됨</description>
+</item>
+<item>
+<title>[뉴스] Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+<link>https://news.ycombinator.com/item?id=51016411</link>
+<guid isPermaLink="false">hn-51016411</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>Cloudflare의 Responsible AI 페이지에서 '자체 LLM을 학습하지 않으므로 고객 데이터가 LLM 학습에 쓰일 걱정이 없다'는 문구가 삭제됨</description>
+</item>
+<item>
+<title>[뉴스] Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
+<link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
+<guid isPermaLink="false">hn-51022703</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude 5.6부터 Structured Outputs가 스키마 준수를 보장하지 않으며, 실패한 응답에도 과금된다는 문서 변경 보도</description>
+</item>
+<item>
+<title>[뉴스] An update on OpenAI’s approach to safety cases</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">openai-openai-safety-cases-update</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI가 학습 run을 시작하거나 멈출지 결정할 때 쓰는 safety case 접근법의 업데이트를 공개</description>
+</item>
+<item>
+<title>[뉴스] Transforming raw NMR spectra into precise molecular structures</title>
+<link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
+<guid isPermaLink="false">google-transforming-raw-nmr-spectra-into-precise-molecular-structures</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google Research가 규칙 기반 화학, 3D ML, Antigravity /teamwork 멀티에이전트 harness를 결합해 원시 NMR 스펙트럼에서 분자 구조를 밝혀내는 시스템 공개</description>
+</item>
+<item>
+<title>[뉴스] OSS Scanner: Early results and updates</title>
+<link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+<guid isPermaLink="false">hn-51025439</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic이 10월 공개한 오픈소스 취약점 스캐너 OSS Scanner의 초기 결과 공개: 594개 프로젝트 등록, 21,337건 패치</description>
+</item>
+<item>
+<title>[뉴스] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+<link>https://github.com/erfanzar/inferrex</link>
+<guid isPermaLink="false">hn-51022963</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>Rust와 Metal 4.1로 처음부터 만든 Apple Silicon 전용 LLM 추론 엔진 Inferrax, 95B-A7B MoE를 약 23GiB 메모리에서 구동</description>
+</item>
+<item>
+<title>[뉴스] Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
+<link>https://news.ycombinator.com/item?id=51020354</link>
+<guid isPermaLink="false">hn-51020354</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>'AI 안전과 가드레일'이 결국 디스토피아로 이어질지 묻는 Ask HN 토론</description>
+</item>
+<item>
+<title>[뉴스] Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기</title>
+<link>https://news.hada.io/topic?id=39545</link>
+<guid isPermaLink="false">gn-39545</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>9만 원대 중고 Baidu Kunlun K200 가속기 한 장으로 CPU 모델 연산 없이 Qwen3.8-27B를 구동하는 자작 추론 백엔드 SIHo-K200</description>
+</item>
+<item>
+<title>[뉴스] The bitter lesson is still upon us</title>
+<link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
+<guid isPermaLink="false">hn-51017768</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+<description>Sutton의 Bitter Lesson이 여전히 유효하다는 에세이: OpenAI·Anthropic이 공개한 과거 사전학습 loss 곡선을 근거로 제시</description>
+</item>
 <item>
 <title>[논문] Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges</title>
 <link>https://arxiv.org/abs/2612.31362</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-50939404</guid>
 <pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
 <description>글로벌 셔터 RGB, dToF LiDAR, 온보드 60 Hz VIO를 한 보드에 담은 드론·로봇용 초소형 카메라 Mighty Pro</description>
-</item>
-<item>
-<title>[논문] DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
-<link>https://arxiv.org/abs/2612.29367</link>
-<guid isPermaLink="false">p-2612.29367</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>안전한 미래와 위험한 미래를 골라 생성하는 자율주행 world model DangerWorld로 안전-critical 데이터를 만들어 주행 정책을 개선</description>
-</item>
-<item>
-<title>[논문] Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation</title>
-<link>https://arxiv.org/abs/2612.28129</link>
-<guid isPermaLink="false">p-2612.28129</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>전역 top-down 지도와 최근 행동 이력을 하나의 추론 상태로 묶어 lifelong object navigation의 '왔다 갔다' 진동을 줄인 LoopNav</description>
-</item>
-<item>
-<title>[논문] ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</title>
-<link>https://arxiv.org/abs/2612.29160</link>
-<guid isPermaLink="false">p-2612.29160</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>메모리 계층 전체에 가중치를 분산해 조 단위 파라미터 모델을 노트북·휴대폰에서 돌리는 온디바이스 개인 비서 ESPA</description>
-</item>
-<item>
-<title>[논문] RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig</title>
-<link>https://arxiv.org/abs/2612.27727</link>
-<guid isPermaLink="false">p-2612.27727</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>카메라 rig의 모든 카메라가 하나의 body 궤적을 공유한다는 제약으로 pose 없이 동적 도심 장면을 4D Gaussian으로 복원하는 RigiTree</description>
-</item>
-<item>
-<title>[논문] Native-RUA: Learning to Use Robots Beyond Action Policies</title>
-<link>https://arxiv.org/abs/2612.28879</link>
-<guid isPermaLink="false">p-2612.28879</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>VLM이 RGB와 로봇 상태로부터 실행 가능한 Python subgoal을 직접 작성하도록 post-training한 open-weight robot-use agent Native-RUA</description>
-</item>
-<item>
-<title>[뉴스] Expanding our safeguards on AI research</title>
-<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-<guid isPermaLink="false">anthropic-expanding-safeguards-ai-research</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic, 다음 Opus 모델부터 LLM pretraining 연구 지원을 차단하고 공개 모델의 AI R&amp;D 능력 향상 속도를 늦추기로</description>
-</item>
-<item>
-<title>[뉴스] Mitnc – MIT for everyone except Anthropic license</title>
-<link>https://github.com/the-shop/mitnc</link>
-<guid isPermaLink="false">hn-50966598</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic만 제외하는 MIT 변형 라이선스 'MITNC-1.0' 등장, HN 660점</description>
-</item>
-<item>
-<title>[뉴스] Three bugs in Anthropic's verified Rattle parser</title>
-<link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-<guid isPermaLink="false">hn-50958822</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 공개한 형식 검증 언어 Rattle의 '검증된' parser에서 버그 3개를 찾았다는 분석</description>
-</item>
-<item>
-<title>[뉴스] Former employees say OpenAI and Anthropic prioritized winning over safety</title>
-<link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
-<guid isPermaLink="false">hn-50964854</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>전직 직원들 "OpenAI·Anthropic은 안전보다 경쟁 승리를 우선했다" — 주 법무장관 소송 진술서로 드러나</description>
-</item>
-<item>
-<title>[뉴스] Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-<link>https://openai.com/index/human-oversight-of-ai-research</link>
-<guid isPermaLink="false">openai-human-oversight-of-ai-research</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI, 연구에 쓰인 Codex 에이전트의 결정을 연구자가 얼마나 파악하는지 측정</description>
-</item>
-<item>
-<title>[뉴스] Mathematical proof discovery with Gemini</title>
-<link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-<guid isPermaLink="false">google-mathematical-proof-discovery-with-gemini</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google Research, Gemini 기반 다중 에이전트 시스템 Cogentic으로 수론·게임이론·복잡도 등 미해결 문제에서 거둔 성과 공개</description>
-</item>
-<item>
-<title>[뉴스] Muse Glimmer 1.5</title>
-<link>https://dev.meta.ai/models/muse-glimmer</link>
-<guid isPermaLink="false">hn-50957517</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Meta의 모델 'Muse Glimmer 1.5' 공개 — Hugging Face에 30B 가중치</description>
-</item>
-<item>
-<title>[뉴스] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</title>
-<link>https://github.com/V3sr/chonk.cpp</link>
-<guid isPermaLink="false">hn-50956530</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>chonk.cpp: RTX 3090 한 장에서 Mistral 5 Nano(95B MoE)를 초당 약 108토큰으로 디코딩</description>
-</item>
-<item>
-<title>[뉴스] Ask HN: How can one help improve open models?</title>
-<link>https://news.ycombinator.com/item?id=50960937</link>
-<guid isPermaLink="false">hn-50960937</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Ask HN: Anthropic의 pretraining 연구 제한 이후, 개인이 오픈 모델 발전에 기여하는 방법은?</description>
-</item>
-<item>
-<title>[뉴스] Leading Google AI researcher resigns, warning of 'AI Chernobyl'</title>
-<link>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown</link>
-<guid isPermaLink="false">hn-50967763</guid>
-<pubDate>Sun, 20 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google DeepMind 해석 가능성 연구 리드 Neel Nanda 사임, 'AI 체르노빌' 경고하며 개발 속도 늦출 것 촉구</description>
 </item>
 </channel>
 </rss>
