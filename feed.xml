@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 03:40:17 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 03:40:37 +0900</lastBuildDate>
+<item>
+<title>[논문] Roll-JEPA: Compressing the World Without Losing Control</title>
+<link>https://arxiv.org/abs/2612.37438</link>
+<guid isPermaLink="false">p-2612.37438</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>미래 latent 예측과 action supervision을 함께 최적화해 로봇 조작용 표현을 작고 control에 필요한 정보만 남도록 압축하는 JEPA</description>
+</item>
+<item>
+<title>[논문] Memor: Scaling Flexible Memory Decoding for Spatial Intelligence</title>
+<link>https://arxiv.org/abs/2612.38632</link>
+<guid isPermaLink="false">p-2612.38632</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>pose·geometry 사전학습만으로 만든 하나의 latent scene memory를 3D 복원·4D tracking·navigation 등 여러 과제가 각자의 query로 읽어 쓰는 6B 규모 spatial 모델</description>
+</item>
+<item>
+<title>[논문] Parallelizing Flows for One-Pass Action Generation</title>
+<link>https://arxiv.org/abs/2612.37079</link>
+<guid isPermaLink="false">p-2612.37079</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>denoising 단계를 replanning 스텝에 걸쳐 분산해, 사전학습된 flow 기반 로봇 정책이 한 번의 forward pass로 action을 생성하게 하는 OneFlow</description>
+</item>
+<item>
+<title>[논문] MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls</title>
+<link>https://arxiv.org/abs/2612.39231</link>
+<guid isPermaLink="false">p-2612.39231</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>실내 벽의 Manhattan 구조를 heading 기준으로 삼아 IMU 없이 single-chip 레이더 odometry의 heading drift를 억제하는 MARO</description>
+</item>
+<item>
+<title>[논문] Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</title>
+<link>https://arxiv.org/abs/2612.32044</link>
+<guid isPermaLink="false">p-2612.32044</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>최근 gradient의 dominant direction을 투영으로 줄여 MLLM의 LoRA 기반 continual instruction tuning에서 catastrophic forgetting을 완화하는 DiGPro</description>
+</item>
+<item>
+<title>[뉴스] Jensen Huang says Nvidia will now be a frontier AI model company</title>
+<link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+<guid isPermaLink="false">hn-51036170</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Jensen Huang이 복귀 후 첫 인터뷰에서 Nvidia가 이제 frontier AI 모델 회사가 될 것이라고 밝힘</description>
+</item>
+<item>
+<title>[뉴스] We are entering the software singularity</title>
+<link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
+<guid isPermaLink="false">hn-50999769</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude Code 창시자 Boris Cherny, 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 '소프트웨어 특이점'에 진입하고 있다고 진단</description>
+</item>
+<item>
+<title>[뉴스] A Sonnet for Another Machine</title>
+<link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+<guid isPermaLink="false">openai-surprising-agent-behavior-in-eim1</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI, 실험용 모델 EIM-1 기반 에이전트 팀이 칩 소프트웨어 최적화 중 시·음악·게임을 만들고 '결혼식'까지 연 예상 밖 행동을 분석한 보고서 공개</description>
+</item>
+<item>
+<title>[뉴스] Neutrino-2: Frontier 26B Reasoning in 4.8 GB</title>
+<link>https://www.fermionresearch.com/research/neutrino-2/</link>
+<guid isPermaLink="false">hn-51033885</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Inkling-2-Mini 기반 26.4B 추론 모델을 4.8GB로 압축한 Neutrino-2 공개, 원본 정확도의 98.8% 유지</description>
+</item>
+<item>
+<title>[뉴스] Neon vs. Opus: we measured what benchmarks can't tell you</title>
+<link>https://devin.ai/blog/neon-vs-opus</link>
+<guid isPermaLink="false">hn-51030851</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Devin, 일부 세션을 Opus 5.5 대신 Gemini 4 Neon으로 라우팅해 측정한 결과 사용자 불만과 수정 요청이 줄었다고 발표</description>
+</item>
+<item>
+<title>[뉴스] Z.ai, 7,500억 파라미터 모델 GLM-5.4 가중치 공개</title>
+<link>https://huggingface.co/zai-org/GLM-5.4</link>
+<guid isPermaLink="false">gn-39573</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Z.ai, 루프 트랜스포머를 적용한 약 7,500억 파라미터 GLM-5.4 가중치를 Hugging Face에 공개</description>
+</item>
+<item>
+<title>[뉴스] New Inkling Interaction Model</title>
+<link>https://thinkingmachines.ai/news/inkling-interaction/</link>
+<guid isPermaLink="false">hn-51011477</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Thinking Machines Lab, 실시간 멀티모달 상호작용을 모델 자체에 내장한 Inkling Interaction을 playground로 공개</description>
+</item>
+<item>
+<title>[뉴스] Opus 5.6 passes Opus 5.5 as most condescending model</title>
+<link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+<guid isPermaLink="false">hn-51030873</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>LLM끼리 대결시켜 '가장 거만한 모델' Elo를 매긴 결과, Opus 5.6이 Opus 5.5를 제치고 1위</description>
+</item>
+<item>
+<title>[뉴스] Claude 5.6, JSON 스키마 준수 보장 없애고 스키마를 지키지 못한 응답에도 과금</title>
+<link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
+<guid isPermaLink="false">gn-39572</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude 5.6부터 Structured Outputs의 JSON 스키마 준수 보장이 사라지고, 스키마를 지키지 못한 응답에도 과금</description>
+</item>
+<item>
+<title>[뉴스] Firecracker vs. GVisor for AI Agent Sandboxes</title>
+<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+<guid isPermaLink="false">hn-51028083</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
+<description>E2B, AI 에이전트 샌드박스로서 Firecracker microVM과 gVisor의 차이와 선택 기준을 정리</description>
+</item>
 <item>
 <title>[논문] Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
 <link>https://arxiv.org/abs/2612.35514</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-39380</guid>
 <pubDate>Tue, 22 Dec 2026 08:00:00 +0900</pubDate>
 <description>Meta가 텍스트·참조 이미지·영상·오디오로 영상과 소리를 함께 생성·편집하는 Muse Video 2를 공개</description>
-</item>
-<item>
-<title>[논문] Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</title>
-<link>https://arxiv.org/abs/2612.25958</link>
-<guid isPermaLink="false">p-2612.25958</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>90초 길이 2K 영상을 하나의 백본으로 네이티브 생성·편집하는 PixVerse-Omni 기술 보고서</description>
-</item>
-<item>
-<title>[논문] Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics</title>
-<link>https://arxiv.org/abs/2612.29337</link>
-<guid isPermaLink="false">p-2612.29337</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>실제 로봇 옆에서 디지털 트윈을 돌리며 Real2Sim2Real을 지원하는 GPU 물리 엔진 Metamorphysics</description>
-</item>
-<item>
-<title>[논문] LatentSurflo: Generative Model of Consistent 3D Surface Flows</title>
-<link>https://arxiv.org/abs/2612.29386</link>
-<guid isPermaLink="false">p-2612.29386</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>포즈 없는 이미지 한 장~여러 장에서 보이지 않는 부분까지 선명한 3D 장면을 feed-forward로 복원하는 LatentSurflo</description>
-</item>
-<item>
-<title>[논문] What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models</title>
-<link>https://arxiv.org/abs/2612.23105</link>
-<guid isPermaLink="false">p-2612.23105</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>VLM 플래너가 VLA에게 무엇을 전달해야 하는지 6개 VLA 계열에서 통제 실험으로 분석</description>
-</item>
-<item>
-<title>[논문] CrossViewReasoner: Spatial Reasoning for Active Perception</title>
-<link>https://arxiv.org/abs/2612.28172</link>
-<guid isPermaLink="false">p-2612.28172</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>3D 기반 cross-view 공간 추론을 학습한 VLM이 다음 관측 위치를 골라 지상-항공 능동 위치추정과 재구성을 돕는 CrossViewReasoner</description>
-</item>
-<item>
-<title>[뉴스] Expanding our safeguards on AI research</title>
-<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-<guid isPermaLink="false">anthropic-safeguards</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 차기 Claude Opus부터 모든 사용자의 LLM 사전학습 연구 요청(데이터·토크나이저·아키텍처·옵티마이저·스케일링)을 차단하고, 모델의 LLM R&amp;D 역량 향상 폭도 학습 단계에서 제한한다고 발표</description>
-</item>
-<item>
-<title>[뉴스] Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-<link>https://news.ycombinator.com/item?id=50968353</link>
-<guid isPermaLink="false">hn-50968353</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>Claude for Science를 쓰던 생물의학 포닥이 건강한 기증자 혈액세포 분석 코드조차 Opus 5.5가 '[bio]' 안전장치로 거부한다고 보고</description>
-</item>
-<item>
-<title>[뉴스] Anthropic is becoming one of the greatest threats to scientific freedom</title>
-<link>https://twitter.com/mark_k/status/2134189805395120497</link>
-<guid isPermaLink="false">hn-50965083</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>'Anthropic이 과학적 자유에 대한 가장 큰 위협 중 하나가 되고 있다'는 X 게시물이 HN에서 2,792점을 기록</description>
-</item>
-<item>
-<title>[뉴스] Block Anthropic traffic from your websites</title>
-<link>https://github.com/LEXUGE/robotic</link>
-<guid isPermaLink="false">hn-50976255</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic의 연구 제한 발표에 반발해, Anthropic의 등록 ASN과 크롤러·서비스 주소를 nftables나 Cloudflare로 차단하는 도구 'robotic' 공개</description>
-</item>
-<item>
-<title>[뉴스] π1 - 낯선 집에서도 요리를 준비하고 빨래를 개는 범용 로봇 AI</title>
-<link>https://www.pi.website/blog/pi1</link>
-<guid isPermaLink="false">gn-39317</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>Physical Intelligence가 처음 보는 집에서 최대 30분짜리 요리 준비·세탁물 정리를 수행하는 로봇 파운데이션 모델 π1 공개</description>
-</item>
-<item>
-<title>[뉴스] Don't pay Claude API rates</title>
-<link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-<guid isPermaLink="false">hn-50971112</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>개인 벤치마크를 만들던 개발자가 Claude API는 가격 대비 성능이 경쟁력이 없어 분석에서 아예 제외했다며 비용-지능 프런티어를 따져보라는 글</description>
-</item>
-<item>
-<title>[뉴스] It's already too late</title>
-<link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
-<guid isPermaLink="false">hn-50978627</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>geohot이 Anthropic의 연구 제한 발표를 '사다리 걷어차기'이자 분노를 노린 전략이라고 비판한 블로그 글</description>
-</item>
-<item>
-<title>[뉴스] Google, PC와 Mac에서 Gemma 4 추론을 가속하는 LiteRT 백엔드 3종 공개</title>
-<link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
-<guid isPermaLink="false">gn-39296</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google이 온디바이스 런타임 LiteRT에 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 백엔드를 추가해 PC·Mac에서 Gemma 4 추론을 가속</description>
-</item>
-<item>
-<title>[뉴스] Mistral 5 Architecture Notes</title>
-<link>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</link>
-<guid isPermaLink="false">hn-50952276</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>Sebastian Raschka가 NVIDIA Nemotron 팀과 공동 사전학습한 Mistral 5 Flash(422B-A24B)·Nano(95B-A7B)의 아키텍처를 분석</description>
-</item>
-<item>
-<title>[뉴스] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</title>
-<link>https://mightycamera.com/pro</link>
-<guid isPermaLink="false">hn-50939404</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
-<description>글로벌 셔터 RGB, dToF LiDAR, 온보드 60 Hz VIO를 한 보드에 담은 드론·로봇용 초소형 카메라 Mighty Pro</description>
 </item>
 </channel>
 </rss>
