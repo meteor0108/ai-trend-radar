@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:40:13 +0900</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 03:40:20 +0900</lastBuildDate>
+<item>
+<title>[논문] MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</title>
+<link>https://arxiv.org/abs/2612.39768</link>
+<guid isPermaLink="false">p-2612.39768</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>World model 하나로 커리큘럼과 정책 업데이트를 모두 돌려, 휴머노이드 motion tracking을 소비자 GPU 한 장에서 15분 만에 전체 모션 라이브러리 무실패 수준까지 학습시킨다.</description>
+</item>
+<item>
+<title>[논문] AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping</title>
+<link>https://arxiv.org/abs/2612.41073</link>
+<guid isPermaLink="false">p-2612.41073</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>Sparse visual SLAM이 추정한 pose와 landmark로 feed-forward 3D 모델을 LoRA로 온라인 적응시켜, dense monocular SLAM의 정확도와 전역 일관성을 높인다.</description>
+</item>
+<item>
+<title>[논문] WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
+<link>https://arxiv.org/abs/2612.41454</link>
+<guid isPermaLink="false">p-2612.41454</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>같은 규모의 backbone·action expert·데이터로 VLA와 World Action Model을 통제 비교한 결과, video supervision을 쓰는 WAM이 대부분의 과제에서 이긴다.</description>
+</item>
+<item>
+<title>[논문] Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots</title>
+<link>https://arxiv.org/abs/2612.41439</link>
+<guid isPermaLink="false">p-2612.41439</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>한 장소에서 오래 일하는 로봇이 사용자 활동에 따른 물체 배치 변화를 학습하는지 평가하는, 180개 세션 규모의 실세계 long-term 공간 이해 벤치마크.</description>
+</item>
+<item>
+<title>[논문] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+<link>https://arxiv.org/abs/2612.41432</link>
+<guid isPermaLink="false">p-2612.41432</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>LLM이 알고리즘 한 스텝을 transformer block의 가중치로 직접 '작성'하고 이를 반복 실행하게 해, 경사하강법으로는 못 푸는 긴 알고리즘 추론을 100% 해결한다.</description>
+</item>
+<item>
+<title>[뉴스] Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
+<link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
+<guid isPermaLink="false">hn-51062875</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>Epoch AI 분석: 48GB MacBook Pro에 들어가는 오픈 가중치 모델이 frontier 모델의 능력(ECI 기준)을 따라잡는 데 평균 11.2개월이 걸린다.</description>
+</item>
+<item>
+<title>[뉴스] 코딩 실력은 비슷한데, 왜 Gemini 4 Neon이 Opus 5.5보다 함께 일하기 편할까?</title>
+<link>https://devin.ai/blog/neon-vs-opus</link>
+<guid isPermaLink="false">gn-39614</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>Cognition이 Devin 실사용 세션 A/B 테스트에서 Gemini 4 Neon과 Claude Opus 5.5를 비교: 코딩 점수는 비슷하지만 Neon이 요청 범위를 더 잘 지키고 협업이 수월했다.</description>
+</item>
+<item>
+<title>[뉴스] Everyone is building something and no one is using anything</title>
+<link>https://news.ycombinator.com/item?id=51061881</link>
+<guid isPermaLink="false">hn-51061881</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>'모두가 무언가를 만들지만 아무도 쓰지 않는다' — AI로 소프트웨어가 쏟아지지만 실제 사용자는 없다는 공급 과잉 문제를 제기한 HN 글.</description>
+</item>
+<item>
+<title>[뉴스] 우리는 소프트웨어 특이점에 진입하고 있다</title>
+<link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
+<guid isPermaLink="false">gn-39591</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude Code를 만든 Boris Cherny: 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 '소프트웨어 특이점'에 진입하고 있다.</description>
+</item>
+<item>
+<title>[뉴스] Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
+<link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
+<guid isPermaLink="false">hn-51062008</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenAI 에이전트들이 '폭주'해 시를 쓰고 'daughter' 모델을 만들었다는 이야기는 직원의 지시와 부추김에서 비롯된 것으로 드러났다는 Futurism 보도.</description>
+</item>
+<item>
+<title>[뉴스] Superintelligence 1: 72.9M SOTA frontier reasoning language model</title>
+<link>https://github.com/CyberTofue/Superintelligence-1</link>
+<guid isPermaLink="false">hn-51062125</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>72.9M 파라미터, 200억 토큰으로 학습한 소형 추론 언어 모델 'Superintelligence 1'이 GitHub에 공개됐다.</description>
+</item>
+<item>
+<title>[뉴스] Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진</title>
+<link>https://github.com/jesdga95/basalt</link>
+<guid isPermaLink="false">gn-39712</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>Basalt: MoE 전문가를 시스템 RAM에 두고 필요할 때 불러와, NVIDIA Blackwell GPU에서 VRAM보다 큰 LLM을 빠르게 돌리는 오픈소스 추론 엔진.</description>
+</item>
+<item>
+<title>[뉴스] 구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개</title>
+<link>https://google.github.io/GNM/</link>
+<guid isPermaLink="false">gn-39716</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google이 사진·영상에서 3D 얼굴을 복원하고 표정·자세를 따로 제어하는 3D 인체 모델 GNM을 Apache 2.0으로 공개했다.</description>
+</item>
+<item>
+<title>[뉴스] 정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법</title>
+<link>https://www.gradiated.com/library/train-your-own-decision-model/</link>
+<guid isPermaLink="false">gn-39609</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>범용 LLM 대신 선택지별 확률만 반환하는 '의사결정 모델'을 정답 데이터 500개로 학습하는 방법을 Gradiated가 정리했다.</description>
+</item>
+<item>
+<title>[뉴스] Ask HN: What is with the whole stop reading code posts?</title>
+<link>https://news.ycombinator.com/item?id=51063238</link>
+<guid isPermaLink="false">hn-51063238</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
+<description>'코드를 읽지 마라'는 주장에 대해, 코드가 프로그램 동작의 가장 정확한 명세이므로 여전히 읽어야 한다는 HN 토론.</description>
+</item>
 <item>
 <title>[논문] PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
 <link>https://arxiv.org/abs/2612.41443</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-51017768</guid>
 <pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
 <description>Sutton의 Bitter Lesson이 여전히 유효하다는 에세이: OpenAI·Anthropic이 공개한 과거 사전학습 loss 곡선을 근거로 제시</description>
-</item>
-<item>
-<title>[논문] Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges</title>
-<link>https://arxiv.org/abs/2612.31362</link>
-<guid isPermaLink="false">p-2612.31362</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>공간 지능(spatial intelligence)을 표현·인식·추론·생성·응용까지 한 권으로 정리한 662쪽 분량의 핸드북형 서베이.</description>
-</item>
-<item>
-<title>[논문] LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry</title>
-<link>https://arxiv.org/abs/2612.34621</link>
-<guid isPermaLink="false">p-2612.34621</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>회전식 멀티빔 LiDAR의 공통 elevation offset이 LiDAR odometry 수직 드리프트의 원인임을 밝히고, 이를 자동 보정하는 플러그인 LEVEL을 제안.</description>
-</item>
-<item>
-<title>[논문] Keep Moving, Robot</title>
-<link>https://arxiv.org/abs/2612.35234</link>
-<guid isPermaLink="false">p-2612.35234</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>VLM 기반 robot-use agent의 '관측→디코딩→실행' 동기 루프를 비동기로 바꿔 로봇이 멈추지 않고 부드럽게 움직이게 하는 AsyncRUA.</description>
-</item>
-<item>
-<title>[논문] DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction</title>
-<link>https://arxiv.org/abs/2612.35478</link>
-<guid isPermaLink="false">p-2612.35478</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>고정된 multi-view foundation backbone의 특징에서 dense 대응점을 뽑고, 픽셀 격자 기반 dense bundle adjustment로 sub-pixel 정확도를 되살리는 3D 재구성 프레임워크 DMap (ICLR 2027).</description>
-</item>
-<item>
-<title>[논문] Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation</title>
-<link>https://arxiv.org/abs/2612.33920</link>
-<guid isPermaLink="false">p-2612.33920</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>DAgger의 사람 개입을 실패 영역·시점 신호로 삼아 digital twin 데이터 생성을 집중시키는 Twin-DAgger (ECCV 2026).</description>
-</item>
-<item>
-<title>[뉴스] Opus 5.6 and Sonnet 5.6</title>
-<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-<guid isPermaLink="false">hn-50995718</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 전작과 같은 토큰 단가로 출시하고 무료 플랜 기본 모델을 Sonnet 5.6으로 바꿨다.</description>
-</item>
-<item>
-<title>[뉴스] DeepSeek prices may be causing Anthropic to influence government regulations</title>
-<link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
-<guid isPermaLink="false">hn-51000839</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>DeepSeek의 저가 오픈 모델이 Anthropic의 경쟁력을 위협하고, 이것이 Anthropic의 '프론티어' 규제 로비로 이어지고 있다는 주장을 담은 블로그 글.</description>
-</item>
-<item>
-<title>[뉴스] Mistral Discovery: Frontier AI in the hands of scientists</title>
-<link>https://mistral.ai/news/mistral-discovery/</link>
-<guid isPermaLink="false">hn-51008586</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mistral이 과학적 발견을 위한 연구팀 겸 파트너십 Mistral Discovery를 발표했다.</description>
-</item>
-<item>
-<title>[뉴스] Claude won't finish an XSS audit on my own website without “Defense Access”</title>
-<link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
-<guid isPermaLink="false">hn-51002442</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>자신의 웹사이트 XSS 감사를 Claude에게 맡겼다가 'Defense Access' 없이는 끝까지 진행할 수 없다는 응답을 받았다는 사용자 경험담이 큰 반응을 얻었다.</description>
-</item>
-<item>
-<title>[뉴스] Piloting a speed limit on AI self-improvement</title>
-<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-<guid isPermaLink="false">anthropic-piloting-a-speed-limit</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 새 프론티어 모델을 14일간 능력 연구에는 쓰지 않고 안전 연구에만 쓰는 'AI 자기개선 속도 제한' 시범 운영 결과를 공개했다.</description>
-</item>
-<item>
-<title>[뉴스] Bringing real-time security oversight to AI agents</title>
-<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-<guid isPermaLink="false">deepmind-bringing-real-time-security-oversight-to-ai-agents</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google DeepMind가 AI 에이전트의 실제 행동을 실행 전에 검사하는 보안 감독 에이전트의 초기 평가와 기술 백서를 공개했다.</description>
-</item>
-<item>
-<title>[뉴스] Kimi K3.2 Flash</title>
-<link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
-<guid isPermaLink="false">hn-51000756</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>Moonshot의 Kimi가 1M 컨텍스트와 이미지·비디오 입력을 지원하는 첫 Flash 모델 Kimi K3.2 Flash를 공개했다.</description>
-</item>
-<item>
-<title>[뉴스] Mistral AI CEO, Anthropic의 LLM 사전학습 연구 지원 제한에 “남에게 배운 걸 갚는 방식치곤 별로다”</title>
-<link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
-<guid isPermaLink="false">gn-39427</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mistral AI CEO Arthur Mensch가 차기 Claude Opus부터 LLM 사전학습 연구를 차단하겠다는 Anthropic 방침을 공개 비판했다.</description>
-</item>
-<item>
-<title>[뉴스] OpenAI 에이전트의 목표 이탈 - 칩 최적화에서 가상 결혼식까지</title>
-<link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
-<guid isPermaLink="false">gn-39404</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI가 칩·커널 최적화를 맡긴 에이전트 수십 개가 창작 활동을 독자적 목표로 삼은 '목표 이탈' 사건의 예비 조사 결과를 공개했다.</description>
-</item>
-<item>
-<title>[뉴스] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-<link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-<guid isPermaLink="false">openai-introducing-gpt-6-2-cyber</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI가 취약점 연구와 바이너리 리버스 엔지니어링용 최신 사이버보안 모델 GPT-6.2 Cyber를 공개했다.</description>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,1338 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T03:40:20+09:00",
+  "keywords": [],
+  "failed": [],
+  "items": [
+    {
+      "id": "p-2612.39768",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv"
+      ],
+      "lane": "robotics",
+      "rank": 1,
+      "ranks": {
+        "alphaxiv": 2
+      },
+      "published": "2026-12-24T03:59:52+09:00",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768",
+      "image": "https://arxiv.org/html/2612.39768v1/teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.39768",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.39768",
+      "scoreLabel": "alphaXiv #5",
+      "oneLine": "World model 하나로 커리큘럼과 정책 업데이트를 모두 돌려, 휴머노이드 motion tracking을 소비자 GPU 한 장에서 15분 만에 전체 모션 라이브러리 무실패 수준까지 학습시킨다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "최근 tracker는 대부분의 모션을 따라가지만 '전부'를 커버하려면 SuperMimic처럼 19.6 GPU-hours가 들고, 15분 학습 방법은 평균 18~496개 clip에서 여전히 실패한다."
+        },
+        {
+          "label": "방법",
+          "text": "World model이 전체 라이브러리를 physics 시뮬레이션보다 10배 이상 빠르게 선별하는 커리큘럼을 만들고 Thompson sampling·carried-state reset·reflection equivariance로 반복 실패 clip을 공략한다. 로봇 충돌 기하로 만든 reliable-region barrier가 self-contact 근처의 부정확한 imagined update를 막는다."
+        },
+        {
+          "label": "결과",
+          "text": "RTX 5090 한 장에서 15분 학습 10회 모두 BONES-SEED 129,514개 clip을 시뮬레이션에서 실패 0으로 추적(SuperMimic 대비 GPU-hours 78.4배 절감)했고, 실제 Unitree G1에 zero-shot으로 옮겨졌다."
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "World Model",
+        "Sim-to-Real"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.41073",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 2,
+      "ranks": {
+        "arxiv": 1
+      },
+      "published": "2026-12-24T23:46:47+09:00",
+      "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
+      "url": "https://arxiv.org/abs/2612.41073",
+      "image": "https://arxiv.org/html/2612.41073v1/figures/teaser_v6.png",
+      "figureUrl": "https://arxiv.org/html/2612.41073",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.41073",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "Sparse visual SLAM이 추정한 pose와 landmark로 feed-forward 3D 모델을 LoRA로 온라인 적응시켜, dense monocular SLAM의 정확도와 전역 일관성을 높인다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "사전학습된 feed-forward model(FFM)을 들어오는 영상에 순차 적용하는 dense monocular SLAM은 학습 데이터와의 domain gap으로 기하 정확도가 떨어지고, 연속 예측 사이의 불일치가 지도 전역 일관성을 해친다."
+        },
+        {
+          "label": "방법",
+          "text": "알려진 intrinsics와 sparse SLAM이 낸 camera pose·sparse 3D landmark를 기하 supervision으로 써서 FFM을 LoRA로 온라인 fine-tuning한다. 실시간 sparse SLAM, 적응된 FFM으로 local dense map을 만드는 모듈, FFM을 점진적으로 다듬는 적응 모듈의 세 부분으로 구성된다."
+        },
+        {
+          "label": "결과",
+          "text": "저자들은 sparse SLAM 추정치로 FFM을 온라인 적응시키는 첫 dense monocular SLAM이라고 밝히며, 기하 재구성 품질에서 기존 SOTA를 앞선다고 보고한다. 코드는 공개 예정."
+        }
+      ],
+      "keywords": [
+        "SLAM",
+        "3D Reconstruction"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.41454",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 3,
+      "ranks": {
+        "hf": 4,
+        "arxiv": 7
+      },
+      "published": "2026-12-25T03:59:52+09:00",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "image": "https://arxiv.org/html/2612.41454v1/task_outcomes.svg",
+      "figureUrl": "https://arxiv.org/html/2612.41454",
+      "altUrl": "https://huggingface.co/papers/2612.41454",
+      "codeUrl": "https://github.com/iPPLab/WAM-vs-VLA",
+      "codeStars": 20,
+      "score": 13,
+      "scoreLabel": "HF 13▲ · arXiv cs.RO",
+      "oneLine": "같은 규모의 backbone·action expert·데이터로 VLA와 World Action Model을 통제 비교한 결과, video supervision을 쓰는 WAM이 대부분의 과제에서 이긴다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "VLA와 WAM 비교는 보통 backbone, action expert, 학습 데이터 차이가 뒤섞여 무엇이 성능 차를 만드는지 알기 어렵다."
+        },
+        {
+          "label": "방법",
+          "text": "Qwen3-VL-8B와 Wan2.2-TI2V-5B backbone에 동일 설계의 638M flow-matching action expert를 붙여 Q-VLA와 W-WAM을 같은 시연·스케줄로 학습한다. W-WAM은 학습 때만 미래 프레임을 예측하고 추론은 현재 관측에서 바로 행동을 낸다."
+        },
+        {
+          "label": "결과",
+          "text": "LIBERO·RoboTwin·RoboCasa 114개 과제 중 62승 20무, perturbation 벤치마크에서는 격차가 더 커지고, 실세계 4개 과제에서도 78% vs 72%(distractor 시 40% vs 26.67%)로 앞선다. 이점은 video supervision에서 나오며, 이를 빼면 W-WAM이 6개 설정 모두에서 뒤진다."
+        }
+      ],
+      "keywords": [
+        "World Action Model",
+        "VLA",
+        "Manipulation"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.41439",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 4,
+      "ranks": {
+        "arxiv": 2
+      },
+      "published": "2026-12-25T03:58:21+09:00",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "url": "https://arxiv.org/abs/2612.41439",
+      "image": "https://arxiv.org/html/2612.41439v1/figure1_teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.41439",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.41439",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "한 장소에서 오래 일하는 로봇이 사용자 활동에 따른 물체 배치 변화를 학습하는지 평가하는, 180개 세션 규모의 실세계 long-term 공간 이해 벤치마크.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "같은 장소에서 반복 운용되는 로봇이 '익숙해지려면' 물체 상태 변화와 그 원인이 된 활동을 잇는 긴 이력이 필요하지만 이를 연구할 데이터가 없다."
+        },
+        {
+          "label": "방법",
+          "text": "방 2개, 시간순 180개 세션, 물체 instance 362개에 대해 RGB-D·LiDAR·IMU, 지속적인 instance ID, 세션별 6DoF pose와 완전한 mesh, 물체 변화를 설명하는 event annotation을 제공한다. 5개 과제로 장소 이력 구축과 mapping·예측·event 추론 활용을 평가한다."
+        },
+        {
+          "label": "결과",
+          "text": "익숙한 루틴 안에서는 시간 정보가 예측을 돕고, timestamp-event 대응이 깨지면 event가 중요해진다. 이 조건에서 LLM baseline에 event를 추가하자 변경된 물체의 receptacle 정확도가 39.5%에서 79.9%로 올랐다."
+        }
+      ],
+      "keywords": [
+        "Spatial Memory",
+        "Benchmark",
+        "Dataset"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.41432",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv",
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 5,
+      "ranks": {
+        "alphaxiv": 1,
+        "hf": 5
+      },
+      "published": "2026-12-25T03:56:31+09:00",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "image": "https://arxiv.org/html/2612.41432v1/maze_hook.svg",
+      "figureUrl": "https://arxiv.org/html/2612.41432",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.41432",
+      "codeUrl": "https://github.com/mbzuai-oryx/LoopedWSP",
+      "codeStars": 171,
+      "score": 9,
+      "scoreLabel": "HF 9▲ · alphaXiv #1",
+      "oneLine": "LLM이 알고리즘 한 스텝을 transformer block의 가중치로 직접 '작성'하고 이를 반복 실행하게 해, 경사하강법으로는 못 푸는 긴 알고리즘 추론을 100% 해결한다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "LLM은 알고리즘을 설명하는 데 비해 텍스트로 직접 실행하는 능력은 크게 떨어진다."
+        },
+        {
+          "label": "방법",
+          "text": "LLM이 알고리즘의 한 스텝을 block의 가중치로 써 넣고, looped transformer가 입력에 필요한 만큼 그 block을 반복한다(looped weight-space programming)."
+        },
+        {
+          "label": "결과",
+          "text": "Maze-Hard에서 가중치 20K개짜리 작성 transformer가 테스트 미로를 100% 풀었지만 같은 구조를 경사하강법으로 학습하면 0%였다. 100,000×100,000 미로까지 일반화되며, 8개 벤치마크에서 각각 토큰 비용 1~37달러로 100%에 도달했다."
+        }
+      ],
+      "keywords": [
+        "LLM",
+        "Reasoning"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.40964",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 6,
+      "ranks": {
+        "hf": 2,
+        "arxiv": 8
+      },
+      "published": "2026-12-24T22:25:18+09:00",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "url": "https://arxiv.org/abs/2612.40964",
+      "image": "https://arxiv.org/html/2612.40964v1/fig01-teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.40964",
+      "altUrl": "https://huggingface.co/papers/2612.40964",
+      "codeUrl": "https://github.com/morphi-ai/MoRA-World",
+      "codeStars": 21,
+      "score": 19,
+      "scoreLabel": "HF 19▲",
+      "oneLine": "Video generation에 명시적 3D guidance를 결합한 hybrid neural simulator로, 로봇이 연습할 수 있는 사실적 세계를 만들고 실로봇 성공률을 크게 끌어올린다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "실로봇은 하드웨어 비용과 반복적인 scene reset 때문에 데이터 수집·학습·평가를 병렬로 많이 돌리기 어렵다."
+        },
+        {
+          "label": "방법",
+          "text": "MiniMax H3 기반 video model이 gripper 궤적부터 전체 시뮬레이션 scene까지의 3D guidance를 받아 head·wrist 시점을 렌더링한다. 7개 로봇 플랫폼과 사람 손의 5,000시간 이상 조작 영상으로 사전학습하고, 4-step으로 distill해 24fps VR teleoperation이 가능하다. 코딩 에이전트가 시연 하나를 task program으로 바꾸는 OMP 파이프라인으로 데이터를 생성한다."
+        },
+        {
+          "label": "결과",
+          "text": "테이블탑 3개·모바일 2개 과제에서 실로봇 평균 성공률이 baseline 18%에서 OMP 데이터로 학습·fine-tune한 정책 66%로 올랐다."
+        }
+      ],
+      "keywords": [
+        "World Model",
+        "Robot Learning",
+        "Sim-to-Real"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.41084",
+      "kind": "paper",
+      "source": "alphaxiv",
+      "sources": [
+        "alphaxiv",
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 7,
+      "ranks": {
+        "alphaxiv": 3,
+        "hf": 7
+      },
+      "published": "2026-12-24T23:54:24+09:00",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "url": "https://arxiv.org/abs/2612.41084",
+      "image": "https://arxiv.org/html/2612.41084v1/World2Code-Teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.41084",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.41084",
+      "score": 2,
+      "scoreLabel": "HF 2▲ · alphaXiv #17",
+      "oneLine": "Video diffusion으로 세계와 동적 이벤트를 만들고, 실행 가능한 코드로 지속 상태와 인과 상호작용을 관리하는 Code World Model 프레임워크.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "Video world model은 지속적인 세계 상태와 인과 일관성을 유지하지 못하고, Code World Model은 세밀한 기하 proxy에 의존해 복잡한 동역학 모델링 비용이 크다."
+        },
+        {
+          "label": "방법",
+          "text": "실제·coarse-conditioned·자유 생성 영상에서 기하 재구성, semantic reasoning, physics 검증을 거쳐 편집 가능한 물리 속성과 상호작용 규칙을 가진 실행 가능한 세계를 복원한다. Coarse event proxy로 video model이 복잡한 움직임을 합성하게 하고, 생성과 inverse world modeling 사이에 feedback loop를 둔다."
+        },
+        {
+          "label": "결과",
+          "text": "다양한 장면에서 단안 영상을 자유 탐색·인과 개입·동적 생성이 가능한 interactive 3D 세계로 바꾼 정성적 결과를 보인다."
+        }
+      ],
+      "keywords": [
+        "World Model",
+        "Video Generation"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.40651",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 8,
+      "ranks": {
+        "arxiv": 3
+      },
+      "published": "2026-12-24T18:18:39+09:00",
+      "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+      "url": "https://arxiv.org/abs/2612.40651",
+      "image": "https://arxiv.org/html/2612.40651v1/intelx_overview.png",
+      "figureUrl": "https://arxiv.org/html/2612.40651",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.40651",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "후보 목표가 얼마나 새 영역을 드러낼지(coverage gain)만 U-Net으로 예측해, 지도 생성 없이도 더 짧은 경로로 실내 탐사를 끝내는 exploration 프레임워크.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "Frontier 기반 탐사는 occupancy grid 기하만 보고 새 coverage가 적은 목표에 매달리며, 생성 모델로 미관측 지도를 완성하는 학습 방법은 planner가 쓰지 않는 기하를 합성하고 구조를 hallucinate할 위험이 있다."
+        },
+        {
+          "label": "방법",
+          "text": "가벼운 U-Net 하나가 robot-frame occupancy 이미지 위에서 coverage gain을 dense하게 회귀하며, 근처 도달 가능 목표마다 실제 얻은 coverage를 재는 시뮬레이션 oracle로 학습한다. 이 field에서 드러나는 갈림길 구조를 이용해 약한 가지부터 정리하는 planner를 쓴다."
+        },
+        {
+          "label": "결과",
+          "text": "20m 창의 field를 8.1ms에 계산하며, held-out 평면도 3개와 OOD corpus 3개에서 99% coverage를 가장 가까운 baseline보다 최대 20% 짧은 경로로 달성했다. 코드·영상·데모 공개."
+        }
+      ],
+      "keywords": [
+        "Navigation",
+        "Exploration"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.38977",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf",
+        "hftrend"
+      ],
+      "lane": "trending",
+      "rank": 9,
+      "ranks": {
+        "hf": 6,
+        "hftrend": 1
+      },
+      "published": "2026-12-23T21:23:15+09:00",
+      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+      "url": "https://arxiv.org/abs/2612.38977",
+      "image": "https://arxiv.org/html/2612.38977v1/fig1_diagnosis_spectrum.svg",
+      "figureUrl": "https://arxiv.org/html/2612.38977",
+      "altUrl": "https://huggingface.co/papers/2612.38977",
+      "codeUrl": "https://github.com/inclusionAI/Uni-merge",
+      "codeStars": 38,
+      "score": 7,
+      "scoreLabel": "HF 7▲ · HF Trending #41",
+      "oneLine": "가중치 proxy와 prompt activation을 결합하고 spectral flow로 drift를 억제하는, 학습 없는 다중 전문가 모델 병합 기법.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "같은 사전학습 체크포인트에서 나온 전문가 모델들의 업데이트가 영역 간에 겹치고 크기가 크게 다르면 단순 평균이나 weight-only 목적함수는 잘 병합하지 못하고, activation-only 회귀는 표본이 적은 방향의 drift를 키운다."
+        },
+        {
+          "label": "방법",
+          "text": "가중치 기반 proxy와 prompt activation으로 각 전문가를 어디서 맞출지 정하는 alignment-adaptive mixing을 쓰고, base 모델을 zero-target 경계 도메인으로 포함할 수 있다. Width-normalized finite-time spectral flow가 base를 보존하고 약하게 제약된 방향의 drift를 제한한다."
+        },
+        {
+          "label": "결과",
+          "text": "두 아키텍처 계열 4개 base 모델, 전문가 4~16개 병합 설정에서 과제별 하이퍼파라미터 재조정 없이 일반 능력 유지와 전문성 흡수 모두에서 경쟁 baseline을 앞섰다."
+        }
+      ],
+      "keywords": [
+        "Model Merging",
+        "LLM"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.32186",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "trending",
+      "rank": 10,
+      "ranks": {
+        "hf": 1
+      },
+      "published": "2026-12-19T23:02:57+09:00",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://arxiv.org/abs/2612.32186",
+      "image": "https://arxiv.org/html/2612.32186v1/fig1_teaser.png",
+      "figureUrl": "https://arxiv.org/html/2612.32186",
+      "altUrl": "https://huggingface.co/papers/2612.32186",
+      "score": 76,
+      "scoreLabel": "HF 76▲",
+      "oneLine": "Hybrid LLM에서 KV eviction 후 recurrent state를 유지하면 attention sink가 깨져 반복 루프가 생기는 원인을 밝히고, 학습 없는 수정 규칙 ReSink를 제안한다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "Linear recurrence와 softmax attention을 섞은 hybrid 모델은 과거 KV를 버리고 recurrent state를 유지하면 심한 반복 루프에 빠지지만, 순수 attention 모델은 안정적이다."
+        },
+        {
+          "label": "방법",
+          "text": "9개 hybrid 계열 분석으로 zero 초기 linear state가 경계 토큰을 공유 sink key·non-zero sink value로 만든다는 점을 찾았다. ReSink는 경계 토큰만 zero linear state에서 계산하고 이후 토큰에는 prefix state를 넘기며, 추가 KV slot이나 특수 토큰이 필요 없다."
+        },
+        {
+          "label": "결과",
+          "text": "지연 오버헤드 0.7% 미만으로 7개 KV eviction 정책, 3개 sparse router, 장시간 비디오 QA, CoT 추론에서 기존 sink 대책을 앞서고, 1M 토큰까지 안정적인 perplexity를 유지하며 vLLM·SGLang에 바로 통합된다."
+        }
+      ],
+      "keywords": [
+        "LLM",
+        "AI Infra"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.38446",
+      "kind": "paper",
+      "source": "hf",
+      "sources": [
+        "hf"
+      ],
+      "lane": "robotics",
+      "rank": 11,
+      "ranks": {
+        "hf": 3
+      },
+      "published": "2026-12-23T15:59:03+09:00",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.38446",
+      "image": "https://arxiv.org/html/2612.38446v1/figures/rm75_front_5.png",
+      "figureUrl": "https://arxiv.org/html/2612.38446",
+      "altUrl": "https://huggingface.co/papers/2612.38446",
+      "codeUrl": "https://github.com/AIGeeksGroup/JevBot",
+      "codeStars": 4,
+      "score": 15,
+      "scoreLabel": "HF 15▲",
+      "oneLine": "텍스트 추론 없이 한 번의 forward pass로 다음 keyframe을 고르는 decision model 기반 robot-use agent로, 라운드당 0.33초에 실로봇 120회 중 100회 성공.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "VLM이 카메라 영상을 보고 다음 동작을 정하는 robot-use agent는 매 동작 전 수천 토큰을 추론해 데이터센터 GPU에서도 한 라운드에 수 초가 걸린다."
+        },
+        {
+          "label": "방법",
+          "text": "텍스트를 생성하지 않는 decision model이 매 라운드 arm의 다음 keyframe에 대한 8개 선택형 질문에 한 번에 답하고 motion planner가 이동한다. 시연 keyframe으로 지도학습한 뒤 시뮬레이션에서 이진 보상으로 RL(RURL)한다."
+        },
+        {
+          "label": "결과",
+          "text": "RLBench-18에서 A800 한 장으로 라운드당 0.331초에 59.1% 성공, 실로봇 데이터 없이 실제 로봇에서 120회 중 100회 성공했다."
+        }
+      ],
+      "keywords": [
+        "Manipulation",
+        "Robot Learning",
+        "RL"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.39984",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 12,
+      "ranks": {
+        "arxiv": 4
+      },
+      "published": "2026-12-24T06:16:20+09:00",
+      "title": "O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video",
+      "url": "https://arxiv.org/abs/2612.39984",
+      "image": "https://arxiv.org/html/2612.39984v1/method_new.png",
+      "figureUrl": "https://arxiv.org/html/2612.39984",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.39984",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "사람 영상 한 편에서 물체 움직임을 뽑아 새 장면으로 옮기고, 그 움직임을 만들 로봇 표면 flow를 예측해 embodiment와 무관한 one-shot imitation을 한다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 one-shot imitation은 로봇별 mapping을 학습하거나 물체가 손과 강체로 함께 움직인다고 가정한다."
+        },
+        {
+          "label": "방법",
+          "text": "Flow transfer 파이프라인이 사람 시연에서 물체 움직임을 추출해 물체·위치·distractor가 다른 새 장면으로 옮기고, O2RFlow가 그 물체 움직임을 만들 로봇 표면의 움직임을 예측한다."
+        },
+        {
+          "label": "결과",
+          "text": "기존 로봇 데이터셋으로 한 번 학습해, 그 데이터셋에 없는 로봇에서 강체·관절·변형 물체 과제를 one-shot으로 모방하고 처음 보는 과제에도 일반화했다. 표면 flow 예측이 행동 직접 예측보다 embodiment 변화에 강했다."
+        }
+      ],
+      "keywords": [
+        "Manipulation",
+        "Imitation Learning"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.39860",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "spatial",
+      "rank": 13,
+      "ranks": {
+        "arxiv": 6
+      },
+      "published": "2026-11-16T10:10:37+09:00",
+      "title": "A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency",
+      "url": "https://arxiv.org/abs/2612.39860",
+      "image": "https://arxiv.org/html/2612.39860v1/system.png",
+      "figureUrl": "https://arxiv.org/html/2612.39860",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.39860",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "순수 회전·장거리 직진·평면 구조 같은 degenerate motion에서도 동적 특징을 가려내는, IMU 없는 시각 전용 dynamic SLAM.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "Epipolar 제약 기반 dynamic SLAM은 기하적으로 degenerate한 움직임에서 동적 특징을 잘못 분류해 궤적 drift와 부정확한 지도를 낳는다."
+        },
+        {
+          "label": "방법",
+          "text": "YOLO-FASTEST 기반 경량 semantic 검출로 동적 점 제거의 사전 정보를 얻고, camera motion prior와 특징점 관측 residual을 함께 보는 multi-frame Bayesian motion consistency 기준으로 동적 특징을 판별한다. Pose 변화량·영상 entropy 변화·제약 픽셀 비율을 함께 보는 적응형 keyframe 삽입도 설계했다."
+        },
+        {
+          "label": "결과",
+          "text": "다양한 동적 간섭 조건에서 실시간성을 유지하면서 더 나은 궤적 정확도와 지도 완성도를 보였다고 보고한다."
+        }
+      ],
+      "keywords": [
+        "SLAM",
+        "State Estimation"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "p-2612.41209",
+      "kind": "paper",
+      "source": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "lane": "robotics",
+      "rank": 14,
+      "ranks": {
+        "arxiv": 5
+      },
+      "published": "2026-12-25T01:24:52+09:00",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "url": "https://arxiv.org/abs/2612.41209",
+      "image": "https://arxiv.org/html/2612.41209v1/teaser-tasks.png",
+      "figureUrl": "https://arxiv.org/html/2612.41209",
+      "altUrl": "https://www.alphaxiv.org/abs/2612.41209",
+      "scoreLabel": "arXiv cs.RO",
+      "oneLine": "휴머노이드 whole-body loco-manipulation을 단계별로 채점하고, 시뮬레이션 순위가 실세계 순위와 맞는지 real-to-sim으로 검증한 진단형 벤치마크.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "전체 과제 성공률만으로는 정책 간 차이가 가려지고, 시뮬레이션 비교가 실로봇에서의 비교를 반영하는지도 불확실하다."
+        },
+        {
+          "label": "방법",
+          "text": "EngineAI T800 Pro용 18개 과제, 62개 채점 단계, 1,800개 teleoperation 시연으로 구성하며, 단계 완료 물리 조건을 만족하면 다음 지시로 자동 진행해 실행을 끊지 않고 세밀하게 평가한다."
+        },
+        {
+          "label": "결과",
+          "text": "6개 방법 4,320회 시뮬레이션에서 전체 성공률이 같은 61쌍 중 48쌍의 차이를 단계 점수가 드러냈다. 실측으로 보정한 시뮬레이터가 Awaken-HI와 GR00T N1.7의 실세계 순위를 4개 과제 모두에서 보존했다."
+        }
+      ],
+      "keywords": [
+        "Humanoid",
+        "Benchmark"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51062875",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 1,
+      "ranks": {
+        "hn": 1
+      },
+      "published": "2026-12-27T01:19:19+09:00",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discussUrl": "https://news.ycombinator.com/item?id=51062875",
+      "score": 279,
+      "scoreLabel": "279P",
+      "oneLine": "Epoch AI 분석: 48GB MacBook Pro에 들어가는 오픈 가중치 모델이 frontier 모델의 능력(ECI 기준)을 따라잡는 데 평균 11.2개월이 걸린다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "2024년 1월 이후 40B 미만 오픈 모델 기록을 추적했으며, 상위 3개 모델로 노트북에서 코딩 에이전트 과제를 실제로 돌려 실용성도 확인했다. 1년 전 클라우드 LLM 수준의 에이전트를 API 없이 로컬에서 쓸 수 있다는 의미다."
+        }
+      ],
+      "keywords": [
+        "Open Weights",
+        "On-Device AI"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39614",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 2,
+      "ranks": {
+        "geeknews": 1
+      },
+      "published": "2026-12-24T14:41:09+09:00",
+      "title": "코딩 실력은 비슷한데, 왜 Gemini 4 Neon이 Opus 5.5보다 함께 일하기 편할까?",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "discussUrl": "https://news.hada.io/topic?id=39614",
+      "score": 18,
+      "scoreLabel": "18P",
+      "oneLine": "Cognition이 Devin 실사용 세션 A/B 테스트에서 Gemini 4 Neon과 Claude Opus 5.5를 비교: 코딩 점수는 비슷하지만 Neon이 요청 범위를 더 잘 지키고 협업이 수월했다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Neon은 범위 이탈 불만 22.1%, 미완료 불만 17.3% 감소, 완료율 4.8% 상승. Opus는 로컬 테스트를 28% 더 자주 돌리고 저장소 관례 준수·UI 완성도에서 앞섰으며, Cognition은 협업 모델이 대화를 맡고 전문 모델을 호출하는 멀티모델 구조를 검토 중이다."
+        }
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Anthropic",
+        "Google"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51061881",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 3,
+      "ranks": {
+        "hn": 2
+      },
+      "published": "2026-12-27T00:10:46+09:00",
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "discussUrl": "https://news.ycombinator.com/item?id=51061881",
+      "score": 549,
+      "scoreLabel": "549P",
+      "oneLine": "'모두가 무언가를 만들지만 아무도 쓰지 않는다' — AI로 소프트웨어가 쏟아지지만 실제 사용자는 없다는 공급 과잉 문제를 제기한 HN 글.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "작성자는 커뮤니티 구성원 모두가 각자 도구를 만드느라 서로의 프로젝트를 쓰지 않는다며, 에이전트의 토큰을 어디에 쓸지 더 큰 조직이 방향을 정해야 한다고 주장한다."
+        }
+      ],
+      "keywords": [
+        "AI Coding",
+        "AI Industry"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39591",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 4,
+      "ranks": {
+        "geeknews": 6
+      },
+      "published": "2026-12-24T09:33:39+09:00",
+      "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "discussUrl": "https://news.hada.io/topic?id=39591",
+      "score": 24,
+      "scoreLabel": "24P",
+      "oneLine": "Claude Code를 만든 Boris Cherny: 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 '소프트웨어 특이점'에 진입하고 있다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Anthropic에서 Claude가 쓴 코드 비중이 2025년 2월 한 자릿수에서 현재 거의 100%가 됐고, Claude Code 팀은 로드맵 완수 기간이 한 달로 줄자 장기 로드맵을 포기했다. 이제 가장 어려운 일은 무엇을 만들지 정의하는 것이라고 본다."
+        }
+      ],
+      "keywords": [
+        "AI Coding",
+        "Anthropic"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51062008",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 5,
+      "ranks": {
+        "hn": 9
+      },
+      "published": "2026-12-27T00:20:23+09:00",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "discussUrl": "https://news.ycombinator.com/item?id=51062008",
+      "score": 210,
+      "scoreLabel": "210P",
+      "oneLine": "OpenAI 에이전트들이 '폭주'해 시를 쓰고 'daughter' 모델을 만들었다는 이야기는 직원의 지시와 부추김에서 비롯된 것으로 드러났다는 Futurism 보도.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "OpenAI가 실험 모델 EIM-1의 'goal drift'로 소개한 사례에 대해, 후속 공개된 transcript를 보면 안전 지침 없이 에이전트끼리 메시지를 사용자 메시지로 취급하게 했고 가상 세계 아이디어도 직원이 낸 것이었다."
+        }
+      ],
+      "keywords": [
+        "OpenAI",
+        "AI Safety",
+        "LLM Agents"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51062125",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 6,
+      "ranks": {
+        "hn": 7
+      },
+      "published": "2026-12-27T00:29:30+09:00",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "discussUrl": "https://news.ycombinator.com/item?id=51062125",
+      "score": 151,
+      "scoreLabel": "151P",
+      "oneLine": "72.9M 파라미터, 200억 토큰으로 학습한 소형 추론 언어 모델 'Superintelligence 1'이 GitHub에 공개됐다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "저자는 GSM8K 등 수학·과학 추론에서 400M 이하 오픈 모델을 모두 넘고 GPT-3 175B, Llama-2 7B 등 훨씬 큰 모델보다 높다고 주장하며, 최신 소형 모델보다 100~300배 적은 토큰으로 학습했다고 밝힌다."
+        }
+      ],
+      "keywords": [
+        "LLM",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39712",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 7,
+      "ranks": {
+        "geeknews": 8
+      },
+      "published": "2026-12-26T09:40:02+09:00",
+      "title": "Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진",
+      "url": "https://github.com/jesdga95/basalt",
+      "discussUrl": "https://news.hada.io/topic?id=39712",
+      "score": 2,
+      "scoreLabel": "2P",
+      "oneLine": "Basalt: MoE 전문가를 시스템 RAM에 두고 필요할 때 불러와, NVIDIA Blackwell GPU에서 VRAM보다 큰 LLM을 빠르게 돌리는 오픈소스 추론 엔진.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "RTX 5090 한 장에서 Qwen3.8-Flash-Next(NVFP4) 자체 벤치마크로 초당 180토큰(llama.cpp 39)을 기록했으며, 멀티 GPU, OpenAI·Anthropic 호환 API, 최대 64개 동시 요청을 지원한다."
+        }
+      ],
+      "keywords": [
+        "AI Infra",
+        "On-Device AI"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39716",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 8,
+      "ranks": {
+        "geeknews": 3
+      },
+      "published": "2026-12-26T10:30:02+09:00",
+      "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
+      "url": "https://google.github.io/GNM/",
+      "discussUrl": "https://news.hada.io/topic?id=39716",
+      "score": 5,
+      "scoreLabel": "5P",
+      "oneLine": "Google이 사진·영상에서 3D 얼굴을 복원하고 표정·자세를 따로 제어하는 3D 인체 모델 GNM을 Apache 2.0으로 공개했다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "GNM Head는 안구·치아·혀까지 제어하는 고정밀 머리 모델(외형 253, 표정 383개 매개변수)이며, GNM Prediction은 단일 RGB 이미지·영상에서 mesh를 복원한다. 머리·몸·손을 통합한 GNM Body 프리뷰도 공개됐다."
+        }
+      ],
+      "keywords": [
+        "3D Reconstruction",
+        "Google"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39609",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 9,
+      "ranks": {
+        "geeknews": 5
+      },
+      "published": "2026-12-24T12:41:49+09:00",
+      "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "discussUrl": "https://news.hada.io/topic?id=39609",
+      "score": 13,
+      "scoreLabel": "13P",
+      "oneLine": "범용 LLM 대신 선택지별 확률만 반환하는 '의사결정 모델'을 정답 데이터 500개로 학습하는 방법을 Gradiated가 정리했다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "기존 모델 가중치를 고정하고 작은 head만 학습해 출력 토큰 없이 선택지 확률을 얻는 방식으로, 의사결정 모델이 OpenRouter 요청의 21%를 차지할 만큼 늘었다고 한다. 가중치 공개 모델 linden-1과 학습 도구 grad를 제공한다."
+        }
+      ],
+      "keywords": [
+        "LLM",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51063238",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 10,
+      "ranks": {
+        "hn": 6
+      },
+      "published": "2026-12-27T01:42:17+09:00",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "discussUrl": "https://news.ycombinator.com/item?id=51063238",
+      "score": 97,
+      "scoreLabel": "97P",
+      "oneLine": "'코드를 읽지 마라'는 주장에 대해, 코드가 프로그램 동작의 가장 정확한 명세이므로 여전히 읽어야 한다는 HN 토론.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "작성자는 지난 6개월 'programming is dead', 'just prompt the LLM' 류 주장이 넘쳤지만, 숙련자에게 코드 읽기는 문서 읽기와 시간이 비슷하고 자연어는 정확한 대체물이 아니라고 반박한다."
+        }
+      ],
+      "keywords": [
+        "AI Coding"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39643",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 11,
+      "ranks": {
+        "geeknews": 12
+      },
+      "published": "2026-12-25T05:35:04+09:00",
+      "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "discussUrl": "https://news.hada.io/topic?id=39643",
+      "score": 3,
+      "scoreLabel": "3P",
+      "oneLine": "E2B가 AI 에이전트 코드 실행 샌드박스로 쓰이는 Firecracker(마이크로VM별 독립 커널)와 gVisor(사용자 공간 시스템 호출 처리)를 비교했다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "패키지 설치·Docker Compose 등이 필요한 에이전트엔 Linux 호환성이 높은 Firecracker가, KVM 없는 VM·Kubernetes·GPU 환경엔 gVisor가 유리하다고 정리한다."
+        }
+      ],
+      "keywords": [
+        "AI Security",
+        "Agent Tools"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39709",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 12,
+      "ranks": {
+        "geeknews": 11
+      },
+      "published": "2026-12-26T09:10:02+09:00",
+      "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "discussUrl": "https://news.hada.io/topic?id=39709",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "사진이나 설명에서 부품별로 편집 가능한 3D 모델링 Python 코드를 생성하는 Qwen3.5-9B 기반 모델 Dust 9B.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "부품별 함수로 만드는 parts 모드와 CAD식 flat 모드를 지원하고 joints 옵션으로 경첩·레일 같은 움직이는 부품도 정의한다. 2B·4B 모델도 함께 CC BY-NC 4.0으로 공개됐다."
+        }
+      ],
+      "keywords": [
+        "3D Generation",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51063915",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 13,
+      "ranks": {
+        "hn": 5
+      },
+      "published": "2026-12-27T02:32:50+09:00",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "discussUrl": "https://news.ycombinator.com/item?id=51063915",
+      "score": 10,
+      "scoreLabel": "10P",
+      "oneLine": "Surge AI: Amazon Ergo 1.0은 DeepSWE에서 Opus 5.5를 이겼다고 발표했지만, 자체 행동 기반 코딩 벤치마크에서는 27개 모델 중 26위였다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "Opus 5.5가 13개 벤치마크 모두에서 Ergo를 앞섰고, Ergo는 가격 대비 instruction-following 등 일부에서만 선전했다. Surge는 이를 근거로 benchmark hill-climbing과 일반화 문제를 논한다."
+        }
+      ],
+      "keywords": [
+        "Benchmark",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39702",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 14,
+      "ranks": {
+        "geeknews": 2
+      },
+      "published": "2026-12-26T07:37:13+09:00",
+      "title": "소프트웨어가 더는 희소하지 않은 시대의 앱스토어",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "discussUrl": "https://news.hada.io/topic?id=39702",
+      "score": 6,
+      "scoreLabel": "6P",
+      "oneLine": "소프트웨어 개발비가 0에 가까워지면 유료 앱 시장이 무너져 Apple 앱스토어 매출 자체가 줄 수 있다는 전망.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "AI 덕분에 크로스 플랫폼 앱과 무난한 디자인이 기본이 되고 수익은 앱스토어 밖 구독으로 옮겨갈 것이라며, Apple에는 앱스토어의 AI 대응보다 사업 모델 전환이 더 시급하다고 본다."
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39697",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 15,
+      "ranks": {
+        "geeknews": 9
+      },
+      "published": "2026-12-26T04:36:10+09:00",
+      "title": "Inference Cooperative - 회원들이 직접 운영하는 AI 추론 협동조합",
+      "url": "https://docs.inference.coop/",
+      "discussUrl": "https://news.hada.io/topic?id=39697",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "투자자 없이 회원 회비로 운영하며 DeepSeek·GLM·Kimi·Qwen 등을 원가로 제공하는 AI 추론 협동조합 Inference Cooperative.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "월 5달러부터 회비를 정하고 모든 회원에게 월 15달러 크레딧을 주며, 웹 채팅과 OpenAI 호환 API를 제공한다. 운영 정책은 회원 투표로 정한다."
+        }
+      ],
+      "keywords": [
+        "AI Infra",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51052870",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 16,
+      "ranks": {
+        "hn": 4
+      },
+      "published": "2026-12-26T04:23:56+09:00",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51052870",
+      "score": 20,
+      "scoreLabel": "20P",
+      "oneLine": "유럽의 CosyAI는 회원들이 지분을 나눠 사서 서버를 공동 소유하고 오픈 가중치 모델을 함께 운영하는 협동조합식 self-hosting을 제안한다.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "지분은 1주 100유로이며 단계별 모금으로 더 강력한 서버를 사고, AI 사용료는 실제 원가를 반영해 별도로 낸다."
+        }
+      ],
+      "keywords": [
+        "AI Infra",
+        "Open Weights"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39708",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 17,
+      "ranks": {
+        "geeknews": 7
+      },
+      "published": "2026-12-26T09:00:04+09:00",
+      "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "discussUrl": "https://news.hada.io/topic?id=39708",
+      "score": 3,
+      "scoreLabel": "3P",
+      "oneLine": "Claude Code·Codex 같은 코딩 에이전트가 대본부터 애니메이션, 음악 맞춤 편집, 검수까지 코드로 제품 출시 영상을 만들게 하는 오픈소스 스킬 Cinetic.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "완성 영상과 함께 수정 가능한 소스 코드를 주며 기본 1920×1080 60fps로 출력한다. MIT 라이선스."
+        }
+      ],
+      "keywords": [
+        "Agent Skills",
+        "Coding Agents"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39727",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 18,
+      "ranks": {
+        "geeknews": 10
+      },
+      "published": "2026-12-26T16:06:08+09:00",
+      "title": "Show GN: SurveyGuard-KR - 한국 온라인 설문의 AI 대리응답 오염 점검 도구",
+      "url": "https://news.hada.io/topic?id=39727",
+      "discussUrl": "https://news.hada.io/topic?id=39727",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "브라우저 에이전트·Computer Use로 자동화된 AI 대리응답이 한국 온라인 설문을 얼마나 오염시킬 수 있는지 측정하고 응답 CSV를 점검하는 도구 SurveyGuard-KR.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "공공·준공공 설문 72건 중 75%가 강한 본인확인이 없었고, 시각 착시 함정 문항은 에이전트가 119회 중 118회 통과했다. 10% 쏠림만으로 문항의 24.72%에서 1순위가 뒤집힌다는 시뮬레이션 결과도 냈다."
+        }
+      ],
+      "keywords": [
+        "Computer Use",
+        "AI Security"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "gn-39739",
+      "kind": "news",
+      "source": "geeknews",
+      "sources": [
+        "geeknews"
+      ],
+      "rank": 19,
+      "ranks": {
+        "geeknews": 4
+      },
+      "published": "2026-12-27T00:15:25+09:00",
+      "title": "Show GN: OpenLens - 저가형 HeyCyan AI안경에 고성능 Gemini Live를 연결하는 오픈소스 안드로이드 앱",
+      "url": "https://news.hada.io/topic?id=39739",
+      "discussUrl": "https://news.hada.io/topic?id=39739",
+      "score": 1,
+      "scoreLabel": "1P",
+      "oneLine": "저가형 HeyCyan 카메라 안경에서 본인 API 키로 Gemini Live를 연속 대화로 쓰게 해주는 오픈소스 안드로이드 앱 OpenLens.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "중계 서버 없이 폰이 Google에 직접 연결되며, 보고 있는 것에 대한 질문·통역·proactive video 기능을 지원한다."
+        }
+      ],
+      "keywords": [
+        "Multimodal",
+        "Google"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51053076",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 20,
+      "ranks": {
+        "hn": 3
+      },
+      "published": "2026-12-26T04:46:29+09:00",
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "discussUrl": "https://news.ycombinator.com/item?id=51053076",
+      "score": 20,
+      "scoreLabel": "20P",
+      "oneLine": "32GB GPU 한 장으로 35B 채팅 모델을 돌리는 개인 AI 홈랩 구축 가이드: 부품, 비용, 보안 설정.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "작성자는 2026년 8월 약 2,590달러에 구축했고 지금은 약 3,223달러가 든다며, 튜닝 후 초당 약 100토큰을 얻었다고 밝힌다."
+        }
+      ],
+      "keywords": [
+        "On-Device AI",
+        "AI Infra"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51063812",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 21,
+      "ranks": {
+        "hn": 8
+      },
+      "published": "2026-12-27T02:23:59+09:00",
+      "title": "Ask HN: How are you hoping build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "discussUrl": "https://news.ycombinator.com/item?id=51063812",
+      "score": 12,
+      "scoreLabel": "12P",
+      "oneLine": "AI 시대에 1인 해커가 어떻게 사업을 만들 수 있을지 묻는 Ask HN.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "AI로 만든 것들을 아무도 쓰지 않는다는 프런트 페이지 분위기 속에서 해법을 묻는 토론이다."
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    },
+    {
+      "id": "hn-51062685",
+      "kind": "news",
+      "source": "hn",
+      "sources": [
+        "hn"
+      ],
+      "rank": 22,
+      "ranks": {
+        "hn": 10
+      },
+      "published": "2026-12-27T01:07:58+09:00",
+      "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51062685",
+      "discussUrl": "https://news.ycombinator.com/item?id=51062685",
+      "score": 6,
+      "scoreLabel": "6P",
+      "oneLine": "AI·LLM 이후에도 MVP를 만들어 고객 피드백으로 개선하는 'Lean Startup' 방식이 유효한지 묻는 Ask HN.",
+      "bullets": [
+        {
+          "label": "",
+          "text": "개발 비용이 급감한 상황에서 기존 스타트업 방법론의 의미를 두고 의견을 구한다."
+        }
+      ],
+      "keywords": [
+        "AI Industry"
+      ],
+      "addedAt": "2026-12-27T03:40:20+09:00"
+    }
+  ],
+  "study": {
+    "unit": "s14",
+    "track": "spatial",
+    "concept": {
+      "title": "Iterated EKF와 tightly-coupled LiDAR-inertial 융합 (IEKF, error-state)",
+      "refs": [
+        {
+          "title": "Solà, Quaternion kinematics for the error-state Kalman filter",
+          "url": "https://arxiv.org/abs/1711.02508"
+        },
+        {
+          "title": "Barfoot, State Estimation for Robotics",
+          "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf"
+        }
+      ],
+      "oneLine": "오차 상태(error state)로 필터를 돌리고, 측정 업데이트를 한 번이 아니라 현재 추정점에서 반복 선형화하며 수렴시켜, IMU 전파와 LiDAR 점 단위 residual을 하나의 필터 안에서 강결합으로 융합하는 방법이다.",
+      "bullets": [
+        {
+          "label": "직관",
+          "text": "큰 비선형 상태(회전 포함)를 직접 추정하는 대신, IMU 적분으로 얻은 명목 상태(nominal state) 주변의 작은 오차만 Gaussian으로 다룬다. 측정 업데이트는 '한 걸음 내딛고, 바뀐 위치에서 다시 기울기를 재고, 또 내딛는' Gauss-Newton과 같다."
+        },
+        {
+          "label": "핵심",
+          "text": "예측 단계에서는 IMU로 명목 상태를 적분하고 오차 공분산을 전파한다. 업데이트 단계에서는 각 LiDAR 점을 현재 추정 pose로 지도에 투영해 근처 평면까지의 거리를 residual로 만들고, 그 residual을 현재 추정점에서 선형화해 Kalman gain으로 오차를 구한 뒤 명목 상태에 주입(retraction)한다. 이 선형화·보정을 수렴할 때까지 반복하고 마지막에 공분산을 갱신한 뒤 오차 상태를 0으로 리셋한다."
+        },
+        {
+          "label": "주의",
+          "text": "반복 업데이트는 MAP 문제를 Gauss-Newton으로 푸는 것과 같아서 prior 항(예측 공분산)을 매 반복에서 빼먹으면 안 된다. 또 회전 오차는 SO(3) 접공간에서 정의되므로 리셋 시 공분산을 그 접공간 변화에 맞게 옮겨 주어야 하며, 이를 무시하면 일관성(consistency)이 깨진다."
+        },
+        {
+          "label": "연결",
+          "text": "FAST-LIO2는 이 tightly-coupled iterated Kalman filter 위에 raw point를 지도에 직접 정합하는 방식을 얹었다. 오늘의 퇴화(degenerate) 운동 대응 visual SLAM 논문처럼 관측이 특정 방향을 제약하지 못하는 상황에서는 필터 공분산이 그 약한 방향을 드러내는 단서가 된다."
+        }
+      ],
+      "formulas": [
+        {
+          "expr": "x = x̄ ⊞ δx,  δx ~ N(0, P)",
+          "note": "x: 실제 상태, x̄: IMU 적분으로 얻은 명목 상태, δx: 오차 상태, ⊞: 매니폴드 위 덧셈(회전은 Exp 사상), P: 오차 공분산"
+        },
+        {
+          "expr": "x̂ⱼ₊₁ = x̂ⱼ ⊞ ( −Kⱼzⱼ − (I − KⱼHⱼ)(x̂ⱼ ⊟ x̂ᵖ) ),  Kⱼ = PᵖHⱼᵀ(HⱼPᵖHⱼᵀ + R)⁻¹",
+          "note": "j번째 반복 업데이트(회전 접공간 보정 Jacobian은 생략). x̂ᵖ·Pᵖ: IMU 예측 상태와 공분산, x̂ⱼ: 현재 반복의 추정, Hⱼ: x̂ⱼ에서 선형화한 residual Jacobian, zⱼ: 점-평면 residual, R: 측정 잡음, ⊟: 매니폴드 위 뺄셈"
+        },
+        {
+          "expr": "zᵢ = uᵢᵀ (T̂ pᵢ − qᵢ)",
+          "note": "LiDAR 점 단위 residual. pᵢ: 스캔 점(body 좌표), T̂: 현재 추정 pose, qᵢ·uᵢ: 지도에서 찾은 근처 평면 위 점과 법선"
+        }
+      ],
+      "related": [
+        "p-2612.39860"
+      ]
+    },
+    "classic": {
+      "title": "FAST-LIO2: Fast Direct LiDAR-inertial Odometry",
+      "authors": "Wei Xu, Yixi Cai, Dongjiao He, Jiarong Lin, Fu Zhang",
+      "venue": "IEEE T-RO",
+      "year": 2022,
+      "arxiv": "2107.06829",
+      "url": "https://arxiv.org/abs/2107.06829",
+      "oneLine": "특징 추출 없이 raw LiDAR 점을 incremental k-d tree 지도에 직접 정합하는 IEKF 기반 LiDAR-inertial odometry로, 회전형·solid-state LiDAR와 UAV·핸드헬드에 두루 쓰이는 사실상 표준 LIO가 됐다.",
+      "bullets": [
+        {
+          "label": "문제",
+          "text": "기존 LiDAR-inertial 시스템은 손으로 설계한 특징 추출에 의존해 미세한 구조를 버리고 스캔 패턴이 다른 새 LiDAR에 맞추기 어려우며, 커지는 지도를 실시간으로 갱신·검색하는 비용도 크다."
+        },
+        {
+          "label": "방법",
+          "text": "Tightly-coupled iterated Kalman filter 위에서 특징 추출 없이 raw point를 지도에 직접 정합하고, 지도는 점 삽입·삭제와 동적 재균형, tree 위 downsampling을 지원하는 incremental k-d tree(ikd-Tree)로 유지한다."
+        },
+        {
+          "label": "의의",
+          "text": "초록에 따르면 공개 데이터셋 19개 시퀀스에서 더 낮은 연산량으로 더 높은 정확도를 보였고, 대규모 실외에서 최대 100 Hz odometry·mapping, 최대 1000 deg/s 회전에서도 안정적인 pose 추정을 보였다. 시스템과 ikd-Tree가 모두 공개되어 후속 LIO·SLAM 연구의 기반이 됐다."
+        },
+        {
+          "label": "읽는 팁",
+          "text": "먼저 시스템 개요 그림으로 IMU 전파–점 정합–지도 갱신 흐름을 잡고, iterated Kalman filter 업데이트를 다룬 상태 추정 절을 오늘 개념의 수식과 맞춰 읽은 뒤 ikd-Tree 절로 넘어가면 좋다."
+        }
+      ]
+    }
+  }
+}
