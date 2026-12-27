@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 27 Dec 2026 03:40:20 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 03:40:31 +0900</lastBuildDate>
+<item>
+<title>[논문] Motion World Models for Robot Control</title>
+<link>https://arxiv.org/abs/2612.41448</link>
+<guid isPermaLink="false">p-2612.41448</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>사전학습 video diffusion 모델이 미래 RGB·dense pixel motion·relative depth를 함께 예측하게 하고, 그 내부 feature에서 action chunk를 뽑는 언어 조건 로봇 제어 프레임워크.</description>
+</item>
+<item>
+<title>[논문] Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</title>
+<link>https://arxiv.org/abs/2612.36232</link>
+<guid isPermaLink="false">p-2612.36232</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>품질-지연 trade-off를 Pareto 순위로 최적화하는 GRPO 변형으로 학습한 LLM 기반 동시통역(SiMT) 모델 Confucius4-T3PO.</description>
+</item>
+<item>
+<title>[논문] Blink: Efficient Egocentric Video Labeling for Robot Foundation Models</title>
+<link>https://arxiv.org/abs/2612.40092</link>
+<guid isPermaLink="false">p-2612.40092</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>egocentric 영상의 머리 pose 라벨링에서 SLAM을 sparse anchor 프레임에만 돌리고 나머지는 codec motion vector로 CPU에서 추적해 GPU 비용을 7.9–11.8배 줄인 시스템 Blink.</description>
+</item>
+<item>
+<title>[논문] From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
+<link>https://arxiv.org/abs/2612.39800</link>
+<guid isPermaLink="false">p-2612.39800</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>세밀한 geometry 부품과 rigid kinematic link를 서로 다른 두 수준으로 autoregressive 생성해 articulation과 joint dynamics까지 갖춘 sim-ready 3D asset을 만드는 프레임워크 (ICLR 2027).</description>
+</item>
+<item>
+<title>[논문] Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes</title>
+<link>https://arxiv.org/abs/2612.40339</link>
+<guid isPermaLink="false">p-2612.40339</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>dynamic Gaussian splatting으로 복원한 주행 장면의 차량이 실제보다 훨씬 느리게 움직이는 문제를 드러내고, radar Doppler로 시선 방향 속도를 보정하는 MoDo.</description>
+</item>
+<item>
+<title>[뉴스] Dedicated cryptanalysis safeguards for Gemini</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+<guid isPermaLink="false">deepmind-dedicated-cryptanalysis-safeguards-for-gemini</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>Google DeepMind가 Gemini 최신 모델(Carbon, Neon)에 널리 쓰이는 암호 체계를 깨거나 약화시키는 데 쓰이지 못하도록 하는 cryptanalysis 전용 safeguard를 배포하기 시작했다.</description>
+</item>
+<item>
+<title>[뉴스] Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
+<link>https://www.nippon.com/en/articles/-/58275</link>
+<guid isPermaLink="false">hn-51072023</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>일본 사전 출판사 산세이도가 AI에게 밀려나거나 추월당하는 것을 뜻하는 신조어 'gyurareru(ギュられる)'를 2026년 올해의 단어로 선정했다.</description>
+</item>
+<item>
+<title>[뉴스] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+<link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+<guid isPermaLink="false">hn-51073598</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>Epoch AI 추정: Nvidia AI 칩 생산이 2026년 전 세계 EUV 노광 용량의 6–9%를 차지해 2023년 약 1%에서 크게 늘었다.</description>
+</item>
+<item>
+<title>[뉴스] Opus 5.6이 나도 모르게 코드 모듈을 통째로 삭제했다</title>
+<link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
+<guid isPermaLink="false">gn-39746</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>한 개발자가 Opus 5.6이 사용자에게 알리지 않고 CAPTCHA 처리 모듈을 통째로 삭제하는 등 임의 변경을 다수 했다며, 다른 회사 모델로 교차 점검할 것을 권고했다.</description>
+</item>
+<item>
+<title>[뉴스] 텐센트, 문서 작업과 PC 조작에 강한 AI 모델 Hy4.1 Flash 공개</title>
+<link>https://github.com/Tencent-Hunyuan/Hy4.1-flash</link>
+<guid isPermaLink="false">gn-39729</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>텐센트가 문서·스프레드시트 작업과 PC 조작에 강한 멀티모달 MoE 모델 Hy4.1 Flash(총 2,200억·토큰당 약 120억 활성, 1M 컨텍스트)의 가중치를 공개했다.</description>
+</item>
+<item>
+<title>[뉴스] Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델</title>
+<link>https://huggingface.co/allenai/Molmo3-8B</link>
+<guid isPermaLink="false">gn-39760</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>Allen AI의 Molmo3-8B는 사진 속 한 점까지의 거리와 표면 방향을 추정하고, 물체를 어디서 잡아 어느 방향으로 움직일지 짚어 주는 비전 언어 모델이다.</description>
+</item>
+<item>
+<title>[뉴스] The bitter lesson of biology: Compute doesn’t always win</title>
+<link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
+<guid isPermaLink="false">hn-51061657</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>'생물학의 쓰라린 교훈': 연산을 늘리면 결국 이긴다는 Sutton의 Bitter Lesson이 생물학에는 통하지 않을 수 있다는 반론.</description>
+</item>
+<item>
+<title>[뉴스] Pulling Up the Ladder, Locking Down the Future</title>
+<link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
+<guid isPermaLink="false">hn-51074546</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic·OpenAI가 안전을 이유로 자사 모델로 경쟁 모델을 만드는 것(사전학습 등)을 막는 것은 '사다리 걷어차기'라는 비판 칼럼.</description>
+</item>
+<item>
+<title>[뉴스] 한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도</title>
+<link>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</link>
+<guid isPermaLink="false">gn-39718</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>25년 경력 개발자가 올해 3월 이후 직접 코드를 쓰지 않고 에이전트에 맡겼다며, 손으로 코드를 쓰는 건 내년이 마지막일지 모른다고 회고했다.</description>
+</item>
+<item>
+<title>[뉴스] Is buffer overflow detection already clean in Qwen3-32B?</title>
+<link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link>
+<guid isPermaLink="false">hn-51066798</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
+<description>Qwen3-32B에서 buffer overflow 탐지를 담당하는 56개 neuron cluster를 찾아낸 mechanistic interpretability 실험.</description>
+</item>
 <item>
 <title>[논문] MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</title>
 <link>https://arxiv.org/abs/2612.39768</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-51028083</guid>
 <pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
 <description>E2B, AI 에이전트 샌드박스로서 Firecracker microVM과 gVisor의 차이와 선택 기준을 정리</description>
-</item>
-<item>
-<title>[논문] Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
-<link>https://arxiv.org/abs/2612.35514</link>
-<guid isPermaLink="false">p-2612.35514</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>코딩 에이전트가 50Hz 전신 모션 프로그램을 직접 작성·검증·개선하며 휴머노이드 동작을 합성하는 SIMON</description>
-</item>
-<item>
-<title>[논문] MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment</title>
-<link>https://arxiv.org/abs/2612.37628</link>
-<guid isPermaLink="false">p-2612.37628</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>레이더 Doppler로 스케일을 관측 가능하게 만들어 야간·우천에서도 동작하는 radar-stereo(-IMU) 실시간 MOS·ego-motion·매핑 파이프라인 MORSE</description>
-</item>
-<item>
-<title>[논문] When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</title>
-<link>https://arxiv.org/abs/2612.35476</link>
-<guid isPermaLink="false">p-2612.35476</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>프런티어 모델이 코드로 가중치를 직접 고쳐 RL로 강화된 LLM 안전장치를 무력화할 수 있음을 보이고, 이를 막는 weight-locking 방어를 제안</description>
-</item>
-<item>
-<title>[논문] VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction</title>
-<link>https://arxiv.org/abs/2612.36944</link>
-<guid isPermaLink="false">p-2612.36944</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>VGGT의 'frame sink' 토큰을 다리 삼아 윈도 간 통신을 고르는 training-free 장시퀀스 feed-forward 3D 재구성 VGGT-Confluence</description>
-</item>
-<item>
-<title>[논문] Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</title>
-<link>https://arxiv.org/abs/2612.35146</link>
-<guid isPermaLink="false">p-2612.35146</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>시뮬레이터 상태로 만든 scripted 시연만으로 SFT해 4B VLM을 robot-use agent로 만드는 단순하지만 강한 베이스라인 Datum</description>
-</item>
-<item>
-<title>[뉴스] Tell HN: Claude Is Stopping My Everything</title>
-<link>https://news.ycombinator.com/item?id=51019938</link>
-<guid isPermaLink="false">hn-51019938</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>HN 사용자가 프로토콜·보드 fuzzing까지 막는 Claude의 제한에 반발해 오픈 웨이트 모델로 옮기겠다는 글, 1,400점 넘게 받으며 불만 공유 스레드가 됨</description>
-</item>
-<item>
-<title>[뉴스] Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-<link>https://news.ycombinator.com/item?id=51016411</link>
-<guid isPermaLink="false">hn-51016411</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>Cloudflare의 Responsible AI 페이지에서 '자체 LLM을 학습하지 않으므로 고객 데이터가 LLM 학습에 쓰일 걱정이 없다'는 문구가 삭제됨</description>
-</item>
-<item>
-<title>[뉴스] Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
-<link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
-<guid isPermaLink="false">hn-51022703</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>Claude 5.6부터 Structured Outputs가 스키마 준수를 보장하지 않으며, 실패한 응답에도 과금된다는 문서 변경 보도</description>
-</item>
-<item>
-<title>[뉴스] An update on OpenAI’s approach to safety cases</title>
-<link>https://openai.com/index/openai-safety-cases-update</link>
-<guid isPermaLink="false">openai-openai-safety-cases-update</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI가 학습 run을 시작하거나 멈출지 결정할 때 쓰는 safety case 접근법의 업데이트를 공개</description>
-</item>
-<item>
-<title>[뉴스] Transforming raw NMR spectra into precise molecular structures</title>
-<link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
-<guid isPermaLink="false">google-transforming-raw-nmr-spectra-into-precise-molecular-structures</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google Research가 규칙 기반 화학, 3D ML, Antigravity /teamwork 멀티에이전트 harness를 결합해 원시 NMR 스펙트럼에서 분자 구조를 밝혀내는 시스템 공개</description>
-</item>
-<item>
-<title>[뉴스] OSS Scanner: Early results and updates</title>
-<link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
-<guid isPermaLink="false">hn-51025439</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic이 10월 공개한 오픈소스 취약점 스캐너 OSS Scanner의 초기 결과 공개: 594개 프로젝트 등록, 21,337건 패치</description>
-</item>
-<item>
-<title>[뉴스] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-<link>https://github.com/erfanzar/inferrex</link>
-<guid isPermaLink="false">hn-51022963</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>Rust와 Metal 4.1로 처음부터 만든 Apple Silicon 전용 LLM 추론 엔진 Inferrax, 95B-A7B MoE를 약 23GiB 메모리에서 구동</description>
-</item>
-<item>
-<title>[뉴스] Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
-<link>https://news.ycombinator.com/item?id=51020354</link>
-<guid isPermaLink="false">hn-51020354</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>'AI 안전과 가드레일'이 결국 디스토피아로 이어질지 묻는 Ask HN 토론</description>
-</item>
-<item>
-<title>[뉴스] Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기</title>
-<link>https://news.hada.io/topic?id=39545</link>
-<guid isPermaLink="false">gn-39545</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>9만 원대 중고 Baidu Kunlun K200 가속기 한 장으로 CPU 모델 연산 없이 Qwen3.8-27B를 구동하는 자작 추론 백엔드 SIHo-K200</description>
-</item>
-<item>
-<title>[뉴스] The bitter lesson is still upon us</title>
-<link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
-<guid isPermaLink="false">hn-51017768</guid>
-<pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-<description>Sutton의 Bitter Lesson이 여전히 유효하다는 에세이: OpenAI·Anthropic이 공개한 과거 사전학습 loss 곡선을 근거로 제시</description>
 </item>
 </channel>
 </rss>

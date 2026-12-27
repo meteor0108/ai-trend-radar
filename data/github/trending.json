@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:40:42+09:00",
+  "updated": "2026-12-28T03:40:28+09:00",
   "repos": [
     {
       "id": "gh-thysrael-horizon",
@@ -7,15 +7,15 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 19331,
+      "stars": 20773,
       "periods": {
         "daily": {
           "rank": 1,
-          "gained": 1295
+          "gained": 1578
         },
         "weekly": {
-          "rank": 9,
-          "gained": 2685
+          "rank": 4,
+          "gained": 2691
         }
       },
       "created": "2026-02-20T17:22:45+09:00",
@@ -35,11 +35,11 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 7897,
+      "stars": 8798,
       "periods": {
         "daily": {
           "rank": 2,
-          "gained": 519
+          "gained": 770
         }
       },
       "created": "2026-04-24T05:52:52+09:00",
@@ -54,176 +54,27 @@
       ]
     },
     {
-      "id": "gh-nextlevelbuilder-ui-ux-pro-max-skill",
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "id": "gh-panniantong-agent-reach",
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 172730,
+      "stars": 126359,
       "periods": {
         "daily": {
           "rank": 3,
-          "gained": 1280
+          "gained": 1925
         }
       },
-      "created": "2025-11-30T20:36:31+09:00",
-      "oneLine": "여러 플랫폼·프레임워크에서 전문적인 UI/UX를 만들도록 디자인 지식을 제공하는 AI 스킬",
+      "created": "2026-02-24T11:10:24+09:00",
+      "oneLine": "AI 에이전트가 샤오훙수·B站·YouTube·Reddit·Twitter 등의 콘텐츠를 제목 수준을 넘어 읽고 검색하게 해 주는 도구",
       "bullets": [
-        "코딩 에이전트가 UI를 설계할 때 참고할 디자인 지식을 스킬 형태로 제공하며, README는 13개 언어로 제공"
-      ],
-      "keywords": [
-        "Agent Skills",
-        "AI Coding"
-      ]
-    },
-    {
-      "id": "gh-kalil0321-reverse-api-engineer",
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 12580,
-      "periods": {
-        "daily": {
-          "rank": 4,
-          "gained": 1377
-        },
-        "weekly": {
-          "rank": 3,
-          "gained": 4978
-        }
-      },
-      "created": "2025-12-23T23:04:45+09:00",
-      "oneLine": "웹사이트의 네트워크 트래픽을 분석해 타입이 지정된 API 클라이언트를 자동 생성하는 도구",
-      "bullets": [
-        "사람이나 AI 에이전트가 브라우저로 사이트를 방문하면 트래픽을 HAR 파일로 캡처하고, 설정한 모델이 이를 읽어 Python·TypeScript·Go 등 10개 언어로 동작하는 클라이언트를 작성",
-        "Claude Code, Codex, Cursor 등과 함께 사용 가능"
-      ],
-      "keywords": [
-        "Coding Agents",
-        "Agent Tools"
-      ]
-    },
-    {
-      "id": "gh-anthropics-claude-code-action",
-      "repo": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "language": "TypeScript",
-      "stars": 10946,
-      "periods": {
-        "daily": {
-          "rank": 5,
-          "gained": 251
-        }
-      },
-      "created": "2025-05-20T00:26:50+09:00",
-      "oneLine": "GitHub PR과 이슈에서 질문에 답하고 코드 변경을 구현하는 범용 Claude Code GitHub Action",
-      "bullets": [
-        "@claude 멘션, 이슈 할당, 명시적 프롬프트 자동화 등 워크플로 맥락에 따라 실행 모드를 자동 선택",
-        "Anthropic API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry 인증 지원"
-      ],
-      "keywords": [
-        "Coding Agents",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "gh-thesysdev-openui",
-      "repo": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars": 26627,
-      "periods": {
-        "daily": {
-          "rank": 6,
-          "gained": 910
-        },
-        "monthly": {
-          "rank": 14,
-          "gained": 10163
-        }
-      },
-      "created": "2024-12-02T19:40:06+09:00",
-      "oneLine": "모델이 생성하는 UI를 위한 개방형 표준이자 스트리밍 우선 언어 OpenUI Lang 기반 생성형 UI 프레임워크",
-      "bullets": [
-        "컴포넌트를 정의하면 프롬프트 지침을 생성하고, 모델이 스트리밍하는 대로 구조화된 UI를 렌더링하며 JSON보다 토큰을 최대 67% 적게 사용",
-        "React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose 런타임과 Slack·Teams·Discord 등 메신저 렌더링 지원"
-      ],
-      "keywords": [
-        "Generative UI",
-        "Agent Tools"
-      ]
-    },
-    {
-      "id": "gh-alibaba-open-code-review",
-      "repo": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 61767,
-      "periods": {
-        "daily": {
-          "rank": 7,
-          "gained": 437
-        }
-      },
-      "created": "2026-05-18T11:16:36+09:00",
-      "oneLine": "Alibaba가 공개한, 결정적 분석과 LLM 에이전트를 결합한 코드 리뷰 도구 OpenCodeReview",
-      "bullets": [
-        "Git diff를 읽어 변경 파일을 설정한 LLM 에이전트에 보내고, 에이전트가 전체 파일과 코드베이스를 탐색해 줄 단위 리뷰 코멘트를 생성",
-        "diff가 없는 디렉터리도 ocr scan으로 전체 파일 감사 가능"
-      ],
-      "keywords": [
-        "AI Coding"
-      ]
-    },
-    {
-      "id": "gh-google-gemini-demolab",
-      "repo": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars": 10681,
-      "periods": {
-        "daily": {
-          "rank": 8,
-          "gained": 736
-        }
-      },
-      "created": "2026-10-20T19:05:59+09:00",
-      "oneLine": "Gemini 팀이 만들고 검증한 크리에이티브·프론트엔드·실험용 에이전트 스킬 모음",
-      "bullets": [
-        "Gemini 모델 데모를 만들고 재현하는 데 쓴 스킬, 프롬프트, 스크립트를 담음",
-        "병렬 서브에이전트로 출처를 검증하며 인용 보고서를 쓰는 deep-research, 웹 앱을 설계·구현하는 gemini-frontend-design 등의 스킬 포함"
-      ],
-      "keywords": [
-        "Agent Skills",
-        "Google"
-      ]
-    },
-    {
-      "id": "gh-future-agi-future-agi",
-      "repo": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "language": "Python",
-      "stars": 6347,
-      "periods": {
-        "daily": {
-          "rank": 9,
-          "gained": 698
-        }
-      },
-      "created": "2026-04-23T23:11:31+09:00",
-      "oneLine": "에이전트의 trace·평가·시뮬레이션을 개선으로 연결하는 오픈소스 self-hostable 에이전트 개선 플랫폼",
-      "bullets": [
-        "실제 실행을 Trace로 기록하고 Evaluate로 채점한 뒤, 실패 사례를 시뮬레이션 사용자로 재현해 수정안을 검증",
-        "기존 통과 사례를 깨는 수정은 거부하는 개선 루프, Apache 2.0 라이선스"
+        "무료 오픈소스로 Claude Code·Codex·Cursor 등 에이전트에 로컬로 설치하며, 웹/모바일 앱 사용자를 위한 클라우드 버전도 제공",
+        "MIT 라이선스, Python 3.10+"
       ],
       "keywords": [
         "Agent Tools",
-        "Benchmark"
+        "MCP"
       ]
     },
     {
@@ -232,11 +83,11 @@
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars": 7115,
+      "stars": 7863,
       "periods": {
         "daily": {
-          "rank": 10,
-          "gained": 214
+          "rank": 4,
+          "gained": 679
         }
       },
       "created": "2026-04-15T01:35:45+09:00",
@@ -255,11 +106,11 @@
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 86105,
+      "stars": 87006,
       "periods": {
         "daily": {
-          "rank": 11,
-          "gained": 51
+          "rank": 5,
+          "gained": 962
         }
       },
       "created": "2024-02-29T17:52:34+09:00",
@@ -274,26 +125,99 @@
       ]
     },
     {
-      "id": "gh-agegr-pi-web",
-      "repo": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "description": "Web UI for the pi coding agent",
-      "language": "TypeScript",
-      "stars": 9273,
+      "id": "gh-google-gemini-demolab",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 11187,
       "periods": {
         "daily": {
-          "rank": 12,
-          "gained": 126
+          "rank": 6,
+          "gained": 505
         }
       },
-      "created": "2026-03-22T22:46:04+09:00",
-      "oneLine": "pi 코딩 에이전트를 브라우저에서 쓰는 로컬 웹 UI",
+      "created": "2026-10-20T19:05:59+09:00",
+      "oneLine": "Gemini 팀이 만들고 검증한 크리에이티브·프론트엔드·실험용 에이전트 스킬 모음",
       "bullets": [
-        "pi와 같은 로컬 설정·세션 파일을 사용해 대화를 탐색·재개하고 에이전트 턴을 실행",
-        "프로젝트별 세션 관리와 컨텍스트 사용량·비용 표시"
+        "Gemini 모델 데모를 만들고 재현하는 데 쓴 스킬, 프롬프트, 스크립트를 담음",
+        "병렬 서브에이전트로 출처를 검증하며 인용 보고서를 쓰는 deep-research, 웹 앱을 설계·구현하는 gemini-frontend-design 등의 스킬 포함"
       ],
       "keywords": [
-        "Coding Agents"
+        "Agent Skills",
+        "Google"
+      ]
+    },
+    {
+      "id": "gh-openai-whisper",
+      "repo": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars": 116144,
+      "periods": {
+        "daily": {
+          "rank": 7,
+          "gained": 249
+        }
+      },
+      "created": "2022-09-17T05:02:54+09:00",
+      "oneLine": "대규모 약지도 학습으로 만든 OpenAI의 범용 음성 인식 모델",
+      "bullets": [
+        "다국어 음성 인식, 음성 번역, 언어 식별을 하나의 모델로 수행",
+        "Transformer seq2seq 모델이 여러 음성 작업을 특수 토큰으로 구분해 공동 학습"
+      ],
+      "keywords": [
+        "Speech Recognition",
+        "Open Weights"
+      ]
+    },
+    {
+      "id": "gh-lusor-ai-lusor",
+      "repo": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars": 1563,
+      "periods": {
+        "daily": {
+          "rank": 8,
+          "gained": 46
+        }
+      },
+      "created": "2026-10-01T23:47:05+09:00",
+      "oneLine": "클라우드의 실제 iPhone·Android 기기에 AI 에이전트를 배치해 모바일 앱을 조작하게 하는 플랫폼",
+      "bullets": [
+        "모바일 앱을 에이전트가 쓸 수 있는 데이터로 바꾸고 실제 iPhone에서 동작을 수행하는 데모 제공",
+        "npm SDK(@lusor/sdk) 제공, MIT 라이선스"
+      ],
+      "keywords": [
+        "Computer Use",
+        "Agent Tools"
+      ]
+    },
+    {
+      "id": "gh-nvidia-warp",
+      "repo": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars": 7963,
+      "periods": {
+        "daily": {
+          "rank": 9,
+          "gained": 208
+        }
+      },
+      "created": "2022-03-19T06:56:23+09:00",
+      "oneLine": "Python 함수를 JIT 컴파일해 CPU/GPU 커널로 실행하는 NVIDIA의 GPU 가속 시뮬레이션·로보틱스·ML 프레임워크",
+      "bullets": [
+        "물리 시뮬레이션, 로보틱스, geometry 처리용 primitive를 제공",
+        "커널이 미분 가능해 PyTorch·JAX·Paddle 파이프라인에 넣을 수 있음"
+      ],
+      "keywords": [
+        "Simulation",
+        "Robotics"
       ]
     },
     {
@@ -302,11 +226,11 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 10121,
+      "stars": 10481,
       "periods": {
         "weekly": {
           "rank": 1,
-          "gained": 7767
+          "gained": 7764
         }
       },
       "created": "2026-03-23T23:54:38+09:00",
@@ -321,16 +245,40 @@
       ]
     },
     {
+      "id": "gh-openhackai-openhack",
+      "repo": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 6161,
+      "periods": {
+        "weekly": {
+          "rank": 2,
+          "gained": 3738
+        }
+      },
+      "created": "2026-05-23T15:52:21+09:00",
+      "oneLine": "AI provider를 연결해 코드베이스와 실행 중인 웹앱의 보안 취약점을 찾는 로컬 AI 보안 스캐너",
+      "bullets": [
+        "소스 스캔은 후보 취약점을 반박·검증해 확정된 것에 직접 실행할 PoC를 붙여 줌",
+        "승인된 웹앱 대상 pentest를 Docker 샌드박스에서 수행하고 브라우저 대시보드·터미널로 결과 확인"
+      ],
+      "keywords": [
+        "AI Security",
+        "Agent Tools"
+      ]
+    },
+    {
       "id": "gh-leonxlnx-cinetic",
       "repo": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 13564,
+      "stars": 14253,
       "periods": {
         "weekly": {
-          "rank": 2,
-          "gained": 9306
+          "rank": 3,
+          "gained": 8807
         }
       },
       "created": "2026-09-29T07:57:22+09:00",
@@ -350,11 +298,11 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12871,
+      "stars": 12947,
       "periods": {
         "weekly": {
-          "rank": 4,
-          "gained": 2137
+          "rank": 5,
+          "gained": 2021
         }
       },
       "created": "2025-02-27T22:36:53+09:00",
@@ -368,16 +316,40 @@
       ]
     },
     {
+      "id": "gh-kalil0321-reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 13749,
+      "periods": {
+        "weekly": {
+          "rank": 6,
+          "gained": 6164
+        }
+      },
+      "created": "2025-12-23T23:04:45+09:00",
+      "oneLine": "웹사이트의 네트워크 트래픽을 분석해 타입이 지정된 API 클라이언트를 자동 생성하는 도구",
+      "bullets": [
+        "사람이나 AI 에이전트가 브라우저로 사이트를 방문하면 트래픽을 HAR 파일로 캡처하고, 설정한 모델이 이를 읽어 Python·TypeScript·Go 등 10개 언어로 동작하는 클라이언트를 작성",
+        "Claude Code, Codex, Cursor 등과 함께 사용 가능"
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Agent Tools"
+      ]
+    },
+    {
       "id": "gh-fastrepl-anarlog",
       "repo": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 14634,
+      "stars": 14847,
       "periods": {
         "weekly": {
-          "rank": 5,
-          "gained": 4169
+          "rank": 7,
+          "gained": 3827
         }
       },
       "created": "2024-12-09T11:51:21+09:00",
@@ -392,27 +364,26 @@
       ]
     },
     {
-      "id": "gh-nvidia-garak",
-      "repo": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
+      "id": "gh-sickn33-agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 13327,
+      "stars": 55403,
       "periods": {
         "weekly": {
-          "rank": 6,
-          "gained": 2675
+          "rank": 8,
+          "gained": 3392
         }
       },
-      "created": "2023-05-11T03:52:16+09:00",
-      "oneLine": "NVIDIA의 LLM 취약점 스캐너 garak(Generative AI Red-teaming & Assessment Kit)",
+      "created": "2026-01-15T02:48:09+09:00",
+      "oneLine": "Claude Code, Codex, Cursor, Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,946개 이상을 모은 라이브러리",
       "bullets": [
-        "환각, 데이터 유출, 프롬프트 인젝션, 탈옥, 유해 생성 등을 점검하는 190개 이상의 probe 제공",
-        "bare 모델부터 가드레일·도구를 갖춘 애플리케이션까지 검사하며 Apache 2.0 라이선스"
+        "MIT 라이선스로 공개되어 있으며, 선택한 스킬만 GitHub CLI 등으로 직접 설치할 수 있음"
       ],
       "keywords": [
-        "AI Security",
-        "LLM"
+        "Agent Skills",
+        "Coding Agents"
       ]
     },
     {
@@ -421,11 +392,11 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": 43897,
+      "stars": 44245,
       "periods": {
         "weekly": {
-          "rank": 7,
-          "gained": 3482
+          "rank": 9,
+          "gained": 3586
         }
       },
       "created": "2026-04-01T18:52:20+09:00",
@@ -440,87 +411,16 @@
       ]
     },
     {
-      "id": "gh-sickn33-agentic-awesome-skills",
-      "repo": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 55185,
-      "periods": {
-        "weekly": {
-          "rank": 8,
-          "gained": 3351
-        }
-      },
-      "created": "2026-01-15T02:48:09+09:00",
-      "oneLine": "Claude Code, Codex, Cursor, Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,946개 이상을 모은 라이브러리",
-      "bullets": [
-        "MIT 라이선스로 공개되어 있으며, 선택한 스킬만 GitHub CLI 등으로 직접 설치할 수 있음"
-      ],
-      "keywords": [
-        "Agent Skills",
-        "Coding Agents"
-      ]
-    },
-    {
-      "id": "gh-shanraisshan-claude-code-best-practice",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 76093,
-      "periods": {
-        "weekly": {
-          "rank": 10,
-          "gained": 2788
-        }
-      },
-      "created": "2025-10-31T23:15:28+09:00",
-      "oneLine": "Claude Code를 바이브 코딩에서 agentic engineering 수준으로 쓰기 위한 best practice 모음",
-      "bullets": [
-        "Claude Code의 agents·commands·skills 사용법을 best practice, 구현 예시, orchestration workflow로 나눠 정리",
-        "Claude Code로 갱신된다고 README에 표시"
-      ],
-      "keywords": [
-        "Claude Code",
-        "Agent Tools"
-      ]
-    },
-    {
-      "id": "gh-hacksider-deep-live-cam",
-      "repo": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "stars": 102415,
-      "periods": {
-        "weekly": {
-          "rank": 11,
-          "gained": 2749
-        }
-      },
-      "created": "2023-09-24T22:19:31+09:00",
-      "oneLine": "이미지 한 장으로 실시간 얼굴 교체와 영상 deepfake를 하는 도구",
-      "bullets": [
-        "웹캠 실시간 처리와 원클릭 영상 face swap 지원",
-        "부적절한 콘텐츠 처리를 막는 내장 검사 기능을 둔다고 명시"
-      ],
-      "keywords": [
-        "Image Generation",
-        "AI Safety"
-      ]
-    },
-    {
       "id": "gh-mlflow-mlflow",
       "repo": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars": 30502,
+      "stars": 30611,
       "periods": {
         "weekly": {
-          "rank": 12,
-          "gained": 934
+          "rank": 10,
+          "gained": 1207
         }
       },
       "created": "2018-06-06T01:05:58+09:00",
@@ -535,16 +435,64 @@
       ]
     },
     {
+      "id": "gh-hacksider-deep-live-cam",
+      "repo": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102621,
+      "periods": {
+        "weekly": {
+          "rank": 11,
+          "gained": 2782
+        }
+      },
+      "created": "2023-09-24T22:19:31+09:00",
+      "oneLine": "이미지 한 장으로 실시간 얼굴 교체와 영상 deepfake를 하는 도구",
+      "bullets": [
+        "웹캠 실시간 처리와 원클릭 영상 face swap 지원",
+        "부적절한 콘텐츠 처리를 막는 내장 검사 기능을 둔다고 명시"
+      ],
+      "keywords": [
+        "Image Generation",
+        "AI Safety"
+      ]
+    },
+    {
+      "id": "gh-nvidia-garak",
+      "repo": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13466,
+      "periods": {
+        "weekly": {
+          "rank": 12,
+          "gained": 2811
+        }
+      },
+      "created": "2023-05-11T03:52:16+09:00",
+      "oneLine": "NVIDIA의 LLM 취약점 스캐너 garak(Generative AI Red-teaming & Assessment Kit)",
+      "bullets": [
+        "환각, 데이터 유출, 프롬프트 인젝션, 탈옥, 유해 생성 등을 점검하는 190개 이상의 probe 제공",
+        "bare 모델부터 가드레일·도구를 갖춘 애플리케이션까지 검사하며 Apache 2.0 라이선스"
+      ],
+      "keywords": [
+        "AI Security",
+        "LLM"
+      ]
+    },
+    {
       "id": "gh-jakubantalik-transitions-dev",
       "repo": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
-      "stars": 8146,
+      "stars": 8337,
       "periods": {
         "weekly": {
           "rank": 13,
-          "gained": 1047
+          "gained": 1165
         }
       },
       "created": "2026-04-22T06:01:08+09:00",
@@ -563,11 +511,11 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 53597,
+      "stars": 54776,
       "periods": {
         "monthly": {
           "rank": 1,
-          "gained": 32473
+          "gained": 32184
         }
       },
       "created": "2026-10-09T06:14:39+09:00",
@@ -587,11 +535,11 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 10195,
+      "stars": 10425,
       "periods": {
         "monthly": {
           "rank": 2,
-          "gained": 7891
+          "gained": 8035
         }
       },
       "created": "2026-10-07T07:17:02+09:00",
@@ -606,39 +554,16 @@
       ]
     },
     {
-      "id": "gh-p-e-w-heretic",
-      "repo": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 49989,
-      "periods": {
-        "monthly": {
-          "rank": 3,
-          "gained": 6998
-        }
-      },
-      "created": "2025-09-21T14:46:16+09:00",
-      "oneLine": "학습 없이 언어 모델을 수정해 검열 제거·sycophancy 감소 등을 하는 도구 Heretic",
-      "bullets": [
-        "게이밍 PC에서 몇 시간 안에 모델을 수정할 수 있다고 소개하며, 현재 저장소는 archived 상태"
-      ],
-      "keywords": [
-        "LLM",
-        "Abliteration"
-      ]
-    },
-    {
       "id": "gh-langbot-app-langbot",
       "repo": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, S",
       "language": "Python",
-      "stars": 27268,
+      "stars": 27432,
       "periods": {
         "monthly": {
-          "rank": 4,
-          "gained": 7999
+          "rank": 3,
+          "gained": 8146
         }
       },
       "created": "2022-12-07T17:48:02+09:00",
@@ -653,16 +578,62 @@
       ]
     },
     {
+      "id": "gh-p-e-w-heretic",
+      "repo": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 50092,
+      "periods": {
+        "monthly": {
+          "rank": 4,
+          "gained": 6959
+        }
+      },
+      "created": "2025-09-21T14:46:16+09:00",
+      "oneLine": "학습 없이 언어 모델을 수정해 검열 제거·sycophancy 감소 등을 하는 도구 Heretic",
+      "bullets": [
+        "게이밍 PC에서 몇 시간 안에 모델을 수정할 수 있다고 소개하며, 현재 저장소는 archived 상태"
+      ],
+      "keywords": [
+        "LLM",
+        "Abliteration"
+      ]
+    },
+    {
+      "id": "gh-stablyai-orca",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 216789,
+      "periods": {
+        "monthly": {
+          "rank": 5,
+          "gained": 76151
+        }
+      },
+      "created": "2026-03-17T12:28:57+09:00",
+      "oneLine": "Claude Code·Codex 등 여러 코딩 에이전트를 자기 구독으로 함께 돌리는 에이전트 IDE Orca",
+      "bullets": [
+        "worktree 기반으로 여러 봇을 병렬 실행·오케스트레이션하며 MIT 라이선스"
+      ],
+      "keywords": [
+        "Coding Agents",
+        "Agent Tools"
+      ]
+    },
+    {
       "id": "gh-openai-plugins",
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 13242,
+      "stars": 13336,
       "periods": {
         "monthly": {
-          "rank": 5,
-          "gained": 4910
+          "rank": 6,
+          "gained": 4980
         }
       },
       "created": "2026-03-05T06:52:32+09:00",
@@ -677,38 +648,15 @@
       ]
     },
     {
-      "id": "gh-stablyai-orca",
-      "repo": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 215040,
-      "periods": {
-        "monthly": {
-          "rank": 6,
-          "gained": 76589
-        }
-      },
-      "created": "2026-03-17T12:28:57+09:00",
-      "oneLine": "Claude Code·Codex 등 여러 코딩 에이전트를 자기 구독으로 함께 돌리는 에이전트 IDE Orca",
-      "bullets": [
-        "worktree 기반으로 여러 봇을 병렬 실행·오케스트레이션하며 MIT 라이선스"
-      ],
-      "keywords": [
-        "Coding Agents",
-        "Agent Tools"
-      ]
-    },
-    {
       "id": "gh-voltagent-awesome-design-md",
       "repo": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 146693,
+      "stars": 147184,
       "periods": {
         "monthly": {
           "rank": 7,
-          "gained": 17655
+          "gained": 17967
         }
       },
       "created": "2026-04-01T01:37:01+09:00",
@@ -728,11 +676,11 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 8288,
+      "stars": 8389,
       "periods": {
         "monthly": {
           "rank": 8,
-          "gained": 3447
+          "gained": 3548
         }
       },
       "created": "2026-02-06T13:17:28+09:00",
@@ -752,11 +700,11 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 44651,
+      "stars": 44831,
       "periods": {
         "monthly": {
           "rank": 9,
-          "gained": 10252
+          "gained": 10371
         }
       },
       "created": "2026-02-23T14:56:28+09:00",
@@ -776,11 +724,11 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 14158,
+      "stars": 14336,
       "periods": {
         "monthly": {
           "rank": 10,
-          "gained": 5758
+          "gained": 5835
         }
       },
       "created": "2026-02-03T19:10:55+09:00",
@@ -795,40 +743,16 @@
       ]
     },
     {
-      "id": "gh-mvanhorn-last30days-skill",
-      "repo": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 87800,
-      "periods": {
-        "monthly": {
-          "rank": 11,
-          "gained": 13118
-        }
-      },
-      "created": "2026-01-24T05:37:37+09:00",
-      "oneLine": "Reddit·X·YouTube·HN·Polymarket 등을 훑어 최근 30일 화제를 종합하는 AI 에이전트 리서치 스킬",
-      "bullets": [
-        "편집자가 아닌 업보트·좋아요·실제 돈(예측시장)으로 점수를 매기는 에이전트 주도 검색 엔진을 표방",
-        "Claude Code용 스킬로 설치하는 방식을 권장하며 현재 v4 파이프라인 기준"
-      ],
-      "keywords": [
-        "Agent Skills",
-        "Deep Research"
-      ]
-    },
-    {
       "id": "gh-ccch1mneyyy-dsh-go",
       "repo": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 79743,
+      "stars": 81617,
       "periods": {
         "monthly": {
-          "rank": 12,
-          "gained": 47045
+          "rank": 11,
+          "gained": 48794
         }
       },
       "created": "2026-10-25T17:09:52+09:00",
@@ -843,16 +767,87 @@
       ]
     },
     {
+      "id": "gh-mvanhorn-last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 88083,
+      "periods": {
+        "monthly": {
+          "rank": 12,
+          "gained": 12685
+        }
+      },
+      "created": "2026-01-24T05:37:37+09:00",
+      "oneLine": "Reddit·X·YouTube·HN·Polymarket 등을 훑어 최근 30일 화제를 종합하는 AI 에이전트 리서치 스킬",
+      "bullets": [
+        "편집자가 아닌 업보트·좋아요·실제 돈(예측시장)으로 점수를 매기는 에이전트 주도 검색 엔진을 표방",
+        "Claude Code용 스킬로 설치하는 방식을 권장하며 현재 v4 파이프라인 기준"
+      ],
+      "keywords": [
+        "Agent Skills",
+        "Deep Research"
+      ]
+    },
+    {
+      "id": "gh-thesysdev-openui",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 27281,
+      "periods": {
+        "monthly": {
+          "rank": 13,
+          "gained": 10996
+        }
+      },
+      "created": "2024-12-02T19:40:06+09:00",
+      "oneLine": "모델이 생성하는 UI를 위한 개방형 표준이자 스트리밍 우선 언어 OpenUI Lang 기반 생성형 UI 프레임워크",
+      "bullets": [
+        "컴포넌트를 정의하면 프롬프트 지침을 생성하고, 모델이 스트리밍하는 대로 구조화된 UI를 렌더링하며 JSON보다 토큰을 최대 67% 적게 사용",
+        "React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose 런타임과 Slack·Teams·Discord 등 메신저 렌더링 지원"
+      ],
+      "keywords": [
+        "Generative UI",
+        "Agent Tools"
+      ]
+    },
+    {
+      "id": "gh-wondelai-skills",
+      "repo": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills",
+      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "language": "Shell",
+      "stars": 4248,
+      "periods": {
+        "monthly": {
+          "rank": 14,
+          "gained": 1270
+        }
+      },
+      "created": "2026-01-29T22:54:15+09:00",
+      "oneLine": "베스트셀러 책의 비즈니스·마케팅·UX·코딩 프레임워크를 담은 에이전트 스킬 67종",
+      "bullets": [
+        "52개 전문 프레임워크와 이를 단계별로 실행하는 15개 metaskill로 구성",
+        "Claude Code, Codex, Cursor 등 agentskills.io 호환 에이전트와 Agent Plugins 형식 지원"
+      ],
+      "keywords": [
+        "Agent Skills"
+      ]
+    },
+    {
       "id": "gh-cursor-plugins",
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 27921,
+      "stars": 28057,
       "periods": {
         "monthly": {
-          "rank": 13,
-          "gained": 8439
+          "rank": 15,
+          "gained": 8366
         }
       },
       "created": "2026-01-23T10:57:42+09:00",
@@ -863,29 +858,6 @@
       ],
       "keywords": [
         "Coding Agents",
-        "Agent Skills"
-      ]
-    },
-    {
-      "id": "gh-wondelai-skills",
-      "repo": "wondelai/skills",
-      "url": "https://github.com/wondelai/skills",
-      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
-      "language": "Shell",
-      "stars": 4093,
-      "periods": {
-        "monthly": {
-          "rank": 15,
-          "gained": 1155
-        }
-      },
-      "created": "2026-01-29T22:54:15+09:00",
-      "oneLine": "베스트셀러 책의 비즈니스·마케팅·UX·코딩 프레임워크를 담은 에이전트 스킬 67종",
-      "bullets": [
-        "52개 전문 프레임워크와 이를 단계별로 실행하는 15개 metaskill로 구성",
-        "Claude Code, Codex, Cursor 등 agentskills.io 호환 에이전트와 Agent Plugins 형식 지원"
-      ],
-      "keywords": [
         "Agent Skills"
       ]
     }
