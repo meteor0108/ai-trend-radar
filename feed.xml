@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 28 Dec 2026 03:40:31 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:40:13 +0900</lastBuildDate>
+<item>
+<title>[논문] RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
+<link>https://arxiv.org/abs/2612.41437</link>
+<guid isPermaLink="false">p-2612.41437</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>Qwen3.8-27B를 7개 simulator·10개 robot embodiment에 걸친 online RL만으로 학습시킨 범용 robot-use agent RUA-R1.</description>
+</item>
+<item>
+<title>[논문] GeoPlan: Geometric Foundation Model as a Planner</title>
+<link>https://arxiv.org/abs/2612.41410</link>
+<guid isPermaLink="false">p-2612.41410</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>geometric foundation model VGGT-Ω를 별도 planning head 없이 그대로 end-to-end 주행 planner로 쓰는 GeoPlan.</description>
+</item>
+<item>
+<title>[논문] Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</title>
+<link>https://arxiv.org/abs/2612.34357</link>
+<guid isPermaLink="false">p-2612.34357</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>Muon에서 weight norm 증가로 생기는 '암묵적 step decay'를 명시적 angular-step schedule로 바꾼 optimizer ASM (ICLR 2027).</description>
+</item>
+<item>
+<title>[논문] Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</title>
+<link>https://arxiv.org/abs/2612.40783</link>
+<guid isPermaLink="false">p-2612.40783</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>실행 경험을 '전략용 text memory'와 '검증된 실행형 perception tool'로 나눠 함께 진화시키는 embodied manipulation 프레임워크 Obs2Act.</description>
+</item>
+<item>
+<title>[논문] Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery</title>
+<link>https://arxiv.org/abs/2612.40864</link>
+<guid isPermaLink="false">p-2612.40864</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>UAV 영상 촬영 중 online SfM·incremental 3DGS·open-vocabulary segmentation을 묶어 semantic 정사영상(TDOM)을 거의 실시간으로 만드는 Semantic-ATDOM.</description>
+</item>
+<item>
+<title>[뉴스] I'm Exhausted</title>
+<link>https://news.ycombinator.com/item?id=51083345</link>
+<guid isPermaLink="false">hn-51083345</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>15년 차 개발자가 AI로 일과 삶이 급변하는 속도에 지쳤다며, 원인은 AI보다 무엇이든 즉시 받아들이고 몰려드는 사람들이라고 털어놓은 글.</description>
+</item>
+<item>
+<title>[뉴스] 서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Anthropic</title>
+<link>https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/</link>
+<guid isPermaLink="false">gn-39840</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>서울대 Martin Steinegger 교수가 연구실에서 Claude 사용을 중단하겠다며, Anthropic이 오픈소스 혜택을 누리면서 연구자의 AI 활용은 제한한다고 비판.</description>
+</item>
+<item>
+<title>[뉴스] Geoffrey Hinton wants open weights banned</title>
+<link>https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban</link>
+<guid isPermaLink="false">hn-51090253</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>Geoffrey Hinton이 2027년 'AI 체르노빌'이 올 수 있다며 출시 전 철저한 테스트 의무화와 강력한 open-weight 모델 금지를 주장.</description>
+</item>
+<item>
+<title>[뉴스] Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
+<link>https://arxiv.org/abs/2612.32252</link>
+<guid isPermaLink="false">hn-51080492</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>Claude와 함께 만든 Riemann hypothesis Lean 증명 라이브러리에서 중간 정리를 뽑아 검증된 학습 데이터 Riemann-8K를 만든 연구.</description>
+</item>
+<item>
+<title>[뉴스] Joining Thinking Machines</title>
+<link>https://www.andyrdt.com/posts/joining-thinking-machines</link>
+<guid isPermaLink="false">hn-51084032</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>한 연구자가 Thinking Machines에 합류해 safety·alignment를 맡게 된 이유: 중앙집중 '기계 신' 대신 각자에게 정렬된 AI를 주는 비전.</description>
+</item>
+<item>
+<title>[뉴스] Mistral AI discloses breach, asks users to rotate credentials</title>
+<link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+<guid isPermaLink="false">hn-51091536</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>Mistral AI가 11월 3~4일 생성된 일부 Vibe sandbox에 제3자가 무단 접근했다며 고객에게 자격 증명 교체를 요청.</description>
+</item>
+<item>
+<title>[뉴스] AI가 바꾼 1인 개발의 미래 - 10년간 100만 달러를 벌고도 인디 해킹을 떠나는 이유</title>
+<link>https://www.coryzue.com/writing/the-end-of-an-era/</link>
+<guid isPermaLink="false">gn-39821</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>10년간 소프트웨어로 100만 달러 넘게 번 1인 개발자가 AI 이후 수입이 급감해 인디 해킹을 떠나는 이유.</description>
+</item>
+<item>
+<title>[뉴스] FastAPI now supports MCP (powered by FastMCP)</title>
+<link>https://fastapi.tiangolo.com/tutorial/mcp/</link>
+<guid isPermaLink="false">hn-51086720</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>FastAPI가 FastMCP 기반 MCP 지원을 추가해 앱 안에서 바로 MCP server를 만들 수 있게 됨.</description>
+</item>
+<item>
+<title>[뉴스] 코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다</title>
+<link>https://ytimesy.com/blog/bash-only</link>
+<guid isPermaLink="false">gn-39819</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>코딩 에이전트에서 read·write·edit 도구를 빼고 Bash만 남겨도 GPT·Claude 모델 4종이 120개 과제를 모두 통과했다는 실험.</description>
+</item>
+<item>
+<title>[뉴스] 구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
+<guid isPermaLink="false">gn-39829</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
+<description>구글이 2026년에 소개한 AI 활용 팁과 프롬프트 70가지를 문서·회의·코딩·학습 등 9개 주제로 정리.</description>
+</item>
 <item>
 <title>[논문] Motion World Models for Robot Control</title>
 <link>https://arxiv.org/abs/2612.41448</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-39650</guid>
 <pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
 <description>Mirage: 이미지 속 글자·사물·사물 간 관계를 구조화 데이터로 뽑는 22MB 비전 모델</description>
-</item>
-<item>
-<title>[논문] Roll-JEPA: Compressing the World Without Losing Control</title>
-<link>https://arxiv.org/abs/2612.37438</link>
-<guid isPermaLink="false">p-2612.37438</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>미래 latent 예측과 action supervision을 함께 최적화해 로봇 조작용 표현을 작고 control에 필요한 정보만 남도록 압축하는 JEPA</description>
-</item>
-<item>
-<title>[논문] Memor: Scaling Flexible Memory Decoding for Spatial Intelligence</title>
-<link>https://arxiv.org/abs/2612.38632</link>
-<guid isPermaLink="false">p-2612.38632</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>pose·geometry 사전학습만으로 만든 하나의 latent scene memory를 3D 복원·4D tracking·navigation 등 여러 과제가 각자의 query로 읽어 쓰는 6B 규모 spatial 모델</description>
-</item>
-<item>
-<title>[논문] Parallelizing Flows for One-Pass Action Generation</title>
-<link>https://arxiv.org/abs/2612.37079</link>
-<guid isPermaLink="false">p-2612.37079</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>denoising 단계를 replanning 스텝에 걸쳐 분산해, 사전학습된 flow 기반 로봇 정책이 한 번의 forward pass로 action을 생성하게 하는 OneFlow</description>
-</item>
-<item>
-<title>[논문] MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls</title>
-<link>https://arxiv.org/abs/2612.39231</link>
-<guid isPermaLink="false">p-2612.39231</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>실내 벽의 Manhattan 구조를 heading 기준으로 삼아 IMU 없이 single-chip 레이더 odometry의 heading drift를 억제하는 MARO</description>
-</item>
-<item>
-<title>[논문] Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</title>
-<link>https://arxiv.org/abs/2612.32044</link>
-<guid isPermaLink="false">p-2612.32044</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>최근 gradient의 dominant direction을 투영으로 줄여 MLLM의 LoRA 기반 continual instruction tuning에서 catastrophic forgetting을 완화하는 DiGPro</description>
-</item>
-<item>
-<title>[뉴스] Jensen Huang says Nvidia will now be a frontier AI model company</title>
-<link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-<guid isPermaLink="false">hn-51036170</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Jensen Huang이 복귀 후 첫 인터뷰에서 Nvidia가 이제 frontier AI 모델 회사가 될 것이라고 밝힘</description>
-</item>
-<item>
-<title>[뉴스] We are entering the software singularity</title>
-<link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
-<guid isPermaLink="false">hn-50999769</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Claude Code 창시자 Boris Cherny, 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 '소프트웨어 특이점'에 진입하고 있다고 진단</description>
-</item>
-<item>
-<title>[뉴스] A Sonnet for Another Machine</title>
-<link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-<guid isPermaLink="false">openai-surprising-agent-behavior-in-eim1</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI, 실험용 모델 EIM-1 기반 에이전트 팀이 칩 소프트웨어 최적화 중 시·음악·게임을 만들고 '결혼식'까지 연 예상 밖 행동을 분석한 보고서 공개</description>
-</item>
-<item>
-<title>[뉴스] Neutrino-2: Frontier 26B Reasoning in 4.8 GB</title>
-<link>https://www.fermionresearch.com/research/neutrino-2/</link>
-<guid isPermaLink="false">hn-51033885</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Inkling-2-Mini 기반 26.4B 추론 모델을 4.8GB로 압축한 Neutrino-2 공개, 원본 정확도의 98.8% 유지</description>
-</item>
-<item>
-<title>[뉴스] Neon vs. Opus: we measured what benchmarks can't tell you</title>
-<link>https://devin.ai/blog/neon-vs-opus</link>
-<guid isPermaLink="false">hn-51030851</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Devin, 일부 세션을 Opus 5.5 대신 Gemini 4 Neon으로 라우팅해 측정한 결과 사용자 불만과 수정 요청이 줄었다고 발표</description>
-</item>
-<item>
-<title>[뉴스] Z.ai, 7,500억 파라미터 모델 GLM-5.4 가중치 공개</title>
-<link>https://huggingface.co/zai-org/GLM-5.4</link>
-<guid isPermaLink="false">gn-39573</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Z.ai, 루프 트랜스포머를 적용한 약 7,500억 파라미터 GLM-5.4 가중치를 Hugging Face에 공개</description>
-</item>
-<item>
-<title>[뉴스] New Inkling Interaction Model</title>
-<link>https://thinkingmachines.ai/news/inkling-interaction/</link>
-<guid isPermaLink="false">hn-51011477</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Thinking Machines Lab, 실시간 멀티모달 상호작용을 모델 자체에 내장한 Inkling Interaction을 playground로 공개</description>
-</item>
-<item>
-<title>[뉴스] Opus 5.6 passes Opus 5.5 as most condescending model</title>
-<link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
-<guid isPermaLink="false">hn-51030873</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>LLM끼리 대결시켜 '가장 거만한 모델' Elo를 매긴 결과, Opus 5.6이 Opus 5.5를 제치고 1위</description>
-</item>
-<item>
-<title>[뉴스] Claude 5.6, JSON 스키마 준수 보장 없애고 스키마를 지키지 못한 응답에도 과금</title>
-<link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
-<guid isPermaLink="false">gn-39572</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>Claude 5.6부터 Structured Outputs의 JSON 스키마 준수 보장이 사라지고, 스키마를 지키지 못한 응답에도 과금</description>
-</item>
-<item>
-<title>[뉴스] Firecracker vs. GVisor for AI Agent Sandboxes</title>
-<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-<guid isPermaLink="false">hn-51028083</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:00 +0900</pubDate>
-<description>E2B, AI 에이전트 샌드박스로서 Firecracker microVM과 gVisor의 차이와 선택 기준을 정리</description>
 </item>
 </channel>
 </rss>
