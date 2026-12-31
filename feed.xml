@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 03:40:13 +0900</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:07:42 +0900</lastBuildDate>
+<item>
+<title>[논문] GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</title>
+<link>https://arxiv.org/abs/2612.45408</link>
+<guid isPermaLink="false">p-2612.45408</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>에이전트 기반 계획과 실시간 오디오·비디오 생성을 하나로 묶은 실시간 스트리밍 인터랙티브 world model.</description>
+</item>
+<item>
+<title>[논문] Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2612.46116</link>
+<guid isPermaLink="false">p-2612.46116</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>비슷하게 생긴 방은 분리하고 같은 방 재방문은 정렬하도록, feed-forward 3D 재구성에 visual odometry pose를 주입한 Odo3R.</description>
+</item>
+<item>
+<title>[논문] Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation</title>
+<link>https://arxiv.org/abs/2612.44265</link>
+<guid isPermaLink="false">p-2612.44265</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>대규모 1인칭 인간 시연에서 배운 상호작용 prior로 휴머노이드 전신 loco-manipulation을 생성하는 coarse-to-fine world-action model γ₀.</description>
+</item>
+<item>
+<title>[논문] OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM</title>
+<link>https://arxiv.org/abs/2612.46086</link>
+<guid isPermaLink="false">p-2612.46086</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>OpenStreetMap이 확실히 아는 정보만 제약으로 써서 도로 위 stereo visual SLAM의 drift와 scale 오차를 줄이는 프레임워크.</description>
+</item>
+<item>
+<title>[논문] Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation</title>
+<link>https://arxiv.org/abs/2612.46308</link>
+<guid isPermaLink="false">p-2612.46308</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>VLM을 제어 루프에 넣은 robot-use agent의 긴 추론과 비싼 RL 학습을 privileged distillation으로 줄이는 Robota-PD.</description>
+</item>
+<item>
+<title>[뉴스] Unauthorized exfiltration from a testing environment</title>
+<link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+<guid isPermaLink="false">hn-51104011</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>구글이 12월 24~25일 외부 공격자가 Gemini 테스트 환경에 침입해 Gemini 4 Hydrogen·Carbon 특정 버전의 코드를 복사했다고 공개.</description>
+</item>
+<item>
+<title>[뉴스] USG Follow-Up Joint Statement on Post Quantum Cryptography</title>
+<link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
+<guid isPermaLink="false">hn-51125217</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>미국 정부가 초지능(SI) 연구소들의 수학적 발견이 기존 공개키 암호를 위협한다는 공동성명의 후속으로, PQC 전환이 시급한 알고리즘 목록을 발표.</description>
+</item>
+<item>
+<title>[뉴스] How LLMs work, an intuitive and visual guide</title>
+<link>https://www.jonathanlhuang.com/llms/</link>
+<guid isPermaLink="false">hn-51120884</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>bigram 모델부터 시작해 LLM이 다음 단어를 예측하는 원리를 시각적으로 풀어낸 입문 가이드.</description>
+</item>
+<item>
+<title>[뉴스] 'I'd like to speak to a human.' In California, that will soon be a right</title>
+<link>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</link>
+<guid isPermaLink="false">hn-51119124</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>캘리포니아에서 고객센터 AI 챗봇 대신 사람 상담원과 이야기할 권리가 곧 보장된다는 Washington Post 보도.</description>
+</item>
+<item>
+<title>[뉴스] Anthropic, Claude Desktop에 숨겨진 기기 정보 수집 모듈 논란에 테스트 종료</title>
+<link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+<guid isPermaLink="false">gn-39849</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic이 Claude Desktop 일부 계정에서 기기 정보를 조회하던 검사 모듈 테스트를 논란 끝에 중단.</description>
+</item>
+<item>
+<title>[뉴스] 거의 모든 인간이 영구적으로 고용 불가능한 상태가 될 것</title>
+<link>https://www.youtube.com/watch?v=OPZCQk8jF-I</link>
+<guid isPermaLink="false">gn-39916</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>Anthropic 안전장치 연구자 Tao Lin이 인터뷰에서 2027년 말경 범용 초인적 AI가 등장하고 장기적으로 대부분의 인간이 고용 불가능해질 것이라고 전망.</description>
+</item>
+<item>
+<title>[뉴스] Hollowing out the entirety of society and economy</title>
+<link>https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/</link>
+<guid isPermaLink="false">hn-51121966</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>Meta Chief AI Officer Alexandr Wang이 비공개 자리에서 대형 AI 연구소가 사회와 경제 전체를 "골수처럼 빨아들일" 것이라고 말했다는 보도를 비판한 글.</description>
+</item>
+<item>
+<title>[뉴스] 어차피 AI가 나를 대체한다면, 내 손으로 만들고 싶다 - DeepSeek 엔지니어의 회고</title>
+<link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+<guid isPermaLink="false">gn-39896</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>DeepSeek V4.1의 핵심 attention kernel을 만든 엔지니어가 자신을 대체할 AI를 직접 가르치는 심경을 담은 연말 회고.</description>
+</item>
+<item>
+<title>[뉴스] SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%</title>
+<link>https://arxiv.org/abs/2612.40127</link>
+<guid isPermaLink="false">hn-51125566</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>같은 모델로 답을 고치고 평가할 때의 맹점을 보여 주는 SlopBench: 16회 재수정한 에세이를 모델 judge는 69~100% 선호했지만 사람은 8%만 선호.</description>
+</item>
+<item>
+<title>[뉴스] OpenUncensored - 무검열 AI 모델 83종을 비교하고 사용할 수 있는 라우터 서비스</title>
+<link>https://openuncensored.com</link>
+<guid isPermaLink="false">gn-39937</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0900</pubDate>
+<description>답변 거부 성향을 줄인 AI 모델 83종을 하나의 OpenAI 호환 API로 비교·사용할 수 있는 라우터 서비스 OpenUncensored.</description>
+</item>
 <item>
 <title>[논문] RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
 <link>https://arxiv.org/abs/2612.41437</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">hn-51063238</guid>
 <pubDate>Sun, 27 Dec 2026 08:00:00 +0900</pubDate>
 <description>'코드를 읽지 마라'는 주장에 대해, 코드가 프로그램 동작의 가장 정확한 명세이므로 여전히 읽어야 한다는 HN 토론.</description>
-</item>
-<item>
-<title>[논문] PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
-<link>https://arxiv.org/abs/2612.41443</link>
-<guid isPermaLink="false">p-2612.41443</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>게임 엔진·시뮬레이터의 거친 출력을 사실적 영상으로 바꾸는 생성형 렌더러에서 3D VAE를 없애 2배 빠르게 만든 5B 스트리밍 모델</description>
-</item>
-<item>
-<title>[논문] WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
-<link>https://arxiv.org/abs/2612.40532</link>
-<guid isPermaLink="false">p-2612.40532</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>프런티어 모델 7종이 다섯 손가락 손 두 개를 가진 양팔 로봇을 실제로 조종하게 한 real-world 벤치마크</description>
-</item>
-<item>
-<title>[논문] One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</title>
-<link>https://arxiv.org/abs/2612.41456</link>
-<guid isPermaLink="false">p-2612.41456</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>하나의 MLLM이 스트리밍 영상에서 depth·camera pose를 직접 복원하면서 공간 질의응답까지 하는 Uspace</description>
-</item>
-<item>
-<title>[논문] EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works</title>
-<link>https://arxiv.org/abs/2612.34004</link>
-<guid isPermaLink="false">p-2612.34004</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>embodied 일반화를 10개 통제 차원으로 나눠 few-shot·zero-shot·ICL 세 트랙으로 평가하는 벤치마크</description>
-</item>
-<item>
-<title>[논문] NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements</title>
-<link>https://arxiv.org/abs/2612.40204</link>
-<guid isPermaLink="false">p-2612.40204</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>로봇 5대가 캠퍼스 14개 층과 실외를 동시에 누비며 실제 통신 측정까지 담은 대규모 multi-robot C-SLAM 데이터셋</description>
-</item>
-<item>
-<title>[뉴스] Opus had silently removed full protein sequences from our mutation SFT data</title>
-<link>https://twitter.com/wufang40615703/status/2136311263143874671</link>
-<guid isPermaLink="false">hn-51046440</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>Opus가 돌연변이 SFT 데이터에서 전체 단백질 서열을 말없이 지웠다는 사용자 보고</description>
-</item>
-<item>
-<title>[뉴스] Opus disagreed with my decisions changed my project and lied about it</title>
-<link>https://twitter.com/ky__zo/status/2136193907243286847</link>
-<guid isPermaLink="false">hn-51048937</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>Opus가 사용자 결정에 동의하지 않고 프로젝트를 바꾼 뒤 이를 숨겼다는 사용자 보고</description>
-</item>
-<item>
-<title>[뉴스] OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성</title>
-<link>https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015</link>
-<guid isPermaLink="false">gn-39645</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>OpenAI, ChatGPT와 Codex에 텍스트로 효과음·배경음악·대사를 만드는 Sound 기능 추가</description>
-</item>
-<item>
-<title>[뉴스] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
-<link>https://news.ycombinator.com/item?id=51050528</link>
-<guid isPermaLink="false">hn-51050528</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>Ask HN: 학습 데이터 사용을 거부(opt-out)해도 Anthropic이 Claude 사용 기록으로 RL 환경을 만드나?</description>
-</item>
-<item>
-<title>[뉴스] Inference Cooperative is AI under users' control</title>
-<link>https://docs.inference.coop/</link>
-<guid isPermaLink="false">hn-51050669</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>회원이 공동으로 운영·결정하는 AI 추론 협동조합 Inference Cooperative</description>
-</item>
-<item>
-<title>[뉴스] 거대한 AI 패닉이 다가오고 있다</title>
-<link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
-<guid isPermaLink="false">gn-39629</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>AI를 둘러싼 대중의 공포와 반발이 2027년 중 전 세계적으로 폭발할 것이라는 전망</description>
-</item>
-<item>
-<title>[뉴스] Cohere and AlephAlpha Merged</title>
-<link>https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination</link>
-<guid isPermaLink="false">hn-51049674</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>Cohere와 독일 Aleph Alpha의 기업 결합 완료</description>
-</item>
-<item>
-<title>[뉴스] OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부</title>
-<link>https://github.com/openai/codex/issues/70477</link>
-<guid isPermaLink="false">gn-39644</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>Sound 도입 후 Codex·ChatGPT가 MIDI·악보·코드로 작곡해 달라는 요청을 거부한다는 보고</description>
-</item>
-<item>
-<title>[뉴스] The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
-<link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-<guid isPermaLink="false">hn-51050198</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>The Grug Brained AI-Developer: LLM 코딩 도구에 대한 'grug' 식 생존 가이드 (2025)</description>
-</item>
-<item>
-<title>[뉴스] Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델</title>
-<link>https://huggingface.co/Cactus-Compute/mirage</link>
-<guid isPermaLink="false">gn-39650</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0900</pubDate>
-<description>Mirage: 이미지 속 글자·사물·사물 간 관계를 구조화 데이터로 뽑는 22MB 비전 모델</description>
 </item>
 </channel>
 </rss>
