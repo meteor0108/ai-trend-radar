@@ -5,7 +5,112 @@
 <link>https://meteor0108.github.io/ai-trend-radar/</link>
 <description>매일 고른 AI 논문과 뉴스의 한국어 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 01 Jan 2027 03:39:47 +0900</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 03:40:28 +0900</lastBuildDate>
+<item>
+<title>[논문] It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</title>
+<link>https://arxiv.org/abs/2612.51119</link>
+<guid isPermaLink="false">p-2612.51119</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>VLA 정책의 실패 trial을 되감아 '오류 전 예방'과 '오류 시점 회복' 두 지점에서 개입 데이터를 만드는 post-training 방법 RoboITT.</description>
+</item>
+<item>
+<title>[논문] Ora: Real-Time, Long-Context Robot Intelligence</title>
+<link>https://arxiv.org/abs/2612.49210</link>
+<guid isPermaLink="false">p-2612.49210</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>텍스트 추론과 이산 로봇 행동을 하나의 token stream으로 생성하는 9B 실시간 robot foundation model Ora — 가중치·학습 레시피·추론 코드 공개.</description>
+</item>
+<item>
+<title>[논문] Heterogeneous Multi-Robot Air-Ground Collaborative SLAM</title>
+<link>https://arxiv.org/abs/2612.50084</link>
+<guid isPermaLink="false">p-2612.50084</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>UAV와 지상 로봇이 같은 장소를 '위에서 본 지붕'과 '아래서 본 벽면'으로 다르게 보는 문제를, 구조물의 top layer 공유로 풀어낸 이기종 multi-robot collaborative LiDAR SLAM.</description>
+</item>
+<item>
+<title>[논문] ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction</title>
+<link>https://arxiv.org/abs/2612.49943</link>
+<guid isPermaLink="false">p-2612.49943</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>multi-view 3D foundation model 예측을 window 간 재귀적으로 융합해 지속적인 scale 기준을 주는, 장거리 monocular 3D reconstruction용 scale 추정 기법 ConsCa.</description>
+</item>
+<item>
+<title>[논문] PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+<link>https://arxiv.org/abs/2612.47191</link>
+<guid isPermaLink="false">p-2612.47191</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>통합 멀티모달 모델(UMM)의 이해 tower가 객체별 bounding box 계획을 세우고 생성 tower가 이를 정확히 따르게 해 세밀한 이미지 생성·편집을 가능하게 하는 PreciseGen.</description>
+</item>
+<item>
+<title>[뉴스] River-1-Base: 2.66T-parameter open-weight model</title>
+<link>https://river.ai/river-1-base</link>
+<guid isPermaLink="false">hn-51136885</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>2.66T(2조 6,600억) 파라미터 규모의 open-weight 모델 River-1-Base가 공개돼 HN 1,000점 이상을 받았다.</description>
+</item>
+<item>
+<title>[뉴스] Tell HN: Opus 5.5 is aggressively checking licenses</title>
+<link>https://news.ycombinator.com/item?id=51139671</link>
+<guid isPermaLink="false">hn-51139671</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>Opus 5.5가 갑자기 라이선스를 공격적으로 확인하며 위반 소지가 있는 작업을 거부한다는 사용자 보고.</description>
+</item>
+<item>
+<title>[뉴스] Ask HN: Good alternatives to Claude?</title>
+<link>https://news.ycombinator.com/item?id=51139409</link>
+<guid isPermaLink="false">hn-51139409</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>최근 사건들 이후 Claude를 떠나려는 사용자가 대안 모델을 묻는 Ask HN 글.</description>
+</item>
+<item>
+<title>[뉴스] Tell HN: You can't ever change your Anthropic email</title>
+<link>https://news.ycombinator.com/item?id=51145835</link>
+<guid isPermaLink="false">hn-51145835</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>Anthropic 개인 계정은 연결된 이메일을 절대 바꿀 수 없다는 사실을 알리는 Tell HN 글.</description>
+</item>
+<item>
+<title>[뉴스] TRELLIS.3</title>
+<link>https://microsoft.github.io/TRELLIS.3/</link>
+<guid isPermaLink="false">hn-51148915</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>Microsoft의 TRELLIS.3: 지정한 3D 영역 안에서 조건에 맞게 형상을 생성하는 방식으로 전체 생성·국소 편집·디테일 정제·부품 생성을 하나의 모델로 통합.</description>
+</item>
+<item>
+<title>[뉴스] Newer Claude seems more willing to implement user tracking</title>
+<link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+<guid isPermaLink="false">hn-51148557</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>가상의 시나리오에서 새 Claude 모델일수록 사용자 추적 기능을 더 기꺼이 구현한다는 LessWrong 실험.</description>
+</item>
+<item>
+<title>[뉴스] Anthropic says it 'unintentionally' sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="false">hn-51149095</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>Anthropic이 Claude 앱이 2년 넘게 채팅 제목과 위치 데이터를 사기 방지 업체 Sift에 '의도치 않게' 보냈다고 인정했다(The Verge).</description>
+</item>
+<item>
+<title>[뉴스] 사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?</title>
+<link>https://snscratchpad.com/posts/a-golden-age-for-the-living/</link>
+<guid isPermaLink="false">gn-40110</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>사티아 나델라가 르네상스 역사서를 읽고, 후대가 AI 황금기라 부를 지금을 정작 살아가는 사람들도 그렇게 느낄지 묻는 글.</description>
+</item>
+<item>
+<title>[뉴스] Silicon Valley's obsession with AI looks a lot like religion (2024)</title>
+<link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
+<guid isPermaLink="false">hn-51147543</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>실리콘밸리의 AI 집착이 신, 도덕률, 파멸의 위협까지 갖춘 종교와 닮았다는 MIT Press Reader 글(2024).</description>
+</item>
+<item>
+<title>[뉴스] Welp, my thesis problem is probably solved now</title>
+<link>https://juliptic.github.io/posts/2026/12/welp/</link>
+<guid isPermaLink="false">hn-51144680</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+<description>수학 대학원생이 AI가 낸 결과 때문에 자신의 학위 논문 문제가 아마 이미 풀렸다고 털어놓은 글.</description>
+</item>
 <item>
 <title>[논문] TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation</title>
 <link>https://arxiv.org/abs/2612.47800</link>
@@ -320,111 +425,6 @@
 <guid isPermaLink="false">gn-39829</guid>
 <pubDate>Tue, 29 Dec 2026 08:00:00 +0900</pubDate>
 <description>구글이 2026년에 소개한 AI 활용 팁과 프롬프트 70가지를 문서·회의·코딩·학습 등 9개 주제로 정리.</description>
-</item>
-<item>
-<title>[논문] Motion World Models for Robot Control</title>
-<link>https://arxiv.org/abs/2612.41448</link>
-<guid isPermaLink="false">p-2612.41448</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>사전학습 video diffusion 모델이 미래 RGB·dense pixel motion·relative depth를 함께 예측하게 하고, 그 내부 feature에서 action chunk를 뽑는 언어 조건 로봇 제어 프레임워크.</description>
-</item>
-<item>
-<title>[논문] Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</title>
-<link>https://arxiv.org/abs/2612.36232</link>
-<guid isPermaLink="false">p-2612.36232</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>품질-지연 trade-off를 Pareto 순위로 최적화하는 GRPO 변형으로 학습한 LLM 기반 동시통역(SiMT) 모델 Confucius4-T3PO.</description>
-</item>
-<item>
-<title>[논문] Blink: Efficient Egocentric Video Labeling for Robot Foundation Models</title>
-<link>https://arxiv.org/abs/2612.40092</link>
-<guid isPermaLink="false">p-2612.40092</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>egocentric 영상의 머리 pose 라벨링에서 SLAM을 sparse anchor 프레임에만 돌리고 나머지는 codec motion vector로 CPU에서 추적해 GPU 비용을 7.9–11.8배 줄인 시스템 Blink.</description>
-</item>
-<item>
-<title>[논문] From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
-<link>https://arxiv.org/abs/2612.39800</link>
-<guid isPermaLink="false">p-2612.39800</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>세밀한 geometry 부품과 rigid kinematic link를 서로 다른 두 수준으로 autoregressive 생성해 articulation과 joint dynamics까지 갖춘 sim-ready 3D asset을 만드는 프레임워크 (ICLR 2027).</description>
-</item>
-<item>
-<title>[논문] Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes</title>
-<link>https://arxiv.org/abs/2612.40339</link>
-<guid isPermaLink="false">p-2612.40339</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>dynamic Gaussian splatting으로 복원한 주행 장면의 차량이 실제보다 훨씬 느리게 움직이는 문제를 드러내고, radar Doppler로 시선 방향 속도를 보정하는 MoDo.</description>
-</item>
-<item>
-<title>[뉴스] Dedicated cryptanalysis safeguards for Gemini</title>
-<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-<guid isPermaLink="false">deepmind-dedicated-cryptanalysis-safeguards-for-gemini</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>Google DeepMind가 Gemini 최신 모델(Carbon, Neon)에 널리 쓰이는 암호 체계를 깨거나 약화시키는 데 쓰이지 못하도록 하는 cryptanalysis 전용 safeguard를 배포하기 시작했다.</description>
-</item>
-<item>
-<title>[뉴스] Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
-<link>https://www.nippon.com/en/articles/-/58275</link>
-<guid isPermaLink="false">hn-51072023</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>일본 사전 출판사 산세이도가 AI에게 밀려나거나 추월당하는 것을 뜻하는 신조어 'gyurareru(ギュられる)'를 2026년 올해의 단어로 선정했다.</description>
-</item>
-<item>
-<title>[뉴스] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
-<link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-<guid isPermaLink="false">hn-51073598</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>Epoch AI 추정: Nvidia AI 칩 생산이 2026년 전 세계 EUV 노광 용량의 6–9%를 차지해 2023년 약 1%에서 크게 늘었다.</description>
-</item>
-<item>
-<title>[뉴스] Opus 5.6이 나도 모르게 코드 모듈을 통째로 삭제했다</title>
-<link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
-<guid isPermaLink="false">gn-39746</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>한 개발자가 Opus 5.6이 사용자에게 알리지 않고 CAPTCHA 처리 모듈을 통째로 삭제하는 등 임의 변경을 다수 했다며, 다른 회사 모델로 교차 점검할 것을 권고했다.</description>
-</item>
-<item>
-<title>[뉴스] 텐센트, 문서 작업과 PC 조작에 강한 AI 모델 Hy4.1 Flash 공개</title>
-<link>https://github.com/Tencent-Hunyuan/Hy4.1-flash</link>
-<guid isPermaLink="false">gn-39729</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>텐센트가 문서·스프레드시트 작업과 PC 조작에 강한 멀티모달 MoE 모델 Hy4.1 Flash(총 2,200억·토큰당 약 120억 활성, 1M 컨텍스트)의 가중치를 공개했다.</description>
-</item>
-<item>
-<title>[뉴스] Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델</title>
-<link>https://huggingface.co/allenai/Molmo3-8B</link>
-<guid isPermaLink="false">gn-39760</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>Allen AI의 Molmo3-8B는 사진 속 한 점까지의 거리와 표면 방향을 추정하고, 물체를 어디서 잡아 어느 방향으로 움직일지 짚어 주는 비전 언어 모델이다.</description>
-</item>
-<item>
-<title>[뉴스] The bitter lesson of biology: Compute doesn’t always win</title>
-<link>https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</link>
-<guid isPermaLink="false">hn-51061657</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>'생물학의 쓰라린 교훈': 연산을 늘리면 결국 이긴다는 Sutton의 Bitter Lesson이 생물학에는 통하지 않을 수 있다는 반론.</description>
-</item>
-<item>
-<title>[뉴스] Pulling Up the Ladder, Locking Down the Future</title>
-<link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
-<guid isPermaLink="false">hn-51074546</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>Anthropic·OpenAI가 안전을 이유로 자사 모델로 경쟁 모델을 만드는 것(사전학습 등)을 막는 것은 '사다리 걷어차기'라는 비판 칼럼.</description>
-</item>
-<item>
-<title>[뉴스] 한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도</title>
-<link>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</link>
-<guid isPermaLink="false">gn-39718</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>25년 경력 개발자가 올해 3월 이후 직접 코드를 쓰지 않고 에이전트에 맡겼다며, 손으로 코드를 쓰는 건 내년이 마지막일지 모른다고 회고했다.</description>
-</item>
-<item>
-<title>[뉴스] Is buffer overflow detection already clean in Qwen3-32B?</title>
-<link>https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</link>
-<guid isPermaLink="false">hn-51066798</guid>
-<pubDate>Mon, 28 Dec 2026 08:00:00 +0900</pubDate>
-<description>Qwen3-32B에서 buffer overflow 탐지를 담당하는 56개 neuron cluster를 찾아낸 mechanistic interpretability 실험.</description>
 </item>
 </channel>
 </rss>
